@@ -151,18 +151,29 @@
       <div class="heading-row"><h2>Next milestone</h2><button class="text-btn" data-action="post" data-id="group_i">View scheme ${icon('arrow')}</button></div><section class="card"><div class="row"><div><span class="eyebrow muted">Group I screening</span><h3 class="section-space">${esc(milestone?.exam_date?dateLabel(milestone.exam_date):'Date not announced')}</h3></div><div class="brand-mark">${icon('leaf')}</div></div><p class="muted section-space">${esc(milestone?.date||'Consult the current official notification for the examination date.')}</p></section>
       <div class="notice">${icon('info')}<p>Internet is needed to open or reload this website and its source links. Progress is saved in this browser. Content checked ${esc(dateLabel(content.data_as_of))}.</p></div><p class="footer-note">Independent study aid · Not an official APPSC website</p>`;
   }
+  function weeklyLessons() {
+    return content.plan.weeks.map(week => {
+      const firstDay = (week.number - 1) * 7 + 1;
+      const days = content.lessons.filter(lesson => lesson.day_number >= firstDay && lesson.day_number < firstDay + 7);
+      const count = days.filter(lesson => lesson.status === 'ready').length;
+      const activeDay = currentLesson()?.day_number;
+      const expanded = activeDay >= firstDay && activeDay < firstDay + 7;
+      return `<details class="outline-row" ${expanded ? 'open' : ''}><summary><span class="week">${week.number}</span><div><h3>${esc(week.title)}</h3><span class="small muted">Days ${firstDay}–${firstDay + 6} · ${esc(week.dates)}</span></div><span class="pill">${count} ready</span></summary><p>${esc(week.description)}</p><div class="section-stack">${days.map(lessonCard).join('')}</div></details>`;
+    }).join('');
+  }
+
   function study(){
     if(state.lessonId)return lessonPage(lessonById(state.lessonId));
     let body='';
-    if(state.studyMode==='days')body=`<div class="section-stack">${content.lessons.map(l=>lessonCard(l)).join('')}</div><div class="heading-row"><h2>The weeks ahead</h2><span class="pill">Outline only</span></div><p class="small muted">A preparation route, not finished lesson content. Ready lessons appear above.</p>${(content.plan.weeks||[]).map(w=>`<details class="outline-row"><summary><span class="week">${String(w.number).padStart(2,'0')}</span><div><h3>${esc(w.title)}</h3><span class="small muted">${esc(w.dates)}</span></div><span class="pill">Planned</span></summary><p>${esc(w.description)}</p></details>`).join('')}`;
-    if(state.studyMode==='subjects')body=`<div class="subject-grid">${content.subjects.map(s=>{const l=ready().filter(l=>l.subject_ids.includes(s.id)),n=content.resources.filter(r=>r.subject_ids.includes(s.id)).length;return `<button class="subject-card" data-action="subject" data-id="${esc(s.id)}"><div><span class="subject-icon">${icon(s.id==='aptitude'||s.id==='statistics'?'chart':'book')}</span><h3>${esc(s.name)}</h3></div><p>${l.length?`${l.length} introductory lesson`:'Lessons not prepared'} · ${n} resources</p></button>`;}).join('')}</div>`;
+    if(state.studyMode==='days')body=weeklyLessons();
+    if(state.studyMode==='subjects')body=`<div class="subject-grid">${content.subjects.map(s=>{const l=ready().filter(l=>l.subject_ids.includes(s.id)),n=content.resources.filter(r=>r.subject_ids.includes(s.id)).length;return `<button class="subject-card" data-action="subject" data-id="${esc(s.id)}"><div><span class="subject-icon">${icon(s.id==='aptitude'||s.id==='statistics'?'chart':'book')}</span><h3>${esc(s.name)}</h3></div><p>${l.length?`${l.length} prepared lesson${l.length===1?'':'s'}`:'Lessons not prepared'} · ${n} resources</p></button>`;}).join('')}</div>`;
     if(state.studyMode==='posts')body=`<div class="section-stack">${content.posts.map(p=>`<section class="card"><div class="post-head"><span class="eyebrow muted">${esc(p.short_name)}</span><span class="post-code">${esc(p.notification)}</span></div><h3 class="section-space">${esc(p.name)}</h3><p class="muted section-space">${esc(p.scheme)}</p><div class="btn-row">${button('Study guide','post',`data-id="${esc(p.id)}"`,'secondary')}${button('Resources','filter-post',`data-id="${esc(p.id)}"`)}</div></section>`).join('')}</div>`;
     return `${intro('Build your foundation','Choose a day, a subject or a post.')}<div class="chips" aria-label="Study categories">${[['days','By day'],['subjects','By subject'],['posts','By post']].map(([id,label])=>`<button class="chip ${state.studyMode===id?'active':''}" data-action="study-mode" data-mode="${id}" aria-pressed="${state.studyMode===id}">${label}</button>`).join('')}</div><div class="section-space">${body}</div>`;
   }
   function lessonCard(l){
     if(l.status!=='ready')return `<section class="card"><span class="pill">Not prepared</span><h3 class="section-space">${esc(l.title)}</h3><p class="muted section-space">This is a planned lesson. Study content is not available yet.</p></section>`;
     const s=stats(l);
-    return `<button class="card lesson-card" data-action="open-lesson" data-id="${esc(l.id)}"><div class="row"><span class="pill ready">${s.complete?'Completed':'Ready to study'}</span><span class="small muted">Day ${l.day_number}</span></div><div class="eyebrow">A focused foundation session</div><h3>${esc(shortTitle(l))}</h3><div class="meta-line">${icon('clock')} ${l.duration_minutes} minutes <span>·</span> ${l.questions.length} original questions</div>${bar(s.percent)}<div class="progress-caption"><span>${s.percent?s.percent+'% complete':'Your progress stays in this browser'}</span>${icon('arrow')}</div></button>`;
+    return `<button class="card lesson-card" data-action="open-lesson" data-id="${esc(l.id)}"><div class="row"><span class="pill ready">${s.complete?'Completed':'Ready to study'}</span><span class="small muted">Day ${l.day_number}</span></div><h3>${esc(shortTitle(l))}</h3><div class="meta-line">${icon('clock')} ${l.duration_minutes} minutes <span>·</span> ${l.questions.length} original questions</div>${bar(s.percent)}<div class="progress-caption"><span>${s.percent?s.percent+'% complete':'Your progress stays in this browser'}</span>${icon('arrow')}</div></button>`;
   }
   function lessonPage(l){
     if(!l||l.status!=='ready'){state.lessonId=null;return study();}
