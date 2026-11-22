@@ -19,7 +19,7 @@
   const currentLesson = () => { const last=lessonById(progress.last_lesson_id); return last?.status==='ready'?last:ready()[0]; };
   const resourceById = id => content.resources.find(r=>r.id===id);
   const shortTitle = l => l.title.replace(/^Day\s+\d+\s*[—–:-]\s*/i,'');
-  const dateLabel = d => { if(!d)return 'Not recorded'; const x=new Date(d);return isNaN(x)?String(d):x.toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'}); };
+  const dateLabel = d => { if(!d)return 'Not recorded'; const x=new Date(d);return isNaN(x)?String(d):x.toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}); };
   const num = n => Number(n).toFixed(2).replace(/\.00$/,'').replace(/(\.\d)0$/,'$1');
   function lp(id) { return progress.lessons[id] || (progress.lessons[id]={read_sections:{},answers:{},submitted:false,attempts:[],notes:''}); }
   function stats(l) {
@@ -120,6 +120,7 @@
     const previous={content,state:{...state},progress:JSON.parse(JSON.stringify(progress)),html:$('#app').innerHTML};
     try{
       content=candidate;
+      if(!previous.content)selectLinkedPost();
       if(state.lessonId&&lessonById(state.lessonId)?.status!=='ready')state.lessonId=null;
       render();
     }catch(error){
@@ -143,12 +144,13 @@
   function intro(title,text){return `<div class="page-intro"><h1>${title}</h1>${text?`<p>${text}</p>`:''}</div>`;}
   function today(){
     const l=currentLesson();if(!l)return `${intro('Your study space','New lessons will appear here when ready.')}<div class="empty">${icon('book')}<h3>No prepared lesson yet</h3><p>The library and syllabus remain available.</p></div>`;
-    const s=stats(l), done=ready().filter(x=>stats(x).complete).length, milestone=content.posts.find(p=>p.id==='group_i');
+    const s=stats(l), done=ready().filter(x=>stats(x).complete).length;
+    const screenings=content.posts.filter(p=>p.exam_date).sort((a,b)=>a.exam_date.localeCompare(b.exam_date));
     return `<section class="hero"><div class="hero-top"><span class="eyebrow">Your daily study space</span><span class="pill dark">${icon('clock')}2 hours</span></div><h1>Make two hours<br>count.</h1><p class="hero-text">One focused lesson. A few good questions.<br>A clearer path through the syllabus.</p>${button(`${s.complete?'Revisit':s.percent?'Continue':'Start'} Day ${l.day_number} ${icon('arrow')}`,'open-lesson',`data-id="${esc(l.id)}"`,'cream')}</section>
       <div class="mini-stats"><div class="mini-stat"><strong>${done}<span class="sr-only"> completed</span> / ${ready().length}</strong><span>Prepared lessons completed</span></div><div class="mini-stat"><strong>${s.answered} / ${l.questions.length}</strong><span>Day ${l.day_number} questions answered</span></div></div>
       <div class="heading-row"><h2>On your desk</h2><span class="pill ready">Prepared content</span></div>
       <section class="card"><div class="eyebrow muted">Day ${l.day_number} · ${l.duration_minutes} minutes</div><h2 class="section-space">${esc(shortTitle(l))}</h2>${bar(s.percent)}<div class="progress-caption"><span>${s.reads}/${l.sections.length} reading blocks checked</span><span>${s.percent}%</span></div><div class="timeline">${l.schedule.map((x,i)=>`<div class="timeline-item"><div class="step-number ${x.section_id&&lp(l.id).read_sections[x.section_id]?'done':''}">${x.section_id&&lp(l.id).read_sections[x.section_id]?icon('check'):String(i+1).padStart(2,'0')}</div><div class="timeline-title">${esc(x.title)}</div><div class="time-label">${x.minutes} min</div></div>`).join('')}</div></section>
-      <div class="heading-row"><h2>Next milestone</h2><button class="text-btn" data-action="post" data-id="group_i">View scheme ${icon('arrow')}</button></div><section class="card"><div class="row"><div><span class="eyebrow muted">Group I screening</span><h3 class="section-space">${esc(milestone?.exam_date?dateLabel(milestone.exam_date):'Date not announced')}</h3></div><div class="brand-mark">${icon('leaf')}</div></div><p class="muted section-space">${esc(milestone?.date||'Consult the current official notification for the examination date.')}</p></section>
+      <div class="heading-row"><h2>Scheduled screenings</h2></div><div class="section-stack">${screenings.map(p=>`<section class="card"><span class="eyebrow muted">${esc(p.short_name)} · ${esc(p.notification)}</span><h3 class="section-space">${esc(dateLabel(p.exam_date))}</h3><div class="btn-row">${button('Exam scheme','post',`data-id="${esc(p.id)}"`,'secondary')}${button('Study resources','filter-post',`data-id="${esc(p.id)}"`)}</div></section>`).join('')}</div>
       <div class="notice">${icon('info')}<p>Internet is needed to open or reload this website and its source links. Progress is saved in this browser. Content checked ${esc(dateLabel(content.data_as_of))}.</p></div><p class="footer-note">Independent study aid · Not an official APPSC website</p>`;
   }
   function weeklyLessons() {
@@ -158,7 +160,8 @@
       const count = days.filter(lesson => lesson.status === 'ready').length;
       const activeDay = currentLesson()?.day_number;
       const expanded = activeDay >= firstDay && activeDay < firstDay + 7;
-      return `<details class="outline-row" ${expanded ? 'open' : ''}><summary><span class="week">${week.number}</span><div><h3>${esc(week.title)}</h3><span class="small muted">Days ${firstDay}–${firstDay + 6} · ${esc(week.dates)}</span></div><span class="pill">${count} ready</span></summary><p>${esc(week.description)}</p><div class="section-stack">${days.map(lessonCard).join('')}</div></details>`;
+      const label = days.length ? `Days ${firstDay}–${days.at(-1).day_number} · ` : '';
+      return `<details class="outline-row" ${expanded ? 'open' : ''}><summary><span class="week">${week.number}</span><div><h3>${esc(week.title)}</h3><span class="small muted">${label}${esc(week.dates)}</span></div><span class="pill">${days.length ? count+' ready' : 'Study outline'}</span></summary><p>${esc(week.description)}</p><div class="section-stack">${days.map(lessonCard).join('')}</div></details>`;
     }).join('');
   }
 
@@ -218,6 +221,13 @@
   function postModal(id){const p=content.posts.find(x=>x.id===id);if(!p)return;modal(p.name,`<span class="pill">Notification ${esc(p.notification)}</span><div class="modal-section section-space"><h3>Scheme</h3><p>${esc(p.scheme)}</p></div><div class="modal-section"><h3>Examination date</h3><p>${esc(p.date)}</p><p class="notes-hint">Status from content checked ${esc(dateLabel(content.data_as_of))}. Consult current official notices.</p></div><div class="modal-section"><h3>What to study</h3><p>${esc(p.syllabus)}</p></div><div class="modal-section"><h3>Past-paper collection</h3><p>${esc(p.papers)}</p></div>${link('Read the official notification',p.source_url)}<div class="btn-row">${button('Browse resources','filter-post',`data-id="${esc(id)}"`)}</div>`);}
   function about(){modal('An independent study desk',`<p>${esc(content.disclaimer)}</p><div class="notice">${icon('leaf')}<p>Free to use. No advertising. Your progress and notes stay in this browser. Internet is needed to open or reload lessons.</p></div><div class="modal-section section-space"><h3>Content & updates</h3><p>Sources checked ${esc(dateLabel(content.data_as_of))}. Bundle ${esc(content.content_version)}.</p><p>Refreshing downloads a public study-content bundle. It does not submit applications or verify eligibility.</p><div class="btn-row">${button(`${icon('refresh')}Check for content updates`,'refresh','','secondary')}</div></div><div class="modal-section"><h3>Privacy & support</h3><p>Progress and notes are stored in this browser. Export a copy before clearing site data, changing browsers or moving to a new website address.</p><a class="source-link" href="about.html">${icon('info')}About this website</a><a class="source-link" href="privacy.html">${icon('info')}Read the privacy policy</a><a class="source-link" href="mailto:nalamalan@gmail.com">${icon('external')}Contact support</a></div><div class="modal-section"><h3>Official sources</h3>${content.posts.map(p=>link(p.short_name+' · '+p.notification,p.source_url)).join('')}</div><p class="small muted">Historical papers retain their original dates and answer-key limitations. Future study outlines are labelled as planned; only prepared lessons can be opened.</p>`);}
   function navigate(tab){state.tab=tab;if(tab!=='study')state.lessonId=null;closeModal();render();window.scrollTo(0,0);}
+  function selectLinkedPost(){
+    const id=window.location.hash.match(/^#post\/([a-zA-Z0-9_-]+)$/)?.[1];
+    if(!content || !content.posts.some(p=>p.id===id))return false;
+    Object.assign(state,{tab:'library',post:id,subject:'',type:'',search:'',savedOnly:false,lessonId:null});
+    return true;
+  }
+  window.addEventListener('hashchange',()=>{if(selectLinkedPost()){closeModal();render();window.scrollTo(0,0);}});
   function openLesson(id){const l=lessonById(id);if(!l||l.status!=='ready'){toast('This lesson is not prepared yet.');return;}progress.last_lesson_id=id;save();state.tab='study';state.lessonId=id;state.lessonTab='read';state.questionIndex=0;closeModal();render();window.scrollTo(0,0);}
   function exportProgress(){const payload=JSON.stringify({type:'appsc-study-progress',schema_version:1,content_version:content.content_version,exported_at:new Date().toISOString(),data:progress},null,2);try{if(bridge()?.exportProgress){bridge().exportProgress(payload);return;}const blob=new Blob([payload],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='appsc-study-progress-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Progress export prepared.');}catch(_){toast('Could not export progress. Please try again.');}}
   function receiveProgress(value){try{const x=typeof value==='string'?JSON.parse(value):value;if(x.type!=='appsc-study-progress'||x.schema_version!==1)throw Error('Unsupported progress file.');const imported=sanitizeProgress(x.data);confirm('Restore saved progress?','This replaces the answers, notes, reading checks and bookmarks currently saved in this browser. Export your current progress first if you need to keep it.',()=>{progress=imported;save();render();toast('Saved progress restored.');},'Restore');}catch(_){toast('That file is not a valid Study Desk progress export.');}}

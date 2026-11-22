@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "content_version": "2026.11.19.235027",
-  "generated_at": "2026-11-19T23:50:27.296464+05:30",
-  "data_as_of": "2026-11-08",
+  "content_version": "2026.11.22.085111",
+  "generated_at": "2026-11-22T08:51:11.162947+05:30",
+  "data_as_of": "2026-11-22",
   "app_title": "APPSC Study Desk",
   "disclaimer": "Independent study aid. Not affiliated with or endorsed by APPSC or the Government of Andhra Pradesh. Official notifications and current official sources prevail.",
   "posts": [
@@ -32,6 +32,26 @@
       "observation": "The 2025 essay paper offers nine prompts and asks for one from each of three sections. Inspected themes connect policy/current issues with AP examples. Practise arguments, trade-offs and evidence; one paper does not establish future topic weights.",
       "source_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf",
       "exam_date": "2027-01-24"
+    },
+    {
+      "id": "group_ii",
+      "name": "Group II Services",
+      "short_name": "Group II",
+      "notification": "37/2026",
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "source_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf",
+      "exam_date": "2027-02-21",
+      "scheme": "Screening is one offline OMR paper in General Studies and Mental Ability. You have 150 minutes for 150 one-mark objective questions. Each wrong answer loses one-third of a mark. Each of the five areas contributes 30 marks.",
+      "date": "Screening is scheduled for Sunday, 21 February 2027. APPSC will announce the mains date separately. See paragraph 1.6 of the 10 November detailed notification.",
+      "syllabus": "On pages 42–43 of Annexure II, Indian History covers ancient, medieval and modern India. Geography covers physical processes, the economic and human geography of India and Andhra Pradesh, and hazards. Indian Society covers social institutions, social issues and welfare safeguards. Current Affairs spans international, national and Andhra Pradesh developments. Mental Ability covers logic, patterns, numeracy and data analysis.",
+      "papers": "Use the 2024 Series A final-key booklet for all five areas. The correct options are visibly boxed. The 2019 final-key document is best for recall. The clean 2017 Series A booklet is an older-pattern source for selected unseen questions. Open the Library for the files, scoring instructions and two-hour calendar.",
+      "observation": "The five equal sections give society and current affairs the same weight as history or mental ability. Dedicate a full practice block to each across the week. Sources checked on 22 November 2026."
     },
     {
       "id": "welfare_officers",
@@ -177,7 +197,8 @@
         "welfare_officers",
         "executive_officer",
         "industrial_promotion_officer",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ]
     },
     {
@@ -199,7 +220,8 @@
         "welfare_officers",
         "executive_officer",
         "industrial_promotion_officer",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ]
     },
     {
@@ -210,7 +232,8 @@
         "welfare_officers",
         "executive_officer",
         "industrial_promotion_officer",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ]
     },
     {
@@ -232,7 +255,8 @@
         "welfare_officers",
         "executive_officer",
         "industrial_promotion_officer",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ]
     },
     {
@@ -363,11 +387,279 @@
         "welfare_officers",
         "executive_officer",
         "industrial_promotion_officer",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
+      ]
+    },
+    {
+      "id": "indian_society",
+      "name": "Indian society and welfare safeguards",
+      "post_ids": [
+        "group_ii"
       ]
     }
   ],
   "resources": [
+    {
+      "id": "g2_calendar_shared",
+      "title": "Group II calendar · 22 Nov–24 Jan · shared two-hour sessions",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "content_type": "study_plan",
+      "stage": "preparation",
+      "notification": "37/2026",
+      "exam_year": null,
+      "official_url": null,
+      "pages": null,
+      "key_status": "not_applicable",
+      "limitations": [
+        "On ordinary days from 23 November to 3 January, use 60 min of common work (35 topic, 15 reasoning, 10 current affairs), 30 min on the existing specialist rotation and 30 min on questions and corrections (15 + 15). The Group II work replaces matching blocks in that day’s lesson. Keep Group I mock and next-day review sessions intact.",
+        "From 4–23 January, use 90 min for Group I, 15 min on a shared Group II topic and 15 min on error review on ordinary days. Scheduled 120-minute Group I mocks, reviews and taper sessions take priority. On 24 January, sit the Group I screening.",
+        "22 Nov · Choose a baseline. Read Annexure II for 15 min. Take two in-scope questions per area from an older paper or your own bank for 20 min. Review reasoning for 25 min. Spend 30 min on the existing history lesson and 30 min repairing the two weakest topics.",
+        "23–29 Nov · History across periods. Mon–Tue compare Mauryan and Gupta rule. Wed–Thu map Chola administration and Bhakti/Sufi traditions. Fri–Sat connect 1857, reform and the national movement. On Sunday reconstruct the chronology and retry two errors.",
+        "30 Nov–6 Dec · Physical and economic geography. Mon–Tue sketch relief, rivers and monsoons. Wed–Thu place crops, industries and transport routes on India and AP maps. Fri–Sat explain migration and hazard exposure from the maps. Keep the scheduled Group I paper on Sunday.",
+        "7–13 Dec · Indian society. After Monday’s Group I paper review, study one topic each day. Begin with family and kinship, then cover caste and tribe, ethnicity and religion, gender and social institutions, child protection, and regionalism and communalism. End each comparison with one policy example.",
+        "14–20 Dec · Current affairs with evidence. Rotate AP, national and international developments. For each record the date, source, decision and likely consequence. Link one item per day to geography or society and update stale facts from a current official release.",
+        "21–27 Dec · Mental ability. Rotate assumptions and conclusions, deductive/inductive/abductive reasoning, series and coding, relations and shapes, rates and percentages, then tables and graphs. Repeat the two slowest item types on Sunday.",
+        "28 Dec–3 Jan · Test all five areas. Use Mon–Fri for one 15-question timed set per area. Compare accuracy and minutes per question. On Saturday repair your least accurate area and on Sunday redo missed items without notes.",
+        "4–10 Jan · Overlap with Group I. Use the 15-minute Group II slot for a timeline, a river map, a current-affairs card, a social safeguard and a logic problem on successive days. Keep the planned 120-minute Group I mock on 10 January.",
+        "11–17 Jan · Protect Group I rehearsals. Keep the full Group I review on 11 January, Paper I on 12 January and Paper II on 15 January with their next-day reviews. On other days use only the overlap slot to revisit one issue or map and log one error.",
+        "18–24 Jan · Group I screening week. Use the early-week overlap slot for already familiar history, map and reasoning cards. Follow the existing Group I taper on 22–23 January. Reserve 24 January for the Group I examination."
+      ],
+      "paired_resource_ids": [],
+      "practice_mode": "study_plan",
+      "is_plan": true,
+      "source_url": null,
+      "asset_path": null,
+      "source_type": "local_authored"
+    },
+    {
+      "id": "g2_calendar_final",
+      "title": "Group II calendar · 25 Jan–20 Feb · final four weeks",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "content_type": "study_plan",
+      "stage": "preparation",
+      "notification": "37/2026",
+      "exam_year": null,
+      "official_url": null,
+      "pages": null,
+      "key_status": "not_applicable",
+      "limitations": [
+        "From 25 to 31 January, spend 45 min on the day’s core theme, 25 min on a map or numeracy drill, 20 min on current affairs and 30 min on questions and corrections.",
+        "From 1 to 7 February, spend 40 min repairing a topic, 20 min on current affairs or reasoning, 40 min on timed questions and 20 min checking answers.",
+        "From 8 to 14 February, use 75 min for each half-paper or topic drill and 45 min for review. The sitting is split across days. Record paper/set, section, correct/wrong/blank counts, time and one reason for each mistake.",
+        "From 15 to 19 February, spend 40 min on weak topics, 35 min on mixed questions, 25 min checking and 20 min on current affairs or recall. On 20 February follow the lighter session below.",
+        "25–31 Jan · Rebuild screening breadth. Study chronology on Monday, society and safeguards on Tuesday, and AP geography on Wednesday. On Thursday work through a reasoning problem and a data table. On Friday check three dated events from AP, India and the world. Use Saturday for mixed recall and Sunday to compare your results across all five areas. Pair each day’s theme with a map or calculation and a dated news note.",
+        "1–7 Feb · Five equal sections. Mon history, Tue geography, Wed society, Thu current affairs, Fri mental ability. Attempt 30 relevant questions in the daily question block, marking guesses. Sat repair the lowest two sections. Sun retry misses after a delay. Use current material for news.",
+        "8–14 Feb · Two 75-question paper sessions. Mon 8 Feb attempt 2024 Q1–75 in 75 min, review for 45. Tue 9 Feb repeat with Q76–150. Use a neutral reader or unmarked practice set for timed work. Review history and geography on Wednesday and society on Thursday. On Friday update dated news, then redo logic and numeracy on Saturday. On Sunday compare your results across the five sections, accounting for deleted questions.",
+        "15–20 Feb · Final recall and exam preparation. Mon repair the two weakest domains, Tue recall maps and dates, Wed review safeguards, Thu refresh dated news, Fri retry mixed reasoning errors. On Saturday 20 February, use 35 min for recall cards, 25 min simple reasoning, 20 min current notes, 20 min error log, 20 min hall-ticket/travel checks. Screening is on Sunday 21 February."
+      ],
+      "paired_resource_ids": [],
+      "practice_mode": "study_plan",
+      "is_plan": true,
+      "source_url": null,
+      "asset_path": null,
+      "source_type": "local_authored"
+    },
+    {
+      "id": "g2_screen_syllabus",
+      "title": "Group II screening syllabus and scheme · 2026",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "content_type": "syllabus",
+      "stage": "screening",
+      "notification": "37/2026",
+      "exam_year": null,
+      "official_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf#page=42",
+      "pages": null,
+      "key_status": "not_applicable",
+      "limitations": [
+        "Read printed pages 42–43, Annexure II. The paper has 150 objective questions worth one mark each, 150 minutes, with one-third deducted per wrong answer. The following five sections carry 30 marks each.",
+        "For Indian History, trace Indus and Vedic society, Buddhism and Jainism, Mauryas, Guptas and Harsha. Then compare Cholas, the Delhi Sultanate, Mughals, Bhakti/Sufi movements, Shivaji and European entry. Continue through 1857, social reform, independence and post-independence reorganisation.",
+        "In Geography, start with earth structure, landforms, atmosphere and oceans. Map Indian and AP relief, climate, drainage, soils, vegetation and hazards. Connect natural resources to agriculture, industry, trade, transport and tourism. Use population maps for demographics, migration and urbanisation.",
+        "For Indian Society, compare family, marriage, kinship, caste, tribe, ethnicity, religion and the position of women. Relate casteism, communalism, regionalism, violence, child abuse/labour and youth unrest to government programmes and constitutional or statutory safeguards.",
+        "For Current Affairs, keep separate dated notes for international, national and Andhra Pradesh developments. Record what changed, the institution involved and the official source.",
+        "In Mental Ability, distinguish deduction, induction and abduction. Practise assumptions, arguments, conclusions and courses of action. Work through number and letter patterns, coding, relations and shapes. Use timed sets for percentages, averages, interest, time, work and distance, and for interpreting tables and charts.",
+        "Mains starts on printed page 43 after the screening outline. Use the screening section for the February exam."
+      ],
+      "paired_resource_ids": [],
+      "practice_mode": "reference",
+      "is_plan": false,
+      "source_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf#page=42",
+      "asset_path": null,
+      "source_type": "official"
+    },
+    {
+      "id": "g2_paper_2024_a_final",
+      "title": "2024 Group II screening · Series A booklet with final key",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "content_type": "paper_with_key",
+      "stage": "screening",
+      "notification": "11/2023",
+      "exam_year": 2024,
+      "official_url": "https://psc.ap.gov.in/Documents/KEYS/112023/FinalKeys/Group-II_ScreeningTest_11_2023_FinalKey.pdf",
+      "pages": 56,
+      "key_status": "final",
+      "limitations": [
+        "Exam held 25 February 2024 under notification 11/2023. APPSC published the final key on 10 April 2024. Accepted options are boxed alongside the questions in the bilingual booklet.",
+        "Work in blocks of 30. Q1–30 cover Indian History, Q31–60 Geography, Q61–90 Indian Society, Q91–120 Current Affairs and Q121–150 Mental Ability. Treat current-affairs answers as historical.",
+        "For unseen timing, ask a partner to read each stem and all options without revealing the box, or use unmarked questions. If you can see the key, record the attempt as guided review. For a scored practice set record correct − wrong/3, blanks zero, and follow official deleted/revised-item markings."
+      ],
+      "paired_resource_ids": [],
+      "practice_mode": "paper_with_final_key",
+      "is_plan": false,
+      "source_url": "https://psc.ap.gov.in/Documents/KEYS/112023/FinalKeys/Group-II_ScreeningTest_11_2023_FinalKey.pdf",
+      "asset_path": null,
+      "source_type": "official"
+    },
+    {
+      "id": "g2_paper_2019_a_final",
+      "title": "2019 Group II screening · Set A final-key recall drills",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "content_type": "solved_reference",
+      "stage": "screening",
+      "notification": "25/2018",
+      "exam_year": 2019,
+      "official_url": "https://psc.ap.gov.in/Documents/KEYS/Group-II/Set%20A%20-%20FINAL%20KEY.pdf",
+      "pages": 35,
+      "key_status": "final",
+      "limitations": [
+        "Older syllabus. The official file presents bilingual questions followed by accepted answers and frequently omits original distractors. Cover the answer, recall it, then explain how you ruled out an alternative.",
+        "Select history, geography, society or reasoning items by topic. Skip superseded policy facts and material outside Annexure II. Exclude deleted Q150 from the practice total."
+      ],
+      "paired_resource_ids": [],
+      "practice_mode": "solved_reference_only",
+      "is_plan": false,
+      "source_url": "https://psc.ap.gov.in/Documents/KEYS/Group-II/Set%20A%20-%20FINAL%20KEY.pdf",
+      "asset_path": null,
+      "source_type": "official"
+    },
+    {
+      "id": "g2_paper_2017_a",
+      "title": "2017 Group II screening · Series A question booklet",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "content_type": "previous_paper",
+      "stage": "screening",
+      "notification": "18/2016",
+      "exam_year": 2017,
+      "official_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group-II%20Screening%20Test%20Not.No.18-2016.pdf",
+      "pages": 40,
+      "key_status": "no_key_downloaded",
+      "limitations": [
+        "This bilingual booklet preserves full question options and uses the older syllabus. Pick a small unseen set that maps to a present screening topic. Work at about one minute per question, mark guesses and log the topic.",
+        "APPSC later scored the 2017 exam with a revised final key. The archive’s provisional key is unsuitable for official scoring. Use unkeyed question practice and verify reasoning separately. Historical items reflect their exam year."
+      ],
+      "paired_resource_ids": [],
+      "practice_mode": "topic_selected",
+      "is_plan": false,
+      "source_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group-II%20Screening%20Test%20Not.No.18-2016.pdf",
+      "asset_path": null,
+      "source_type": "official"
+    },
+    {
+      "id": "g2_notice_2026",
+      "title": "Group II detailed notification · screening date and scheme",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "official_updates"
+      ],
+      "content_type": "circular",
+      "stage": "administration",
+      "notification": "37/2026",
+      "exam_year": null,
+      "official_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf",
+      "pages": null,
+      "key_status": "not_applicable",
+      "limitations": [
+        "Paragraphs 1.5–1.6 give the OMR mode and the 21 February 2027 screening date. The mains date will be announced separately. Annexure II sets the syllabus."
+      ],
+      "paired_resource_ids": [],
+      "practice_mode": "reference",
+      "is_plan": false,
+      "source_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf",
+      "asset_path": null,
+      "source_type": "official"
+    },
+    {
+      "id": "g2_corrigendum_2026",
+      "title": "Group II corrigendum · Sub-Registrar post code 05",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "official_updates"
+      ],
+      "content_type": "circular",
+      "stage": "administration",
+      "notification": "37/2026",
+      "exam_year": null,
+      "official_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Corrigendum_FRO_FSO_FBO_Group_II.pdf",
+      "pages": null,
+      "key_status": "not_applicable",
+      "limitations": [
+        "APPSC published the corrigendum on 13 November 2026. Its Group II changes concern post code 05 and the associated service rules. The screening date and syllabus are unaffected."
+      ],
+      "paired_resource_ids": [],
+      "practice_mode": "reference",
+      "is_plan": false,
+      "source_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Corrigendum_FRO_FSO_FBO_Group_II.pdf",
+      "asset_path": null,
+      "source_type": "official"
+    },
     {
       "id": "res_group_i_application_extension_27oct2026_screening_date_unchanged",
       "title": "27 October 2026 application extension — Group I screening unchanged",
@@ -2103,7 +2395,8 @@
         "welfare_officers",
         "executive_officer",
         "industrial_promotion_officer",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ],
       "subject_ids": [
         "constitution",
@@ -2130,7 +2423,8 @@
         "telugu",
         "english",
         "cpt",
-        "official_updates"
+        "official_updates",
+        "indian_society"
       ],
       "content_type": "study_plan",
       "stage": "preparation",
@@ -2631,7 +2925,8 @@
       "title": "Day 11 — Rampa, historical causation and averages",
       "post_ids": [
         "group_i",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ],
       "subject_ids": [
         "ap_history",
@@ -2648,7 +2943,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -2979,7 +3275,8 @@
       "title": "Day 22 — Peninsular drainage and consumer demand",
       "post_ids": [
         "group_i",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ],
       "subject_ids": [
         "geography",
@@ -2996,7 +3293,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3011,7 +3309,8 @@
       "title": "Day 23 — Rain shadows, monsoons and philosophical schools",
       "post_ids": [
         "group_i",
-        "executive_officer"
+        "executive_officer",
+        "group_ii"
       ],
       "subject_ids": [
         "geography",
@@ -3028,7 +3327,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3043,7 +3343,8 @@
       "title": "Day 24 — Catchment boundaries and welfare survey bias",
       "post_ids": [
         "group_i",
-        "welfare_officers"
+        "welfare_officers",
+        "group_ii"
       ],
       "subject_ids": [
         "geography",
@@ -3060,7 +3361,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3075,7 +3377,8 @@
       "title": "Day 25 — Aquifers and sampling designs",
       "post_ids": [
         "group_i",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ],
       "subject_ids": [
         "environment",
@@ -3092,7 +3395,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3107,7 +3411,8 @@
       "title": "Day 26 — Runoff, sediment and factory capacity",
       "post_ids": [
         "group_i",
-        "industrial_promotion_officer"
+        "industrial_promotion_officer",
+        "group_ii"
       ],
       "subject_ids": [
         "environment",
@@ -3124,7 +3429,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3139,7 +3445,8 @@
       "title": "Day 27 — Scale, gradient and spreadsheet references",
       "post_ids": [
         "group_i",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ],
       "subject_ids": [
         "geography",
@@ -3156,7 +3463,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3422,7 +3730,8 @@
       "title": "Day 36 — Constitutional equality and public goods",
       "post_ids": [
         "group_i",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ],
       "subject_ids": [
         "constitution",
@@ -3439,7 +3748,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3486,7 +3796,8 @@
       "title": "Day 38 — Forest rights and protection against exploitation",
       "post_ids": [
         "group_i",
-        "welfare_officers"
+        "welfare_officers",
+        "group_ii"
       ],
       "subject_ids": [
         "welfare",
@@ -3502,7 +3813,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3707,7 +4019,8 @@
       "title": "Day 45 — Catchment hydrology and forest-rights evidence",
       "post_ids": [
         "group_i",
-        "welfare_officers"
+        "welfare_officers",
+        "group_ii"
       ],
       "subject_ids": [
         "geography",
@@ -3724,7 +4037,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3739,7 +4053,8 @@
       "title": "Day 46 — Two-way tables, correlation and regression",
       "post_ids": [
         "group_i",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ],
       "subject_ids": [
         "aptitude",
@@ -3755,7 +4070,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -3898,7 +4214,8 @@
       "title": "Day 51 — State-formation maps and sacred-text interpretation",
       "post_ids": [
         "group_i",
-        "executive_officer"
+        "executive_officer",
+        "group_ii"
       ],
       "subject_ids": [
         "hindu_philosophy_temple",
@@ -3916,7 +4233,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -4025,7 +4343,8 @@
       "title": "Day 55 — Timed reasoning and the accounting equation",
       "post_ids": [
         "group_i",
-        "assistant_director"
+        "assistant_director",
+        "group_ii"
       ],
       "subject_ids": [
         "aptitude",
@@ -4042,7 +4361,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -4182,7 +4502,8 @@
       "id": "lesson_day_60",
       "title": "Day 60 — Drainage, map scale and rainfall",
       "post_ids": [
-        "group_i"
+        "group_i",
+        "group_ii"
       ],
       "subject_ids": [
         "geography",
@@ -4198,7 +4519,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -4213,7 +4535,8 @@
       "title": "Day 61 — Timed logic and useful power",
       "post_ids": [
         "group_i",
-        "industrial_promotion_officer"
+        "industrial_promotion_officer",
+        "group_ii"
       ],
       "subject_ids": [
         "aptitude",
@@ -4230,7 +4553,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -4483,7 +4807,8 @@
       "id": "lesson_day_70",
       "title": "Day 70 — A catchment map and a rainfall balance",
       "post_ids": [
-        "group_i"
+        "group_i",
+        "group_ii"
       ],
       "subject_ids": [
         "geography",
@@ -4498,7 +4823,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -4512,7 +4838,8 @@
       "id": "lesson_day_71",
       "title": "Day 71 — Rebuild the state-formation timeline from evidence",
       "post_ids": [
-        "group_i"
+        "group_i",
+        "group_ii"
       ],
       "subject_ids": [
         "indian_history",
@@ -4528,7 +4855,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -4542,7 +4870,8 @@
       "id": "lesson_day_72",
       "title": "Day 72 — Flood risk, storage and catchment arithmetic",
       "post_ids": [
-        "group_i"
+        "group_i",
+        "group_ii"
       ],
       "subject_ids": [
         "environment"
@@ -4556,7 +4885,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -4661,7 +4991,8 @@
       "id": "lesson_day_76",
       "title": "Day 76 — Light recall using logic and short calculation cards",
       "post_ids": [
-        "group_i"
+        "group_i",
+        "group_ii"
       ],
       "subject_ids": [
         "aptitude"
@@ -4675,7 +5006,8 @@
       "key_status": "original_practice_with_explanations",
       "limitations": [
         "Locally authored preparation guidance, not an APPSC publication.",
-        "The 15 questions are original practice, not official APPSC past-paper questions."
+        "The 15 questions are original practice, not official APPSC past-paper questions.",
+        "For Group II, use the history, geography, welfare, reasoning or current-affairs portions within the scheduled two hours. The specialist portions belong to the original lesson."
       ],
       "paired_resource_ids": [],
       "practice_mode": "guided_lesson",
@@ -32223,6 +32555,36 @@
         "Monday after a mock",
         "Review replaces normal blocks",
         "60 min mock review + 30 min common core + 30 min specialist work. Do not add hours beyond the daily limit."
+      ],
+      [
+        "22 November–3 January",
+        "Group II within the shared block",
+        "On ordinary days from 23 November to 3 January, use 60 min of common work (35 topic, 15 reasoning, 10 current affairs), 30 min on the existing specialist rotation and 30 min on questions and corrections (15 + 15). The Group II work replaces matching blocks in that day’s lesson. Keep Group I mock and next-day review sessions intact."
+      ],
+      [
+        "4–24 January",
+        "Group I screening priority",
+        "From 4–23 January, use 90 min for Group I, 15 min on a shared Group II topic and 15 min on error review on ordinary days. Scheduled 120-minute Group I mocks, reviews and taper sessions take priority. On 24 January, sit the Group I screening."
+      ],
+      [
+        "25–31 January",
+        "Group II coverage",
+        "From 25 to 31 January, spend 45 min on the day’s core theme, 25 min on a map or numeracy drill, 20 min on current affairs and 30 min on questions and corrections."
+      ],
+      [
+        "1–7 February",
+        "Five sections",
+        "From 1 to 7 February, spend 40 min repairing a topic, 20 min on current affairs or reasoning, 40 min on timed questions and 20 min checking answers."
+      ],
+      [
+        "8–14 February",
+        "Timed paper halves",
+        "From 8 to 14 February, use 75 min for each half-paper or topic drill and 45 min for review. The sitting is split across days. Record paper/set, section, correct/wrong/blank counts, time and one reason for each mistake."
+      ],
+      [
+        "15–20 February",
+        "Revision and taper",
+        "From 15 to 19 February, spend 40 min on weak topics, 35 min on mixed questions, 25 min checking and 20 min on current affairs or recall. On 20 February follow the lighter session below."
       ]
     ],
     "weeks": [
@@ -32237,70 +32599,98 @@
         "number": 2,
         "dates": "16-22 Nov",
         "title": "History and AP chronology",
-        "description": "Build an AP history/state-formation timeline. Start EO specialist notes, welfare programmes, and IPO physics foundations.",
+        "description": "Build an AP history/state-formation timeline. Start EO specialist notes, welfare programmes, and IPO physics foundations. For Group II, read Annexure II for 15 min. Take two in-scope questions per area from an older paper or your own bank for 20 min. Review reasoning for 25 min. Spend 30 min on the existing history lesson and 30 min repairing the two weakest topics.",
         "status": "planned"
       },
       {
         "number": 3,
         "dates": "23-29 Nov",
         "title": "India/AP economy and public finance",
-        "description": "National income, inflation, budgeting and development; AD banking/trade/accounting; solve statistics averages and dispersion.",
+        "description": "National income, inflation, budgeting and development; AD banking/trade/accounting; solve statistics averages and dispersion. For Group II, on Mon–Tue compare Mauryan and Gupta rule. Wed–Thu map Chola administration and Bhakti/Sufi traditions. Fri–Sat connect 1857, reform and the national movement. On Sunday reconstruct the chronology and retry two errors.",
         "status": "planned"
       },
       {
         "number": 4,
         "dates": "30 Nov-6 Dec",
         "title": "Geography and environment",
-        "description": "Use maps and diagrams; practise data interpretation. Review the first month with one timed paper and a syllabus-gap audit.",
+        "description": "Use maps and diagrams; practise data interpretation. Review the first month with one timed paper and a syllabus-gap audit. For Group II, on Mon–Tue sketch relief, rivers and monsoons. Wed–Thu place crops, industries and transport routes on India and AP maps. Fri–Sat explain migration and hazard exposure from the maps. Keep the scheduled Group I paper on Sunday.",
         "status": "planned"
       },
       {
         "number": 5,
         "dates": "7-13 Dec",
         "title": "Science, technology and current events",
-        "description": "Work through syllabus-linked science questions; deepen IPO engineering and management; revise AD computer basics efficiently.",
+        "description": "Work through syllabus-linked science questions; deepen IPO engineering and management; revise AD computer basics efficiently. For Group II, after Monday’s Group I paper review, study one topic each day. Begin with family and kinship, then cover caste and tribe, ethnicity and religion, gender and social institutions, child protection, and regionalism and communalism. End each comparison with one policy example.",
         "status": "planned"
       },
       {
         "number": 6,
         "dates": "14-20 Dec",
         "title": "Social justice and welfare",
-        "description": "Connect constitutional provisions to AP schemes and protection measures; compare similar Acts and institutions; continue specialist rotation.",
+        "description": "Connect constitutional provisions to AP schemes and protection measures; compare similar Acts and institutions; continue specialist rotation. For Group II, rotate AP, national and international developments. For each record the date, source, decision and likely consequence. Link one item per day to geography or society and update stale facts from a current official release.",
         "status": "planned"
       },
       {
         "number": 7,
         "dates": "21-27 Dec",
         "title": "Finish the first core pass",
-        "description": "Audit all common-core units and close high-value gaps first. Use one Sunday slot for a short answer outline, a language exercise and basic CPT operations. Unfinished specialist units remain on a separate backlog.",
+        "description": "Audit all common-core units and close high-value gaps first. Use one Sunday slot for a short answer outline, a language exercise and basic CPT operations. Unfinished specialist units remain on a separate backlog. For Group II, rotate assumptions and conclusions, deductive/inductive/abductive reasoning, series and coding, relations and shapes, rates and percentages, then tables and graphs. Repeat the two slowest item types on Sunday.",
         "status": "planned"
       },
       {
         "number": 8,
         "dates": "28 Dec-3 Jan",
         "title": "Revision cycle one",
-        "description": "Mixed timed sets, high-error chapters and current-affairs consolidation. Use previously attempted questions only for spaced revision, not as fresh mock scores.",
+        "description": "Mixed timed sets, high-error chapters and current-affairs consolidation. Use previously attempted questions only for spaced revision, not as fresh mock scores. For Group II, use Mon–Fri for one 15-question timed set per area. Compare accuracy and minutes per question. On Saturday repair your least accurate area and on Sunday redo missed items without notes.",
         "status": "planned"
       },
       {
         "number": 9,
         "dates": "4-10 Jan",
         "title": "Group I emphasis begins",
-        "description": "Raise Group I work to most of the two-hour budget. Take one untouched full 120-minute paper on Sunday and review it the next day; retain two short specialist maintenance slots.",
+        "description": "Raise Group I work to most of the two-hour budget. Take one untouched full 120-minute paper on Sunday and review it the next day; retain two short specialist maintenance slots. For Group II, use the 15-minute Group II slot for a timeline, a river map, a current-affairs card, a social safeguard and a logic problem on successive days. Keep the planned 120-minute Group I mock on 10 January.",
         "status": "planned"
       },
       {
         "number": 10,
         "dates": "11-17 Jan",
         "title": "Full-paper rehearsal",
-        "description": "Rehearse the two 120-minute Group I papers on separate days within the daily limit. Repair repeat errors and revise AP-specific facts. Do not describe these as a same-day full-exam simulation.",
+        "description": "Rehearse the two 120-minute Group I papers on separate days within the daily limit. Repair repeat errors and revise AP-specific facts. Do not describe these as a same-day full-exam simulation. For Group II, keep the full Group I review on 11 January, Paper I on 12 January and Paper II on 15 January with their next-day reviews. On other days use only the overlap slot to revisit one issue or map and log one error.",
         "status": "planned"
       },
       {
         "number": 11,
         "dates": "18-24 Jan",
         "title": "Final revision and screening",
-        "description": "Short notes, formulae, maps and error log; taper heavy testing in the last two days. Screening is scheduled for 24 January 2027; follow the hall-ticket instructions.",
+        "description": "Short notes, formulae, maps and error log; taper heavy testing in the last two days. Screening is scheduled for 24 January 2027; follow the hall-ticket instructions. For Group II, use the early-week overlap slot for already familiar history, map and reasoning cards. Follow the existing Group I taper on 22–23 January. Reserve 24 January for the Group I examination.",
+        "status": "planned"
+      },
+      {
+        "number": 12,
+        "dates": "25–31 Jan 2027",
+        "title": "Group II · Rebuild screening breadth",
+        "description": "From 25 to 31 January, spend 45 min on the day’s core theme, 25 min on a map or numeracy drill, 20 min on current affairs and 30 min on questions and corrections. Study chronology on Monday, society and safeguards on Tuesday, and AP geography on Wednesday. On Thursday work through a reasoning problem and a data table. On Friday check three dated events from AP, India and the world. Use Saturday for mixed recall and Sunday to compare your results across all five areas. Pair each day’s theme with a map or calculation and a dated news note.",
+        "status": "planned"
+      },
+      {
+        "number": 13,
+        "dates": "1–7 Feb 2027",
+        "title": "Group II · Five equal sections",
+        "description": "From 1 to 7 February, spend 40 min repairing a topic, 20 min on current affairs or reasoning, 40 min on timed questions and 20 min checking answers. Mon history, Tue geography, Wed society, Thu current affairs, Fri mental ability. Attempt 30 relevant questions in the daily question block, marking guesses. Sat repair the lowest two sections. Sun retry misses after a delay. Use current material for news.",
+        "status": "planned"
+      },
+      {
+        "number": 14,
+        "dates": "8–14 Feb 2027",
+        "title": "Group II · Two 75-question paper sessions",
+        "description": "From 8 to 14 February, use 75 min for each half-paper or topic drill and 45 min for review. The sitting is split across days. Record paper/set, section, correct/wrong/blank counts, time and one reason for each mistake. Mon 8 Feb attempt 2024 Q1–75 in 75 min, review for 45. Tue 9 Feb repeat with Q76–150. Use a neutral reader or unmarked practice set for timed work. Review history and geography on Wednesday and society on Thursday. On Friday update dated news, then redo logic and numeracy on Saturday. On Sunday compare your results across the five sections, accounting for deleted questions.",
+        "status": "planned"
+      },
+      {
+        "number": 15,
+        "dates": "15–20 Feb 2027",
+        "title": "Group II · Final recall and exam preparation",
+        "description": "From 15 to 19 February, spend 40 min on weak topics, 35 min on mixed questions, 25 min checking and 20 min on current affairs or recall. On 20 February follow the lighter session below. Mon repair the two weakest domains, Tue recall maps and dates, Wed review safeguards, Thu refresh dated news, Fri retry mixed reasoning errors. On Saturday 20 February, use 35 min for recall cards, 25 min simple reasoning, 20 min current notes, 20 min error log, 20 min hall-ticket/travel checks. Screening is on Sunday 21 February.",
         "status": "planned"
       }
     ],
@@ -32312,14 +32702,16 @@
       "Reattempt wrong questions after 2 days, 7 days and 21 days without looking at the answer. Keep fresh-paper mock scores separate from reattempt scores.",
       "For a 120-minute Group I paper, try roughly 70 minutes first pass, 40 revisits and 10 checking. For other posts, practise 75-minute half-papers plus 45-minute review within a two-hour day; these are sectional tests. A true 150-minute paper requires a separately available longer session. The official exam instructions take priority.",
       "Use attempted-question accuracy, net score, time overruns and repeat-error rate to choose the next week's topics. A useful personal target is at least 75% accuracy on attempted questions with declining avoidable errors; it is not an official cut-off or selection prediction.",
-      "For descriptive mains practice, plan the answer, state the central argument, support it with relevant AP/Indian examples and finish within the prescribed time/word limit. Build writing practice gradually rather than waiting for the screening result."
+      "For descriptive mains practice, plan the answer, state the central argument, support it with relevant AP/Indian examples and finish within the prescribed time/word limit. Build writing practice gradually rather than waiting for the screening result.",
+      "For Group II, practise all five 30-mark domains. Reserve the 2024 paper for February. It shows the accepted answers. For blind timing, ask a partner to present the four options without the key or use unseen model questions and check the official booklet afterwards."
     ],
     "weekly_review": [
       "Which current-syllabus units are complete, partial or untouched?",
       "What were my net score, attempted-question accuracy and time overruns?",
       "Which three repeated errors deserve the next week's first study blocks?",
       "Did I practise the specialist subject and qualifying language/CPT tasks?",
-      "Has APPSC published an exam date, syllabus change, correction window or action deadline that changes this plan?"
+      "Has APPSC published an exam date, syllabus change, correction window or action deadline that changes this plan?",
+      "For each Group II section, count attempted, correct, wrong and blank questions. Which section needs more practice time next week?"
     ]
   },
   "updates": [
@@ -32337,6 +32729,16 @@
       "published": "2026-10-13",
       "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Addendum_13102026.pdf",
       "effect": "07,08,19 reserved-category upper-age-relaxation candidates also considered for open competition. No syllabus/exam change."
+    },
+    {
+      "published": "2026-11-10",
+      "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf",
+      "effect": "APPSC scheduled Group II screening for 21 February 2027. Annexure II of notification 37/2026 sets five 30-mark areas."
+    },
+    {
+      "published": "2026-11-13",
+      "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Corrigendum_FRO_FSO_FBO_Group_II.pdf",
+      "effect": "APPSC changed the minimum age and service-rule references for Group II post code 05. The screening schedule and syllabus are unchanged."
     }
   ]
 }
