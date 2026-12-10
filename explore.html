@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#183d38">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'">
+  <meta name="description" content="Find APPSC study notes, topic quizzes, official previous papers and original timed sample papers by exam and subject.">
+  <title>Practice library · APPSC Study Desk</title>
+  <link rel="stylesheet" href="explore.css">
+  <script src="explore.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#library-content">Skip to results</a>
+  <header><div class="wrap mast"><a class="wordmark" href="./"><span class="monogram" aria-hidden="true">SD</span> APPSC Study Desk</a><a class="home-link" href="./">Study dashboard</a></div></header>
+  <main class="wrap" id="desk">
+    <div class="heading"><div><p class="kicker">EkalavyaLearn / Study resources</p><h1>Practice library</h1></div><p>Find a topic, practise a question or sit a timed paper.</p></div>
+    <nav class="views" aria-label="Practice library sections" id="view-links"></nav>
+    <form role="search" id="filters" hidden>
+      <label>Exam<select name="exam"></select></label>
+      <label>Subject<select name="subject"></select></label>
+      <label>Search<input name="q" type="search" placeholder="Topic, keyword or paper"></label>
+      <button class="solid" type="submit">Find</button>
+    </form>
+    <p id="filter-detail"></p>
+    <section id="library-content" tabindex="-1" aria-label="Practice library results"><p role="status">Opening the library…</p></section>
+    <noscript>Enable JavaScript to filter the library and use the quizzes.</noscript>
+  </main>
+  <footer class="wrap"><a href="./">Study dashboard</a><span>Independent study aid · EkalavyaLearn</span><a href="privacy.html">Privacy</a></footer>
+</body>
+</html>

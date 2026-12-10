@@ -1,0 +1,1617 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-12-10",
+  "paper_sets": [
+    {
+      "id": "g1-24-I",
+      "title": "Paper I · General Studies",
+      "stage": "Screening",
+      "exam_year": 2024,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "constitution",
+        "economy",
+        "geography",
+        "indian_history",
+        "environment"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/122023/InitialKeys/Gr-I-%20Initial%20Key-%20Paper-I-%20General%20Studies_com_122023_18032024.pdf",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/122023/FinalKeys/Group-I%20Paper-I%20Final%20KEY_122023_13042024.pdf",
+      "notes": "The booklet shows the initial key. Use the separate final key and match your booklet series before scoring.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-23-I",
+      "title": "Paper I · General Studies",
+      "stage": "Screening",
+      "exam_year": 2023,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "constitution",
+        "economy",
+        "geography",
+        "indian_history",
+        "environment"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/28_2022/FinalKeys/GS-1G-100%20GROUP-I%20PAPER-I%20FINAL%20KEY.pdf",
+      "key_url": null,
+      "notes": "APPSC's final-key file pairs stems with accepted answers. Use it for recall because original distractors are incomplete.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-24-II",
+      "title": "Paper II · General Aptitude",
+      "stage": "Screening",
+      "exam_year": 2024,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "science_technology",
+        "current_affairs"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/122023/InitialKeys/Gr-I-%20Initial%20Key-%20Paper-II-%20General%20Aptitude_com_122023_18032024.pdf",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/122023/FinalKeys/Group-I%20Paper-II%20Final%20Key_122023_13042024.pdf",
+      "notes": "The booklet shows the initial key. Use the separate final key and match your booklet series before scoring.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-23-II",
+      "title": "Paper II · General Aptitude",
+      "stage": "Screening",
+      "exam_year": 2023,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "science_technology",
+        "current_affairs"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/28_2022/FinalKeys/GS-1G-101%20GROUP-I%20PAPER-II%20FINAL%20KEY.pdf",
+      "key_url": null,
+      "notes": "APPSC's final-key file pairs stems with accepted answers. Use it for recall because original distractors are incomplete.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-25-essay",
+      "title": "Paper I · General Essay",
+      "stage": "Mains",
+      "exam_year": 2025,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "essay"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperI_General_Essay_122023_05052025.pdf",
+      "key_url": null,
+      "notes": "Official descriptive question booklet. Follow the choices and word limits printed in the paper. An official model-answer or marking scheme is unavailable here.",
+      "format": "descriptive",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-25-history",
+      "title": "Paper II · History, Culture and Geography",
+      "stage": "Mains",
+      "exam_year": 2025,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "ap_history",
+        "geography"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperII_History_Cultural_Geography_India_Andhra%20Pradesh_122023_06052025.pdf",
+      "key_url": null,
+      "notes": "Official descriptive question booklet. Follow the choices and word limits printed in the paper. An official model-answer or marking scheme is unavailable here.",
+      "format": "descriptive",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-25-polity",
+      "title": "Paper III · Polity, Constitution, Governance, Law and Ethics",
+      "stage": "Mains",
+      "exam_year": 2025,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "constitution"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperIIIPolityConstitutionGovernanceLawandEthics_122023_07052025.pdf",
+      "key_url": null,
+      "notes": "Official descriptive question booklet. Follow the choices and word limits printed in the paper. An official model-answer or marking scheme is unavailable here.",
+      "format": "descriptive",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-25-economy",
+      "title": "Paper IV · Economy and Development",
+      "stage": "Mains",
+      "exam_year": 2025,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "economy"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperIVEconomyandDevelopmentofIndiaandAndhraPradesh_122023_08052025.pdf",
+      "key_url": null,
+      "notes": "Official descriptive question booklet. Follow the choices and word limits printed in the paper. An official model-answer or marking scheme is unavailable here.",
+      "format": "descriptive",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-25-science",
+      "title": "Paper V · Science, Technology and Environment",
+      "stage": "Mains",
+      "exam_year": 2025,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "science_technology",
+        "environment"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperVScienceTechnologyandEnvironmentalIssues_122023_09052025.pdf",
+      "key_url": null,
+      "notes": "Official descriptive question booklet. Follow the choices and word limits printed in the paper. An official model-answer or marking scheme is unavailable here.",
+      "format": "descriptive",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-25-telugu",
+      "title": "Qualifying paper · Telugu",
+      "stage": "Mains",
+      "exam_year": 2025,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "telugu"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperinTelugu_122023_03052025.pdf",
+      "key_url": null,
+      "notes": "Official descriptive question booklet. Follow the choices and word limits printed in the paper. An official model-answer or marking scheme is unavailable here.",
+      "format": "descriptive",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g1-25-english",
+      "title": "Qualifying paper · English",
+      "stage": "Mains",
+      "exam_year": 2025,
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "english"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperinEnglish_122023_04052025.pdf",
+      "key_url": null,
+      "notes": "Official descriptive question booklet. Follow the choices and word limits printed in the paper. An official model-answer or marking scheme is unavailable here.",
+      "format": "descriptive",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "g2-2024",
+      "title": "Series A · Screening booklet and final key",
+      "stage": "Screening",
+      "exam_year": 2024,
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/112023/FinalKeys/Group-II_ScreeningTest_11_2023_FinalKey.pdf",
+      "key_url": null,
+      "notes": "Five subject blocks, 30 questions each. The final answers are boxed in the booklet. Cover them during recall. Notification 11/2023.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf"
+    },
+    {
+      "id": "g2-2019",
+      "title": "Set A · Screening final-key recall paper",
+      "stage": "Screening",
+      "exam_year": 2019,
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/Group-II/Set%20A%20-%20FINAL%20KEY.pdf",
+      "key_url": null,
+      "notes": "Historical scheme under 25/2018. APPSC's file omits many distractors. Use the accepted answers for recall and exclude deleted Q150.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf"
+    },
+    {
+      "id": "g2-2017",
+      "title": "Series A · Screening question booklet",
+      "stage": "Screening",
+      "exam_year": 2017,
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group-II%20Screening%20Test%20Not.No.18-2016.pdf",
+      "key_url": null,
+      "notes": "Historical scheme under 18/2016. Full options are present. A verified final scoring key is unavailable here.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf"
+    },
+    {
+      "id": "g2-25-I",
+      "title": "Paper I · Social and Cultural History of Andhra Pradesh and Indian Constitution",
+      "stage": "Mains",
+      "exam_year": 2025,
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "ap_history",
+        "constitution"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/112023/MainsFinalKeys_04042025/GroupIIMainsPaper_I_SeriesAFinalKey112023.pdf",
+      "key_url": null,
+      "notes": "Series A final key in question-paper format for notification 11/2023. Match the series and follow the final markings for deleted questions.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf"
+    },
+    {
+      "id": "g2-25-II",
+      "title": "Paper II · Indian and Andhra Pradesh Economy, Science and Technology",
+      "stage": "Mains",
+      "exam_year": 2025,
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "economy",
+        "science_technology"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/112023/MainsFinalKeys_04042025/Group_II_Mains_Paper_II_Series_A_FinalKey112023.pdf",
+      "key_url": null,
+      "notes": "Series A final key in question-paper format for notification 11/2023. Match the series and follow the final markings for deleted questions.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf"
+    },
+    {
+      "id": "welfare-17-screen",
+      "title": "Set A · Combined welfare officers screening",
+      "stage": "Historical screening",
+      "exam_year": 2017,
+      "post_ids": [
+        "welfare_officers"
+      ],
+      "subject_ids": [
+        "welfare",
+        "indian_history",
+        "aptitude"
+      ],
+      "paper_url": "https://psc.ap.gov.in/UserManuals/OWSA-555%20set%20A.PDF",
+      "key_url": "https://psc.ap.gov.in/UserManuals/Final%20Key_34.pdf",
+      "notes": "Earlier recruitment used a screening stage. Use these questions as topic practice for the current combined ASWO/ATWO written papers.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/ASWO_ATWO_262026.pdf"
+    },
+    {
+      "id": "welfare-17-I",
+      "title": "Paper I · General Studies and Mental Ability",
+      "stage": "Mains",
+      "exam_year": 2017,
+      "post_ids": [
+        "welfare_officers"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "geography",
+        "economy"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/GS_MA_27_09_2017.PDF",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/FinalKeyGSMA_22012018.pdf",
+      "notes": "Official combined welfare recruitment. Score with the linked final key, released in January 2018. Historical welfare policy questions refer to their exam year.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/ASWO_ATWO_262026.pdf"
+    },
+    {
+      "id": "welfare-17-II",
+      "title": "Paper II · AP History and Welfare",
+      "stage": "Mains",
+      "exam_year": 2017,
+      "post_ids": [
+        "welfare_officers"
+      ],
+      "subject_ids": [
+        "ap_history",
+        "welfare"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/SubjectPaper-II_27_09_2017.pdf",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/FinalkeyPaper-II_22012018.pdf",
+      "notes": "Official combined welfare recruitment. Score with the linked final key, released in January 2018. Historical welfare policy questions refer to their exam year.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/ASWO_ATWO_262026.pdf"
+    },
+    {
+      "id": "welfare-17-III",
+      "title": "Paper III · Constitution and Protection",
+      "stage": "Mains",
+      "exam_year": 2017,
+      "post_ids": [
+        "welfare_officers"
+      ],
+      "subject_ids": [
+        "constitution",
+        "welfare"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/Subject%20Paper-III-27_09_2017.PDF",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/FinalKeyPaper-III_22012018.pdf",
+      "notes": "Official combined welfare recruitment. Score with the linked final key, released in January 2018. Historical welfare policy questions refer to their exam year.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/ASWO_ATWO_262026.pdf"
+    },
+    {
+      "id": "eo-2023-I",
+      "title": "Paper I · General Studies and Mental Ability",
+      "stage": "Mains",
+      "exam_year": 2023,
+      "post_ids": [
+        "executive_officer"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "constitution",
+        "economy"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/General%20Studies_220223.pdf",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/24_2021/FinalKeys/6306801053_TNR_NEW_GSMA.pdf",
+      "notes": "Earlier EO recruitment under 24/2021. The paper carries the initial key. Score and resolve revised answers with the separate final key.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/EO_Grade_III_DetailedNotification_232026.pdf"
+    },
+    {
+      "id": "eo-2023-II",
+      "title": "Paper II · Hindu Philosophy and Temple System",
+      "stage": "Mains",
+      "exam_year": 2023,
+      "post_ids": [
+        "executive_officer"
+      ],
+      "subject_ids": [
+        "hindu_philosophy_temple"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/24_2021/InitialKeys/Hindu%20Philosophy_220223.pdf",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/24_2021/FinalKeys/6306801088_TNR_NEW_HinduPhilosophy.pdf",
+      "notes": "Earlier EO recruitment under 24/2021. The paper carries the initial key. Score and resolve revised answers with the separate final key.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/EO_Grade_III_DetailedNotification_232026.pdf"
+    },
+    {
+      "id": "eo-2026-I",
+      "title": "Paper I · General Studies and Mental Ability",
+      "stage": "Written exam",
+      "exam_year": 2026,
+      "post_ids": [
+        "executive_officer"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "constitution",
+        "economy"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/102025/Initialkeys/GSMA.pdf",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/102025/FinalKeys/GSMA.pdf",
+      "notes": "Earlier EO recruitment under 10/2025. The paper carries the initial key. Score and resolve revised answers with the separate final key.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/EO_Grade_III_DetailedNotification_232026.pdf"
+    },
+    {
+      "id": "eo-2026-II",
+      "title": "Paper II · Hindu Philosophy and Temple System",
+      "stage": "Written exam",
+      "exam_year": 2026,
+      "post_ids": [
+        "executive_officer"
+      ],
+      "subject_ids": [
+        "hindu_philosophy_temple"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/102025/Initialkeys/PaperII.pdf",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/102025/FinalKeys/PaperII.pdf",
+      "notes": "Earlier EO recruitment under 10/2025. The paper carries the initial key. Score and resolve revised answers with the separate final key.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/EO_Grade_III_DetailedNotification_232026.pdf"
+    },
+    {
+      "id": "eo-22-screen",
+      "title": "Screening · Final-key recall paper",
+      "stage": "Historical screening",
+      "exam_year": 2022,
+      "post_ids": [
+        "executive_officer"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "hindu_philosophy_temple"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/EO%20FINAL%20KEY_242021_27102022.pdf",
+      "key_url": null,
+      "notes": "Earlier recruitment 24/2021. Answers are visible. Use the final key as a solved revision resource.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/EO_Grade_III_DetailedNotification_232026.pdf"
+    },
+    {
+      "id": "ipo-23-gs",
+      "title": "Paper I · General Studies and Mental Ability",
+      "stage": "Written exam",
+      "exam_year": 2023,
+      "post_ids": [
+        "industrial_promotion_officer"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "constitution",
+        "economy"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/06_2022/FinalKeys/Paper%20I%20GSMA%20common%20for%20various%20posts_12122023.pdf",
+      "key_url": null,
+      "notes": "Notification 11/2022. APPSC's final-key PDF contains the questions and colour-marked answers. Hide the markings for a timed attempt.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/IPODetailedNotification_242026.pdf"
+    },
+    {
+      "id": "ipo-23-science",
+      "title": "Paper II · Applied Science",
+      "stage": "Written exam",
+      "exam_year": 2023,
+      "post_ids": [
+        "industrial_promotion_officer"
+      ],
+      "subject_ids": [
+        "mathematics",
+        "physics",
+        "chemistry",
+        "industrial_management",
+        "industrial_engineering",
+        "computer_basics"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/NonGazetted_11_2022/PC_07_112022/FinalKeys/Paper%20II%20Applied%20Science%20and%20Engineering.pdf",
+      "key_url": null,
+      "notes": "Notification 11/2022. APPSC's final-key PDF contains the questions and colour-marked answers. Hide the markings for a timed attempt.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/IPODetailedNotification_242026.pdf"
+    },
+    {
+      "id": "ad-19-gsma",
+      "title": "Paper I · General Studies and Mental Ability",
+      "stage": "Written exam",
+      "exam_year": 2019,
+      "post_ids": [
+        "assistant_director"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "geography",
+        "economy"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/GS-QA-14.05.19.pdf",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/GS_AEE_ACE_AD_FinalKey.pdf",
+      "notes": "Notification 04/2019. The solved question files generally omit distractors. Use the final-key answers for recall and worked calculations.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Assistant_Director_092026.pdf"
+    },
+    {
+      "id": "ad-19-economics",
+      "title": "Paper II · Economics",
+      "stage": "Written exam",
+      "exam_year": 2019,
+      "post_ids": [
+        "assistant_director"
+      ],
+      "subject_ids": [
+        "economics",
+        "accounting"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/Asst.Director%20Eco_Stat%20-Eco-Pap%202.PDF",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/Economics%20Final%20key.pdf",
+      "notes": "Notification 04/2019. The solved question files generally omit distractors. Use the final-key answers for recall and worked calculations. APPSC deleted economics Q127.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Assistant_Director_092026.pdf"
+    },
+    {
+      "id": "ad-19-statistics",
+      "title": "Paper III · Statistics",
+      "stage": "Written exam",
+      "exam_year": 2019,
+      "post_ids": [
+        "assistant_director"
+      ],
+      "subject_ids": [
+        "statistics"
+      ],
+      "paper_url": "https://psc.ap.gov.in/Documents/KEYS/Statistics-QP.PDF",
+      "key_url": "https://psc.ap.gov.in/Documents/KEYS/AEE_ACE_AD/Statistics-%20FINAL%20KEY.pdf",
+      "notes": "Notification 04/2019. The solved question files generally omit distractors. Use the final-key answers for recall and worked calculations.",
+      "format": "objective",
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Assistant_Director_092026.pdf"
+    }
+  ],
+  "sample_papers": [
+    {
+      "id": "sample-g1-screen",
+      "title": "Resources, institutions and reasoning",
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "constitution",
+        "geography",
+        "economy",
+        "indian_history",
+        "environment",
+        "aptitude",
+        "science_technology"
+      ],
+      "stage": "Screening",
+      "format": "objective",
+      "minutes": 10,
+      "instructions": "Allow 10 minutes for 10 original questions. Attempt the set before revealing the explanations. For this practice set award one point per correct answer, subtract one third per wrong answer and score blanks zero.",
+      "sections": [
+        {
+          "title": "General Studies",
+          "questions": [
+            {
+              "subject_id": "constitution",
+              "topic": "Executive accountability",
+              "prompt": "A council of ministers in a state loses the confidence of the elected house. To which body is it collectively responsible?",
+              "options": [
+                "Legislative Council",
+                "Legislative Assembly",
+                "High Court",
+                "State Election Commission"
+              ],
+              "answer_index": 1,
+              "explanation": "Article 164(2) makes the state council of ministers collectively responsible to the Legislative Assembly.",
+              "id": "sample-g1-screen-1"
+            },
+            {
+              "subject_id": "geography",
+              "topic": "Indian monsoon",
+              "prompt": "On the western side of the Western Ghats, moist air rises as it approaches the mountains. Which process most directly explains heavy rainfall there?",
+              "options": [
+                "Descending air warms at the surface",
+                "Cold ocean currents supply ice particles",
+                "Rising air cools until water vapour condenses",
+                "Earthquakes lift groundwater into clouds"
+              ],
+              "answer_index": 2,
+              "explanation": "Air forced upslope expands and cools. Condensation produces orographic rainfall on the windward slopes.",
+              "id": "sample-g1-screen-2"
+            },
+            {
+              "subject_id": "economy",
+              "topic": "Real and nominal growth",
+              "prompt": "A district's output rises from ₹100 crore to ₹110 crore at current prices. Its price index rises from 100 to 110 over the same period. What is the change in real output?",
+              "options": [
+                "0%",
+                "5%",
+                "10%",
+                "21%"
+              ],
+              "answer_index": 0,
+              "explanation": "Value the second year's output at base-year prices. 110 ÷ 1.10 = 100 crore, equal to the initial value.",
+              "id": "sample-g1-screen-3"
+            },
+            {
+              "subject_id": "indian_history",
+              "topic": "Chronology",
+              "prompt": "Which sequence runs from earliest to latest?",
+              "options": [
+                "Quit India → Civil Disobedience → Non-Cooperation",
+                "Civil Disobedience → Non-Cooperation → Quit India",
+                "Non-Cooperation → Quit India → Civil Disobedience",
+                "Non-Cooperation → Civil Disobedience → Quit India"
+              ],
+              "answer_index": 3,
+              "explanation": "Non-Cooperation began in 1920, Civil Disobedience in 1930 and Quit India in 1942.",
+              "id": "sample-g1-screen-4"
+            },
+            {
+              "subject_id": "environment",
+              "topic": "Watershed management",
+              "prompt": "Which intervention on a sloping rain-fed field would reduce surface runoff while increasing infiltration?",
+              "options": [
+                "Straight drains down the slope",
+                "Contour bunds across the slope",
+                "Paving soil between crop rows",
+                "Removing vegetative cover"
+              ],
+              "answer_index": 1,
+              "explanation": "Contour bunds slow overland flow across the slope and give rainwater time to enter the soil.",
+              "id": "sample-g1-screen-5"
+            }
+          ]
+        },
+        {
+          "title": "General Aptitude",
+          "questions": [
+            {
+              "subject_id": "aptitude",
+              "topic": "Ratios",
+              "prompt": "A training batch has women and men in the ratio 3:2. After 10 men join, their numbers are equal. How many people were in the original batch?",
+              "options": [
+                "25",
+                "40",
+                "50",
+                "60"
+              ],
+              "answer_index": 2,
+              "explanation": "Write the counts as 3k and 2k. Since 3k = 2k + 10, k = 10 and the initial total is 5k = 50.",
+              "id": "sample-g1-screen-6"
+            },
+            {
+              "subject_id": "aptitude",
+              "topic": "Logical deduction",
+              "prompt": "Every village in survey A has a tank. Some tank-owning villages have a clinic. Which conclusion must hold?",
+              "options": [
+                "Every survey A village has a clinic",
+                "Some survey A villages must have a clinic",
+                "Every tank-owning village belongs to survey A",
+                "A village without a tank cannot belong to survey A"
+              ],
+              "answer_index": 3,
+              "explanation": "The first premise puts all A villages inside the tank-owning set. A clinic could be located entirely outside A.",
+              "id": "sample-g1-screen-7"
+            },
+            {
+              "subject_id": "science_technology",
+              "topic": "Energy conversion",
+              "prompt": "A rooftop photovoltaic panel powers a pump. Which energy conversion occurs inside the panel?",
+              "options": [
+                "Sunlight to electrical energy",
+                "Electrical energy to moving water",
+                "Mechanical energy to sunlight",
+                "Heat to gravitational energy"
+              ],
+              "answer_index": 0,
+              "explanation": "Absorbed photons create mobile charge carriers in the solar cell. The electric motor converts electricity into mechanical work downstream.",
+              "id": "sample-g1-screen-8"
+            },
+            {
+              "subject_id": "aptitude",
+              "topic": "Reading data",
+              "prompt": "Cases pending at the start of a month were 240. During the month 180 new cases arrived and 210 were closed. What percentage of the available caseload was closed?",
+              "options": [
+                "87.5%",
+                "50%",
+                "75%",
+                "116.7%"
+              ],
+              "answer_index": 1,
+              "explanation": "Available caseload was 240 + 180 = 420. The closure share is 210 ÷ 420 = 50%.",
+              "id": "sample-g1-screen-9"
+            },
+            {
+              "subject_id": "science_technology",
+              "topic": "Public health data",
+              "prompt": "A screening test detects 90 of 100 people known to have a condition. What property is 90% in this group?",
+              "options": [
+                "Specificity",
+                "Prevalence",
+                "Sensitivity",
+                "Positive predictive value"
+              ],
+              "answer_index": 2,
+              "explanation": "Sensitivity is the fraction of true cases that the test identifies. Specificity would require a group known to be free of the condition.",
+              "id": "sample-g1-screen-10"
+            }
+          ]
+        }
+      ],
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf",
+      "scoring": {
+        "correct": 1,
+        "incorrect": -0.3333333333333333,
+        "blank": 0
+      }
+    },
+    {
+      "id": "sample-g2-screen",
+      "title": "Five screening subjects in ten questions",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "stage": "Screening",
+      "format": "objective",
+      "minutes": 10,
+      "instructions": "Allow 10 minutes for 10 original questions. Attempt the set before revealing the explanations. For this practice set award one point per correct answer, subtract one third per wrong answer and score blanks zero.",
+      "sections": [
+        {
+          "title": "Indian History",
+          "questions": [
+            {
+              "subject_id": "indian_history",
+              "topic": "Colonial taxation",
+              "prompt": "Which group was made responsible to the Company for a revenue amount fixed under the Bengal Permanent Settlement of 1793?",
+              "options": [
+                "Village panchayats",
+                "Zamindars",
+                "Individual ryots in Madras",
+                "Artisan guilds"
+              ],
+              "answer_index": 1,
+              "explanation": "The settlement fixed the government's demand on zamindars. Direct settlement with individual cultivators characterises the ryotwari system.",
+              "id": "sample-g2-screen-1"
+            },
+            {
+              "subject_id": "indian_history",
+              "topic": "Buddhist monuments",
+              "prompt": "At a Buddhist stupa, a path encircling the mound primarily enabled which practice?",
+              "options": [
+                "Fire sacrifice",
+                "Royal coronation",
+                "Circumambulation",
+                "Monastic voting"
+              ],
+              "answer_index": 2,
+              "explanation": "The path enabled pradakshina, ritual movement around the sacred monument.",
+              "id": "sample-g2-screen-2"
+            }
+          ]
+        },
+        {
+          "title": "Geography",
+          "questions": [
+            {
+              "subject_id": "geography",
+              "topic": "River landforms",
+              "prompt": "A river loses velocity on entering a relatively quiet sea and deposits sediment near its mouth. Which landform may develop?",
+              "options": [
+                "Cirque",
+                "Delta",
+                "Sea cliff",
+                "Hanging valley"
+              ],
+              "answer_index": 1,
+              "explanation": "As the river slows it can carry less sediment. Deposits accumulate and distributaries can form across the delta.",
+              "id": "sample-g2-screen-3"
+            },
+            {
+              "subject_id": "geography",
+              "topic": "Map scale",
+              "prompt": "Two towns are 4 cm apart on a map at scale 1:250,000. What straight-line distance separates them on the ground?",
+              "options": [
+                "1 km",
+                "100 km",
+                "10 km",
+                "25 km"
+              ],
+              "answer_index": 2,
+              "explanation": "1 cm represents 250,000 cm or 2.5 km. Four centimetres represent 10 km.",
+              "id": "sample-g2-screen-4"
+            }
+          ]
+        },
+        {
+          "title": "Indian Society",
+          "questions": [
+            {
+              "subject_id": "indian_society",
+              "topic": "Social mobility",
+              "prompt": "A small farmer's daughter grows up to become a civil engineer. Comparing their occupations illustrates which concept most directly?",
+              "options": [
+                "Spatial segregation",
+                "Intragenerational mobility",
+                "Seasonal migration",
+                "Intergenerational mobility"
+              ],
+              "answer_index": 3,
+              "explanation": "The comparison is between a parent and child. Intragenerational mobility follows the same person's changing position.",
+              "id": "sample-g2-screen-5"
+            },
+            {
+              "subject_id": "indian_society",
+              "topic": "Demographic measures",
+              "prompt": "Which ratio best measures age dependency in a population when working age is defined as 15–64?",
+              "options": [
+                "Population aged 0–14 and 65+ divided by population aged 15–64",
+                "All adults divided by total population",
+                "Employed people divided by labour force",
+                "Births divided by deaths"
+              ],
+              "answer_index": 0,
+              "explanation": "The demographic dependency ratio compares the two dependent-age groups with the working-age population. It uses ages rather than actual employment.",
+              "id": "sample-g2-screen-6"
+            }
+          ]
+        },
+        {
+          "title": "Current Affairs · dated events",
+          "questions": [
+            {
+              "subject_id": "current_affairs",
+              "topic": "Space missions · 2023",
+              "prompt": "Which achievement in August 2023 is commemorated by India's National Space Day on 23 August?",
+              "options": [
+                "Launch of India's first satellite",
+                "Chandrayaan-3's soft landing on the Moon",
+                "Insertion of Aditya-L1 into its halo orbit",
+                "First flight of PSLV"
+              ],
+              "answer_index": 1,
+              "explanation": "Chandrayaan-3 achieved its lunar soft landing on 23 August 2023. Keep the landing and launch dates distinct.",
+              "id": "sample-g2-screen-7",
+              "source_url": "https://www.isro.gov.in/ISRO_EN/National_space_day_2024_celebrations.html"
+            },
+            {
+              "subject_id": "current_affairs",
+              "topic": "Space missions · 2024",
+              "prompt": "Aditya-L1 entered its target halo orbit in January 2024. What is the mission primarily intended to observe?",
+              "options": [
+                "The lunar south pole",
+                "The Martian surface",
+                "The Sun",
+                "The rings of Saturn"
+              ],
+              "answer_index": 2,
+              "explanation": "Aditya-L1 is a solar observatory. Its location near the Sun–Earth L1 point supports sustained observation of the Sun.",
+              "id": "sample-g2-screen-8",
+              "source_url": "https://www.isro.gov.in/halo-orbit-insertion-adtya-l1.html"
+            }
+          ]
+        },
+        {
+          "title": "Mental Ability",
+          "questions": [
+            {
+              "subject_id": "aptitude",
+              "topic": "Successive percentages",
+              "prompt": "A fee rises by 20% and then falls by 20% of the revised amount. Compared with the original fee, it is now:",
+              "options": [
+                "4% lower",
+                "4% higher",
+                "Unchanged",
+                "8% lower"
+              ],
+              "answer_index": 0,
+              "explanation": "Start with 100. The rise gives 120, and the subsequent reduction leaves 96.",
+              "id": "sample-g2-screen-9"
+            },
+            {
+              "subject_id": "aptitude",
+              "topic": "Work rates",
+              "prompt": "A completes one job in 12 days and B in 6 days. Working together at constant rates, how long do they need?",
+              "options": [
+                "3 days",
+                "6 days",
+                "9 days",
+                "4 days"
+              ],
+              "answer_index": 3,
+              "explanation": "Their daily outputs sum to 1/12 + 1/6 = 1/4 of the job, so they need four days.",
+              "id": "sample-g2-screen-10"
+            }
+          ]
+        }
+      ],
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf",
+      "scoring": {
+        "correct": 1,
+        "incorrect": -0.3333333333333333,
+        "blank": 0
+      }
+    },
+    {
+      "id": "sample-welfare",
+      "title": "Hostel access, Andhra history and safeguards",
+      "post_ids": [
+        "welfare_officers"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "geography",
+        "ap_history",
+        "welfare",
+        "constitution"
+      ],
+      "stage": "Written exam",
+      "format": "objective",
+      "minutes": 8,
+      "instructions": "Allow 8 minutes for 8 original questions. Attempt the set before revealing the explanations. For this practice set award one point per correct answer, subtract one third per wrong answer and score blanks zero.",
+      "sections": [
+        {
+          "title": "General Studies and Mental Ability",
+          "questions": [
+            {
+              "subject_id": "aptitude",
+              "topic": "Interpreting welfare data",
+              "prompt": "A hostel has 120 sanctioned places, 90 occupied places and 75 residents present today. What is its occupancy rate using occupied places?",
+              "options": [
+                "62.5%",
+                "75%",
+                "80%",
+                "83.3%"
+              ],
+              "answer_index": 1,
+              "explanation": "The denominator is sanctioned places. Occupancy is 90 ÷ 120 = 75%. Daily attendance would answer a different question.",
+              "id": "sample-welfare-1"
+            },
+            {
+              "subject_id": "geography",
+              "topic": "Access to services",
+              "prompt": "Two hamlets are equally distant from a hostel on a map. One route floods for three months each year. Which extra measure best compares practical access?",
+              "options": [
+                "Village name length",
+                "District area",
+                "Seasonal door-to-door travel time",
+                "Total state rainfall"
+              ],
+              "answer_index": 2,
+              "explanation": "Travel time through the actual transport network captures seasonal barriers that straight-line distance misses.",
+              "id": "sample-welfare-2"
+            }
+          ]
+        },
+        {
+          "title": "Andhra history and welfare administration",
+          "questions": [
+            {
+              "subject_id": "ap_history",
+              "topic": "State formation",
+              "prompt": "Which event took place in 1953?",
+              "options": [
+                "Creation of Andhra State with Kurnool as capital",
+                "Creation of Andhra Pradesh with Hyderabad as capital",
+                "Creation of Telangana State",
+                "Formation of the States Reorganisation Commission in 1947"
+              ],
+              "answer_index": 0,
+              "explanation": "Andhra State came into being in 1953. Andhra Pradesh was formed in 1956 when Andhra State and the Telangana region of Hyderabad State were brought together.",
+              "id": "sample-welfare-3"
+            },
+            {
+              "subject_id": "welfare",
+              "topic": "Targeting errors",
+              "prompt": "An eligible student who applied on time was omitted from a hostel admission list because her name was misspelled. Which type of error occurred?",
+              "options": [
+                "Inclusion error",
+                "Sampling variance",
+                "Double counting",
+                "Exclusion error"
+              ],
+              "answer_index": 3,
+              "explanation": "An eligible person was left out. An inclusion error admits an ineligible person. A correction channel and reconciliation of names could address this case.",
+              "id": "sample-welfare-4"
+            },
+            {
+              "subject_id": "welfare",
+              "topic": "Programme evaluation",
+              "prompt": "A district supplied 500 additional study lamps to hostels. Which indicator would help evaluate an educational outcome beyond delivery?",
+              "options": [
+                "Number of purchase orders",
+                "Change in student learning measured with comparable assessments",
+                "Weight of packaging",
+                "Number of lamps dispatched"
+              ],
+              "answer_index": 1,
+              "explanation": "Comparable learning assessments measure a student outcome. Dispatch totals measure delivery. To interpret a change causally one would also need a credible comparison.",
+              "id": "sample-welfare-5"
+            }
+          ]
+        },
+        {
+          "title": "Constitution and protective measures",
+          "questions": [
+            {
+              "subject_id": "constitution",
+              "topic": "Directive Principles",
+              "prompt": "Which article directs the State to promote the educational and economic interests of weaker sections, particularly Scheduled Castes and Scheduled Tribes?",
+              "options": [
+                "Article 17",
+                "Article 32",
+                "Article 46",
+                "Article 280"
+              ],
+              "answer_index": 2,
+              "explanation": "Article 46 is the Directive Principle with this wording. Article 17 abolishes untouchability.",
+              "id": "sample-welfare-6"
+            },
+            {
+              "subject_id": "constitution",
+              "topic": "Abolition of untouchability",
+              "prompt": "A question asks for the constitutional provision abolishing untouchability in any form. Which article should you identify?",
+              "options": [
+                "Article 17",
+                "Article 21A",
+                "Article 40",
+                "Article 51A"
+              ],
+              "answer_index": 0,
+              "explanation": "Article 17 abolishes untouchability and forbids its practice in any form. A prohibition on access must be analysed against the applicable facts and law.",
+              "id": "sample-welfare-7"
+            },
+            {
+              "subject_id": "welfare",
+              "topic": "Choosing denominators",
+              "prompt": "District A enrolled 80 of 100 eligible students. District B enrolled 120 of 200. Which statement is supported?",
+              "options": [
+                "B has a higher coverage rate",
+                "Both have equal coverage",
+                "A enrolled more students",
+                "B enrolled more students, while A covered a greater share"
+              ],
+              "answer_index": 3,
+              "explanation": "Compare 80% with 60%. Absolute enrolment is greater in B, while enrolment relative to the eligible population is higher in A.",
+              "id": "sample-welfare-8"
+            }
+          ]
+        }
+      ],
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/ASWO_ATWO_262026.pdf",
+      "scoring": {
+        "correct": 1,
+        "incorrect": -0.3333333333333333,
+        "blank": 0
+      }
+    },
+    {
+      "id": "sample-eo",
+      "title": "Temple spaces, traditions and office records",
+      "post_ids": [
+        "executive_officer"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "constitution",
+        "hindu_philosophy_temple"
+      ],
+      "stage": "Written exam",
+      "format": "objective",
+      "minutes": 8,
+      "instructions": "Allow 8 minutes for 8 original questions. Attempt the set before revealing the explanations. For this practice set award one point per correct answer, subtract one third per wrong answer and score blanks zero.",
+      "sections": [
+        {
+          "title": "General Studies and Mental Ability",
+          "questions": [
+            {
+              "subject_id": "aptitude",
+              "topic": "Cash reconciliation",
+              "prompt": "Opening cash was ₹8,000, documented receipts were ₹7,500 and documented payments were ₹4,200. What balance should the closing cash book show?",
+              "options": [
+                "₹3,300",
+                "₹11,300",
+                "₹15,500",
+                "₹19,700"
+              ],
+              "answer_index": 1,
+              "explanation": "Opening cash plus receipts less payments gives 8,000 + 7,500 − 4,200 = ₹11,300.",
+              "id": "sample-eo-1"
+            },
+            {
+              "subject_id": "aptitude",
+              "topic": "Percentage change",
+              "prompt": "Visitors to a temple rose from 2,400 on Saturday to 3,000 on Sunday. What was the percentage increase from Saturday?",
+              "options": [
+                "20%",
+                "60%",
+                "25%",
+                "125%"
+              ],
+              "answer_index": 2,
+              "explanation": "The increase is 600. Dividing by the initial 2,400 gives 0.25 or 25%.",
+              "id": "sample-eo-2"
+            },
+            {
+              "subject_id": "constitution",
+              "topic": "Religious freedom",
+              "prompt": "Which article of the Constitution protects freedom of conscience and the right to profess, practise and propagate religion, subject to its stated limits?",
+              "options": [
+                "Article 14",
+                "Article 25",
+                "Article 40",
+                "Article 280"
+              ],
+              "answer_index": 1,
+              "explanation": "Article 25(1) protects those freedoms subject to public order, morality, health and the other provisions of Part III.",
+              "id": "sample-eo-3"
+            }
+          ]
+        },
+        {
+          "title": "Hindu philosophy and temple system",
+          "questions": [
+            {
+              "subject_id": "hindu_philosophy_temple",
+              "topic": "Temple architecture",
+              "prompt": "In a South Indian temple, which term denotes the innermost sanctum housing the principal deity?",
+              "options": [
+                "Gopuram",
+                "Prakara",
+                "Mandapa",
+                "Garbhagriha"
+              ],
+              "answer_index": 3,
+              "explanation": "The garbhagriha is the sanctum. The gopuram is a gateway tower, the prakara an enclosure and the mandapa a pillared hall.",
+              "id": "sample-eo-4"
+            },
+            {
+              "subject_id": "hindu_philosophy_temple",
+              "topic": "Bhakti traditions",
+              "prompt": "Which pairing correctly connects a Tamil devotional tradition with its central deity?",
+              "options": [
+                "Alvars — Vishnu",
+                "Nayanmars — Vishnu",
+                "Alvars — Shiva",
+                "Nayanmars — Indra"
+              ],
+              "answer_index": 0,
+              "explanation": "The Alvars are associated with Vaishnava devotion to Vishnu. The Nayanmars are associated with Shaiva devotion to Shiva.",
+              "id": "sample-eo-5"
+            },
+            {
+              "subject_id": "hindu_philosophy_temple",
+              "topic": "Schools of Vedanta",
+              "prompt": "Which teacher is especially associated with Vishishtadvaita Vedanta?",
+              "options": [
+                "Madhva",
+                "Patanjali",
+                "Ramanuja",
+                "Kanada"
+              ],
+              "answer_index": 2,
+              "explanation": "Ramanuja expounded Vishishtadvaita, or qualified non-dualism. Madhva is associated with Dvaita.",
+              "id": "sample-eo-6"
+            },
+            {
+              "subject_id": "hindu_philosophy_temple",
+              "topic": "Temple inscriptions",
+              "prompt": "An inscription records a donor endowing land and directing that its produce sustain a perpetual lamp. Which conclusion follows directly?",
+              "options": [
+                "All local land belonged to the temple",
+                "The inscription records a grant tied to a specified ritual expense",
+                "Every donor was a king",
+                "The inscription is an annual audited balance sheet"
+              ],
+              "answer_index": 1,
+              "explanation": "The inscription supports a specific relationship between a donated asset and its intended ritual use. General ownership and the outcome of every year's expenditure need additional evidence.",
+              "id": "sample-eo-7"
+            },
+            {
+              "subject_id": "hindu_philosophy_temple",
+              "topic": "Temple ritual",
+              "prompt": "Which term generally describes ritual bathing of the consecrated image?",
+              "options": [
+                "Abhisheka",
+                "Pradakshina",
+                "Darshana",
+                "Dhvajarohana"
+              ],
+              "answer_index": 0,
+              "explanation": "Abhisheka denotes ceremonial bathing. Pradakshina is circumambulation and dhvajarohana is flag-hoisting.",
+              "id": "sample-eo-8"
+            }
+          ]
+        }
+      ],
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/EO_Grade_III_DetailedNotification_232026.pdf",
+      "scoring": {
+        "correct": 1,
+        "incorrect": -0.3333333333333333,
+        "blank": 0
+      }
+    },
+    {
+      "id": "sample-ipo",
+      "title": "Factory calculations and applied science",
+      "post_ids": [
+        "industrial_promotion_officer"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "mathematics",
+        "physics",
+        "chemistry",
+        "industrial_management",
+        "industrial_engineering",
+        "computer_basics"
+      ],
+      "stage": "Written exam",
+      "format": "objective",
+      "minutes": 8,
+      "instructions": "Allow 8 minutes for 8 original questions. Attempt the set before revealing the explanations. For this practice set award one point per correct answer, subtract one third per wrong answer and score blanks zero.",
+      "sections": [
+        {
+          "title": "General Studies and Mental Ability",
+          "questions": [
+            {
+              "subject_id": "aptitude",
+              "topic": "Production data",
+              "prompt": "A unit produces 480 usable pieces in 6 hours. At the same rate, how many usable pieces will it produce in 7.5 hours?",
+              "options": [
+                "540",
+                "560",
+                "600",
+                "640"
+              ],
+              "answer_index": 2,
+              "explanation": "Output is 480 ÷ 6 = 80 pieces per hour. At that rate, 7.5 hours yields 600 pieces.",
+              "id": "sample-ipo-1"
+            },
+            {
+              "subject_id": "aptitude",
+              "topic": "Weighted percentages",
+              "prompt": "Unit A made 100 items with 2 defects. Unit B made 300 with 6 defects. What is the combined defect rate?",
+              "options": [
+                "2%",
+                "4%",
+                "6%",
+                "8%"
+              ],
+              "answer_index": 0,
+              "explanation": "There are 8 defects among 400 items, so the rate is 8 ÷ 400 = 0.02.",
+              "id": "sample-ipo-2"
+            }
+          ]
+        },
+        {
+          "title": "Applied Science · six subject areas",
+          "questions": [
+            {
+              "subject_id": "mathematics",
+              "topic": "Marginal cost",
+              "prompt": "If total cost in rupees is C(x) = 500 + 4x + 0.1x², what is the marginal cost at x = 20?",
+              "options": [
+                "₹4 per unit",
+                "₹6 per unit",
+                "₹44 per unit",
+                "₹8 per unit"
+              ],
+              "answer_index": 3,
+              "explanation": "Differentiate to get C′(x) = 4 + 0.2x. At x = 20 the marginal cost is ₹8 per unit.",
+              "id": "sample-ipo-3"
+            },
+            {
+              "subject_id": "physics",
+              "topic": "Power and efficiency",
+              "prompt": "A motor draws 2.0 kW of electrical power and delivers 1.5 kW of mechanical power at its shaft. What is its efficiency?",
+              "options": [
+                "25%",
+                "75%",
+                "50%",
+                "133%"
+              ],
+              "answer_index": 1,
+              "explanation": "Efficiency is useful output power divided by input power, or 1.5 ÷ 2 = 0.75.",
+              "id": "sample-ipo-4"
+            },
+            {
+              "subject_id": "chemistry",
+              "topic": "Acids and bases",
+              "prompt": "For dilute aqueous solutions at the same temperature, how does hydrogen-ion concentration at pH 3 compare with pH 5?",
+              "options": [
+                "2 times as high",
+                "One hundredth as high",
+                "100 times as high",
+                "The same"
+              ],
+              "answer_index": 2,
+              "explanation": "pH is a negative base-ten logarithm. A fall of two pH units corresponds to a hundredfold increase in hydrogen-ion concentration in dilute solution.",
+              "id": "sample-ipo-5"
+            },
+            {
+              "subject_id": "industrial_management",
+              "topic": "Break-even analysis",
+              "prompt": "Annual fixed cost is ₹1,20,000. Selling price per unit is ₹80 and variable cost is ₹50. At what output does revenue equal total cost?",
+              "options": [
+                "1,500 units",
+                "2,400 units",
+                "6,000 units",
+                "4,000 units"
+              ],
+              "answer_index": 3,
+              "explanation": "Contribution is ₹30 per unit. The break-even quantity is ₹1,20,000 ÷ ₹30 = 4,000 units.",
+              "id": "sample-ipo-6"
+            },
+            {
+              "subject_id": "industrial_engineering",
+              "topic": "Line capacity",
+              "prompt": "Three consecutive workstations can process 30, 20 and 25 units an hour. With one machine at each station and no losses, what limits sustained line output?",
+              "options": [
+                "Station 2 at 20 units/hour",
+                "Station 1 at 30 units/hour",
+                "Their average of 25 units/hour",
+                "Their sum of 75 units/hour"
+              ],
+              "answer_index": 0,
+              "explanation": "Every item passes all three stations. The second station has the lowest capacity and sets the steady-state maximum.",
+              "id": "sample-ipo-7"
+            },
+            {
+              "subject_id": "computer_basics",
+              "topic": "Database keys",
+              "prompt": "Each machine record needs one field that remains unique and stable when its operator or location changes. Which field is the best primary key?",
+              "options": [
+                "Operator's given name",
+                "Permanent machine ID",
+                "Current room",
+                "Model name"
+              ],
+              "answer_index": 1,
+              "explanation": "A primary key must identify a record uniquely. Several machines may share a model, room or operator, and assignments can change.",
+              "id": "sample-ipo-8"
+            }
+          ]
+        }
+      ],
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/IPODetailedNotification_242026.pdf",
+      "scoring": {
+        "correct": 1,
+        "incorrect": -0.3333333333333333,
+        "blank": 0
+      }
+    },
+    {
+      "id": "sample-ad",
+      "title": "Prices, public accounts and statistical inference",
+      "post_ids": [
+        "assistant_director"
+      ],
+      "subject_ids": [
+        "aptitude",
+        "economics",
+        "accounting",
+        "statistics"
+      ],
+      "stage": "Written exam",
+      "format": "objective",
+      "minutes": 9,
+      "instructions": "Allow 9 minutes for 9 original questions. Attempt the set before revealing the explanations. For this practice set award one point per correct answer, subtract one third per wrong answer and score blanks zero.",
+      "sections": [
+        {
+          "title": "General Studies and Mental Ability",
+          "questions": [
+            {
+              "subject_id": "aptitude",
+              "topic": "Base-year comparisons",
+              "prompt": "A programme's spending index rises from 120 to 150 in one year. What is the percentage increase relative to the earlier year?",
+              "options": [
+                "20%",
+                "30%",
+                "25%",
+                "50%"
+              ],
+              "answer_index": 2,
+              "explanation": "The increase is 30 index points. Dividing 30 by the initial index of 120 gives 25%.",
+              "id": "sample-ad-1"
+            },
+            {
+              "subject_id": "aptitude",
+              "topic": "Reading official data",
+              "prompt": "The number of registered enterprises increases after enrolment becomes easier. Which conclusion is justified by that count alone?",
+              "options": [
+                "Every additional registration is a new enterprise",
+                "Registered enterprises increased, possibly due to improved coverage",
+                "Productivity per enterprise rose",
+                "Output increased by the same proportion"
+              ],
+              "answer_index": 1,
+              "explanation": "A wider register can include existing enterprises. Production and productivity require independent measures.",
+              "id": "sample-ad-2"
+            }
+          ]
+        },
+        {
+          "title": "Economics",
+          "questions": [
+            {
+              "subject_id": "economics",
+              "topic": "Elasticity",
+              "prompt": "At a point on a demand curve, a 1% increase in price causes a 1.5% fall in quantity, other things equal. How would a small price rise affect total revenue near that point?",
+              "options": [
+                "Revenue falls because demand is elastic",
+                "Revenue rises because demand is elastic",
+                "Revenue is constant",
+                "Revenue falls because supply is inelastic"
+              ],
+              "answer_index": 0,
+              "explanation": "The absolute price elasticity is 1.5. The proportional loss in quantity exceeds the gain in price near that point.",
+              "id": "sample-ad-3"
+            },
+            {
+              "subject_id": "economics",
+              "topic": "National accounts",
+              "prompt": "A mill purchases wheat for ₹200 and sells the flour it produces for ₹275 with no other intermediate inputs. What is the mill's gross value added?",
+              "options": [
+                "₹475",
+                "₹275",
+                "₹200",
+                "₹75"
+              ],
+              "answer_index": 3,
+              "explanation": "Gross value added equals output value minus intermediate consumption. Subtract the ₹200 wheat input from ₹275 output.",
+              "id": "sample-ad-4"
+            },
+            {
+              "subject_id": "accounting",
+              "topic": "Accrual accounting",
+              "prompt": "A department pays ₹24,000 on 1 January for twelve months of insurance. With monthly accrual accounting, what expense belongs to January?",
+              "options": [
+                "₹24,000",
+                "₹2,000",
+                "₹0",
+                "₹22,000"
+              ],
+              "answer_index": 1,
+              "explanation": "One month of coverage has been consumed. ₹24,000 ÷ 12 gives ₹2,000 expense, with ₹22,000 remaining prepaid.",
+              "id": "sample-ad-5"
+            }
+          ]
+        },
+        {
+          "title": "Statistics",
+          "questions": [
+            {
+              "subject_id": "statistics",
+              "topic": "Stratified estimation",
+              "prompt": "Sixty percent of households are rural with a sample mean income of ₹10,000. Forty percent are urban with a sample mean of ₹20,000. What is the population-weighted estimate?",
+              "options": [
+                "₹15,000",
+                "₹16,000",
+                "₹14,000",
+                "₹30,000"
+              ],
+              "answer_index": 2,
+              "explanation": "Use population shares as weights. 0.6 × 10,000 + 0.4 × 20,000 = ₹14,000.",
+              "id": "sample-ad-6"
+            },
+            {
+              "subject_id": "statistics",
+              "topic": "Sampling variation",
+              "prompt": "Under independent simple random sampling from a large population with unchanged variance, what happens to the standard error of the mean when n rises from 100 to 400?",
+              "options": [
+                "It halves",
+                "It doubles",
+                "It falls to one quarter",
+                "It stays constant"
+              ],
+              "answer_index": 0,
+              "explanation": "The standard error is proportional to 1 divided by the square root of n. Quadrupling n halves it.",
+              "id": "sample-ad-7"
+            },
+            {
+              "subject_id": "statistics",
+              "topic": "Hypothesis tests",
+              "prompt": "Which example is a Type I error?",
+              "options": [
+                "Keeping a true null hypothesis",
+                "Failing to reject a false null hypothesis",
+                "Rejecting a false null hypothesis",
+                "Rejecting a true null hypothesis"
+              ],
+              "answer_index": 3,
+              "explanation": "A Type I error is a false positive. The test rejects H₀ even though H₀ is true.",
+              "id": "sample-ad-8"
+            },
+            {
+              "subject_id": "statistics",
+              "topic": "Index numbers",
+              "prompt": "In the base period households bought two units of A at ₹10 and one unit of B at ₹20. Current prices are ₹12 and ₹24. What is the Laspeyres price index with base 100?",
+              "options": [
+                "110",
+                "120",
+                "125",
+                "140"
+              ],
+              "answer_index": 1,
+              "explanation": "Price the base-period basket in each period. Current cost is 2×12 + 24 = 48, base cost is 2×10 + 20 = 40, and 100×48/40 = 120.",
+              "id": "sample-ad-9"
+            }
+          ]
+        }
+      ],
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Assistant_Director_092026.pdf",
+      "scoring": {
+        "correct": 1,
+        "incorrect": -0.3333333333333333,
+        "blank": 0
+      }
+    },
+    {
+      "id": "sample-g1-mains",
+      "title": "Writing clinic · accountability, development and water",
+      "post_ids": [
+        "group_i"
+      ],
+      "subject_ids": [
+        "constitution",
+        "economy",
+        "essay"
+      ],
+      "stage": "Mains",
+      "format": "descriptive",
+      "minutes": 36,
+      "instructions": "Allow 12 minutes for each response. Draft yours before opening the model. Award one practice point for each marking point you addressed, up to four per response. These examples illustrate possible answers and the rubric is editorial.",
+      "sections": [
+        {
+          "title": "Three original writing tasks",
+          "questions": [
+            {
+              "subject_id": "constitution",
+              "topic": "Accountability and administration",
+              "prompt": "In about 100 words, explain how social audits can improve a district public-works programme. Identify one limitation and one remedy.",
+              "model_answer": "A social audit gives residents a way to compare official records with work they can inspect. A village meeting could compare a muster roll against workers’ accounts and check whether the recorded asset exists. Publishing the records early, in the local language, helps workers prepare specific questions. Fear of retaliation may silence the workers most affected. An independent facilitator and a confidential way to give evidence can widen participation. The district should assign each finding to an officer with a deadline, publish the action taken and let residents challenge an unresolved finding. The audit has value when evidence produces a correction.",
+              "marking_points": [
+                "Identify what a social audit checks and who participates.",
+                "Connect a concrete record to a field check.",
+                "Give a practical safeguard for a stated limitation.",
+                "Explain how findings lead to a remedy."
+              ],
+              "id": "sample-g1-mains-1"
+            },
+            {
+              "subject_id": "economy",
+              "topic": "Growth and distribution",
+              "prompt": "Two equally populated districts report mean monthly incomes of ₹12,000 and ₹18,000. In about 100 words, explain what the combined mean tells a policymaker and what else they should examine.",
+              "model_answer": "The pooled mean is ₹15,000 because the districts have equal populations. It summarises income per person across both districts, but individual incomes need not cluster near it. A few very high incomes could lift a district’s mean even if most residents earn much less. District medians, decile shares and poverty rates would reveal different parts of the distribution. Adjusting for local prices would make purchasing power more comparable. A policymaker could then target support where low real incomes are concentrated. The ability to explain a disparity also depends on data about occupations, working hours and survey coverage.",
+              "marking_points": [
+                "Derive the ₹15,000 population-weighted mean.",
+                "Explain one limitation of the average.",
+                "Name at least two complementary measures and what they reveal.",
+                "Link the additional evidence to an implementable decision."
+              ],
+              "id": "sample-g1-mains-2"
+            },
+            {
+              "subject_id": "essay",
+              "topic": "Developing an argument",
+              "prompt": "In about 100 words, write an opening paragraph for an essay on the proposition that protecting village tanks is a district development priority. State a thesis, identify a competing demand and indicate how the essay will judge success.",
+              "model_answer": "A village tank can irrigate fields, slow runoff and provide a reserve when the rains arrive late. Its protection therefore deserves a place in district development planning alongside roads and new irrigation works. Yet desilting every tank can use scarce funds while upstream encroachment or a damaged feeder channel still prevents storage. A defensible priority starts with the catchment, asks whose water security improves and budgets for maintenance. I would judge a restoration programme by storage retained through the dry season, access for tail-end farmers and the cost of keeping the system working across several monsoons.",
+              "marking_points": [
+                "State a defensible thesis.",
+                "Explain at least two functions of tanks.",
+                "Address an opportunity cost or implementation trade-off.",
+                "Propose measurable criteria to develop in the essay."
+              ],
+              "id": "sample-g1-mains-3"
+            }
+          ]
+        }
+      ],
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    }
+  ]
+}
