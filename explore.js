@@ -392,12 +392,12 @@
     }
   });
   async function readJson(file) {
-    const response = await fetch(file);
+    const response = await fetch(file, {cache: 'no-cache'});
     if (!response.ok) throw new Error('Could not load ' + file);
     return response.json();
   }
   async function load() {
-    const [base,catalog] = await Promise.allSettled([readJson('content.json'),readJson('papers.json')]);
+    const [base,catalog] = await Promise.allSettled([readJson('content.json'),readJson('papers.json?v=20261210')]);
     if (base.status !== 'fulfilled') {
       results.innerHTML = '<p class="empty">The study content could not be loaded. <button class="light" id="retry">Try again</button></p>';return;
     }
