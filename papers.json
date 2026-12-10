@@ -1612,6 +1612,2206 @@
         }
       ],
       "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_I_07_2026.pdf"
+    },
+    {
+      "id": "sample-g2-full",
+      "title": "Group II screening · full-length mock 1",
+      "post_ids": [
+        "group_ii"
+      ],
+      "subject_ids": [
+        "indian_history",
+        "geography",
+        "indian_society",
+        "current_affairs",
+        "aptitude"
+      ],
+      "stage": "Screening",
+      "format": "objective",
+      "minutes": 150,
+      "instructions": "Set aside 150 uninterrupted minutes for this original 150-question screening mock. Each of the five subjects carries 30 marks. Award one mark per correct answer, deduct one third per wrong answer and score blanks zero. Record your choices before revealing the key. For a two-hour study session, complete up to 120 questions today and the remainder tomorrow. Record a split attempt as practice. Current-affairs questions refer to the dates in their stems and cite the reporting institutions.",
+      "scoring": {
+        "correct": 1,
+        "incorrect": -0.3333333333333333,
+        "blank": 0
+      },
+      "sections": [
+        {
+          "title": "Indian History",
+          "subject_id": "indian_history",
+          "questions": [
+            {
+              "id": "sample-g2-full-1",
+              "subject_id": "indian_history",
+              "topic": "Urban archaeology",
+              "prompt": "A settlement has covered street drains connected to bathing platforms inside houses. Which feature of mature Harappan towns does this evidence support?",
+              "options": [
+                "Coordinated urban drainage",
+                "Iron plough agriculture",
+                "Universal royal palaces",
+                "A script deciphered from tablets"
+              ],
+              "answer_index": 0,
+              "explanation": "The connections between household drains and street channels reveal planning across individual property boundaries."
+            },
+            {
+              "id": "sample-g2-full-2",
+              "subject_id": "indian_history",
+              "topic": "Vedic literature",
+              "prompt": "A researcher studying the earliest Vedic hymns would begin with which collection?",
+              "options": [
+                "Rajatarangini",
+                "Arthashastra",
+                "Rigveda",
+                "Tripitaka"
+              ],
+              "answer_index": 2,
+              "explanation": "The Rigveda is the oldest collection of Vedic hymns. The other works belong to different periods and traditions."
+            },
+            {
+              "id": "sample-g2-full-3",
+              "subject_id": "indian_history",
+              "topic": "Early states",
+              "prompt": "Which development most directly helped Magadha project power across the middle Ganga plain?",
+              "options": [
+                "Access to river routes and the resources of its hinterland",
+                "Direct access to copper mines in the Aravallis alone",
+                "A capital on the trade routes west of the Indus",
+                "Dominance over maritime trade through the west coast"
+              ],
+              "answer_index": 0,
+              "explanation": "River transport aided movement of supplies and troops. Productive land and access to resources supported sustained expansion."
+            },
+            {
+              "id": "sample-g2-full-4",
+              "subject_id": "indian_history",
+              "topic": "Buddhism",
+              "prompt": "Which statement pairs a Buddhist teaching with its meaning?",
+              "options": [
+                "Sangha — hereditary ruling lineage",
+                "Middle Path — avoiding extremes of indulgence and self-mortification",
+                "Nirvana — performance of a royal sacrifice",
+                "Four Noble Truths — four orders of Vedic priests"
+              ],
+              "answer_index": 1,
+              "explanation": "The Middle Path rejects the two extremes. The Four Noble Truths address suffering, its cause, cessation and the path."
+            },
+            {
+              "id": "sample-g2-full-5",
+              "subject_id": "indian_history",
+              "topic": "Jainism",
+              "prompt": "Which triad expresses the Jain path usually called the Three Jewels?",
+              "options": [
+                "Buddha, Dhamma and Sangha",
+                "Creation, preservation and dissolution",
+                "Duty, wealth and pleasure",
+                "Right faith, right knowledge and right conduct"
+              ],
+              "answer_index": 3,
+              "explanation": "The Jain ratnatraya links sound belief and understanding to ethical practice."
+            },
+            {
+              "id": "sample-g2-full-6",
+              "subject_id": "indian_history",
+              "topic": "Mauryan sources",
+              "prompt": "An inscription describes the suffering caused by conquest in Kalinga and a ruler's remorse. Which source is it?",
+              "options": [
+                "The Aihole inscription of Pulakeshin II",
+                "Ashoka's Major Rock Edict XIII",
+                "The Allahabad pillar eulogy of Samudragupta",
+                "The Junagadh inscription of Rudradaman"
+              ],
+              "answer_index": 1,
+              "explanation": "Major Rock Edict XIII connects the conquest of Kalinga with Ashoka's expressed preference for conquest through dhamma."
+            },
+            {
+              "id": "sample-g2-full-7",
+              "subject_id": "indian_history",
+              "topic": "Mauryan administration",
+              "prompt": "Why would inscriptions in local scripts and languages help a ruler govern a large empire?",
+              "options": [
+                "They established a common script across every province",
+                "They made each edict a grant of land to its audience",
+                "They delegated judicial decisions to monastic communities",
+                "They made proclamations accessible to different regional audiences"
+              ],
+              "answer_index": 3,
+              "explanation": "The regional variation in Ashoka's inscriptions shows communication adapted to audiences across his realm."
+            },
+            {
+              "id": "sample-g2-full-8",
+              "subject_id": "indian_history",
+              "topic": "Gupta history",
+              "prompt": "A court poet describes Samudragupta's campaigns in the Prayaga Prashasti. What should a historian account for?",
+              "options": [
+                "It was compiled as a standard provincial tax register",
+                "Its genre obliges the poet to give equal space to defeats",
+                "It provides independent testimony from each conquered ruler",
+                "The text praises its royal patron"
+              ],
+              "answer_index": 3,
+              "explanation": "Harishena composed a royal eulogy. Its claims can be compared with coins, inscriptions and other evidence."
+            },
+            {
+              "id": "sample-g2-full-9",
+              "subject_id": "indian_history",
+              "topic": "Classical literature",
+              "prompt": "Which author is traditionally associated with the Sanskrit drama Abhijnanashakuntalam?",
+              "options": [
+                "Tulsidas",
+                "Kalidasa",
+                "Amir Khusrau",
+                "Banabhatta"
+              ],
+              "answer_index": 1,
+              "explanation": "Kalidasa composed the play based on the story of Shakuntala. Banabhatta wrote the Harshacharita."
+            },
+            {
+              "id": "sample-g2-full-10",
+              "subject_id": "indian_history",
+              "topic": "Harsha",
+              "prompt": "Which two sources can be read together to study Harshavardhana's reign?",
+              "options": [
+                "The Ain-i-Akbari and Baburnama",
+                "The Rigveda and Sangam poems alone",
+                "The Arthashastra and the Portuguese Cartaz",
+                "Banabhatta's biography and Xuanzang's travel account"
+              ],
+              "answer_index": 3,
+              "explanation": "The court biography and the Chinese pilgrim's account offer different perspectives on seventh-century northern India."
+            },
+            {
+              "id": "sample-g2-full-11",
+              "subject_id": "indian_history",
+              "topic": "Chola government",
+              "prompt": "Uttaramerur inscriptions describe the selection of members for village committees. What do they most directly document?",
+              "options": [
+                "The Mauryan intelligence service",
+                "The Mughal mansabdari system",
+                "Appointments to the Delhi Sultanate",
+                "Local self-administration under the Cholas"
+              ],
+              "answer_index": 3,
+              "explanation": "They describe qualifications and procedures for service on committees of a village assembly."
+            },
+            {
+              "id": "sample-g2-full-12",
+              "subject_id": "indian_history",
+              "topic": "Chola society",
+              "prompt": "A temple inscription records gifts of land and payment to artisans. Which inference does it support?",
+              "options": [
+                "The recorded endowment must have been identical at all temples",
+                "Temples could organise economic activity as well as worship",
+                "Temple estates acquired all land in the surrounding kingdom",
+                "Only members of one occupation worked on temple estates"
+              ],
+              "answer_index": 1,
+              "explanation": "Endowments and payments show the temple managing resources and supporting specialised labour."
+            },
+            {
+              "id": "sample-g2-full-13",
+              "subject_id": "indian_history",
+              "topic": "Delhi Sultanate",
+              "prompt": "Under the iqta system, what did assignment of an iqta normally confer?",
+              "options": [
+                "A share of the sovereign's minting authority",
+                "An unconditional hereditary right to sell the assigned land",
+                "A right to collect assigned revenue subject to obligations",
+                "A general right to abolish local revenue obligations"
+              ],
+              "answer_index": 2,
+              "explanation": "An iqta supported an officer's duties through revenue assignment. Its holder remained accountable to the sultan."
+            },
+            {
+              "id": "sample-g2-full-14",
+              "subject_id": "indian_history",
+              "topic": "Sultanate policy",
+              "prompt": "Which ruler's measures included detailed market controls in Delhi to help provision a large army?",
+              "options": [
+                "Ibrahim Lodi",
+                "Bahadur Shah Zafar",
+                "Alauddin Khalji",
+                "Iltutmish"
+              ],
+              "answer_index": 2,
+              "explanation": "Alauddin regulated prices and market supplies. This helped maintain his standing army on the salaries available."
+            },
+            {
+              "id": "sample-g2-full-15",
+              "subject_id": "indian_history",
+              "topic": "Mughal administration",
+              "prompt": "In the mansabdari system, what did sawar chiefly indicate?",
+              "options": [
+                "A cavalry obligation attached to rank",
+                "A hereditary tax-free monastery",
+                "The size of a village tank",
+                "Tolls at a seaport"
+              ],
+              "answer_index": 0,
+              "explanation": "Zat indicated personal rank. Sawar concerned cavalry obligations attached to the mansab."
+            },
+            {
+              "id": "sample-g2-full-16",
+              "subject_id": "indian_history",
+              "topic": "Mughal sources",
+              "prompt": "Which work provides a detailed administrative account of Akbar's empire and forms part of the Akbarnama?",
+              "options": [
+                "Ain-i-Akbari",
+                "Tuzuk-i-Baburi",
+                "Harshacharita",
+                "Rihla"
+              ],
+              "answer_index": 0,
+              "explanation": "Abul Fazl's Ain-i-Akbari records imperial institutions, revenues, personnel and aspects of society."
+            },
+            {
+              "id": "sample-g2-full-17",
+              "subject_id": "indian_history",
+              "topic": "Bhakti",
+              "prompt": "Which feature best describes the compositions associated with Kabir?",
+              "options": [
+                "Rejection of vernacular expression",
+                "Criticism of empty ritual and sectarian divisions",
+                "Emphasis on eligibility by royal birth",
+                "Exclusive use of imperial Persian chronicles"
+              ],
+              "answer_index": 1,
+              "explanation": "Kabir's devotional verses questioned external distinctions and stressed an inward relationship with the divine."
+            },
+            {
+              "id": "sample-g2-full-18",
+              "subject_id": "indian_history",
+              "topic": "Sufi traditions",
+              "prompt": "In medieval India, what was a khanqah?",
+              "options": [
+                "A Mughal coin denomination",
+                "A Portuguese trading pass",
+                "A Sufi lodge for teaching and communal life",
+                "A Chola irrigation tax"
+              ],
+              "answer_index": 2,
+              "explanation": "Khanqahs gathered disciples around a spiritual teacher and could provide hospitality and food to visitors."
+            },
+            {
+              "id": "sample-g2-full-19",
+              "subject_id": "indian_history",
+              "topic": "Maratha administration",
+              "prompt": "The Ashtapradhan is associated with which ruler's administration?",
+              "options": [
+                "Shivaji",
+                "Harsha",
+                "Krishnadevaraya",
+                "Akbar"
+              ],
+              "answer_index": 0,
+              "explanation": "Shivaji's council of eight ministers included the Peshwa. Ministerial roles supported royal administration."
+            },
+            {
+              "id": "sample-g2-full-20",
+              "subject_id": "indian_history",
+              "topic": "European expansion",
+              "prompt": "Which pairing correctly links a European power to an early foothold in India?",
+              "options": [
+                "Dutch — Pondicherry as the headquarters of French India",
+                "English — Calicut on Vasco da Gama's 1498 voyage",
+                "French — Goa after the capture of 1510",
+                "Portuguese — Goa"
+              ],
+              "answer_index": 3,
+              "explanation": "The Portuguese captured Goa in 1510. Vasco da Gama's voyage to Calicut was Portuguese."
+            },
+            {
+              "id": "sample-g2-full-21",
+              "subject_id": "indian_history",
+              "topic": "Company rule",
+              "prompt": "Which sequence best traces the East India Company's rise in Bengal?",
+              "options": [
+                "Plassey → grant of Diwani → Buxar",
+                "Grant of Diwani → Plassey → Buxar",
+                "Buxar → Plassey → grant of Diwani",
+                "Plassey → Buxar → grant of Diwani"
+              ],
+              "answer_index": 3,
+              "explanation": "Plassey occurred in 1757, Buxar in 1764 and the grant of Diwani rights in 1765."
+            },
+            {
+              "id": "sample-g2-full-22",
+              "subject_id": "indian_history",
+              "topic": "Land systems",
+              "prompt": "Under the ryotwari arrangement, with whom did the Company generally settle land revenue?",
+              "options": [
+                "European plantation firms exclusively",
+                "Provincial councils of princes",
+                "Individual cultivators",
+                "A permanent zamindar in every district"
+              ],
+              "answer_index": 2,
+              "explanation": "Ryotwari provided for direct settlement with the ryot. The settlement differed from the zamindari system used in parts of Bengal."
+            },
+            {
+              "id": "sample-g2-full-23",
+              "subject_id": "indian_history",
+              "topic": "1857 uprising",
+              "prompt": "Which political change followed the uprising of 1857?",
+              "options": [
+                "Provincial autonomy began under the 1935 Act",
+                "The Indian National Congress formed immediately",
+                "The British Crown took over government from the East India Company",
+                "India received dominion status"
+              ],
+              "answer_index": 2,
+              "explanation": "The Government of India Act 1858 transferred authority from the Company to the Crown."
+            },
+            {
+              "id": "sample-g2-full-24",
+              "subject_id": "indian_history",
+              "topic": "Social reform",
+              "prompt": "Which reformer worked particularly for Hindu widow remarriage and was closely associated with the 1856 legislation?",
+              "options": [
+                "Bal Gangadhar Tilak",
+                "Ishwar Chandra Vidyasagar",
+                "Birsa Munda",
+                "Dadabhai Naoroji"
+              ],
+              "answer_index": 1,
+              "explanation": "Vidyasagar marshalled textual arguments and public support for widow remarriage."
+            },
+            {
+              "id": "sample-g2-full-25",
+              "subject_id": "indian_history",
+              "topic": "Economic nationalism",
+              "prompt": "Which issue lies at the centre of Dadabhai Naoroji's drain theory?",
+              "options": [
+                "A transfer of Indian resources abroad without equivalent return",
+                "The location of Mughal treasuries",
+                "Abolition of all customs duties in Asia",
+                "Soil erosion caused by canals"
+              ],
+              "answer_index": 0,
+              "explanation": "Naoroji examined remittances and other outward flows as mechanisms that impoverished colonial India."
+            },
+            {
+              "id": "sample-g2-full-26",
+              "subject_id": "indian_history",
+              "topic": "Swadeshi movement",
+              "prompt": "Which event was the immediate political stimulus for the 1905 Swadeshi agitation?",
+              "options": [
+                "Jallianwala Bagh massacre",
+                "The Cabinet Mission",
+                "Partition of Bengal",
+                "Passage of the Rowlatt Act"
+              ],
+              "answer_index": 2,
+              "explanation": "Opposition to the partition promoted boycotts of imported goods and support for indigenous production."
+            },
+            {
+              "id": "sample-g2-full-27",
+              "subject_id": "indian_history",
+              "topic": "Gandhian movements",
+              "prompt": "Why was the Champaran agitation of 1917 significant?",
+              "options": [
+                "It addressed the grievances of indigo cultivators in Bihar",
+                "It secured the immediate abolition of all land taxes",
+                "It began the Salt March in Gujarat",
+                "It launched the Quit India movement"
+              ],
+              "answer_index": 0,
+              "explanation": "Gandhi's intervention in Champaran focused on coercive indigo cultivation and helped establish satyagraha in India."
+            },
+            {
+              "id": "sample-g2-full-28",
+              "subject_id": "indian_history",
+              "topic": "National movement",
+              "prompt": "Which demand did the Lahore session of the Indian National Congress adopt in December 1929?",
+              "options": [
+                "Purna Swaraj",
+                "Reinstatement of Company rule",
+                "Separate electorates for Europeans alone",
+                "Partition of Bengal"
+              ],
+              "answer_index": 0,
+              "explanation": "The Lahore session declared complete independence the national goal. It preceded the 1930 Civil Disobedience movement."
+            },
+            {
+              "id": "sample-g2-full-29",
+              "subject_id": "indian_history",
+              "topic": "Integration",
+              "prompt": "Which princely state was integrated into India through the September 1948 operation commonly called Operation Polo?",
+              "options": [
+                "Mysore",
+                "Gwalior",
+                "Hyderabad",
+                "Travancore"
+              ],
+              "answer_index": 2,
+              "explanation": "The operation ended the Hyderabad Nizam's resistance to integration into the Indian Union."
+            },
+            {
+              "id": "sample-g2-full-30",
+              "subject_id": "indian_history",
+              "topic": "Reorganisation",
+              "prompt": "What was the main principle behind the large-scale reorganisation of Indian states in 1956?",
+              "options": [
+                "Creation of a separate state for every district",
+                "Replacement of all states with centrally administered divisions",
+                "Restoration of pre-1857 boundaries",
+                "Linguistic reorganisation with other administrative considerations"
+              ],
+              "answer_index": 3,
+              "explanation": "The States Reorganisation Act reshaped boundaries largely along linguistic lines while accommodating administrative and other considerations."
+            }
+          ]
+        },
+        {
+          "title": "Geography",
+          "subject_id": "geography",
+          "questions": [
+            {
+              "id": "sample-g2-full-31",
+              "subject_id": "geography",
+              "topic": "Earth and Sun",
+              "prompt": "At the June solstice, why does the Northern Hemisphere receive more daylight than the Southern Hemisphere?",
+              "options": [
+                "The northern end of Earth's axis tilts towards the Sun",
+                "The Earth's tilt increases only over the Northern Hemisphere in June",
+                "The Earth–Sun distance alone produces opposite seasons in the two hemispheres",
+                "Both hemispheres tilt toward the Sun at the same time"
+              ],
+              "answer_index": 0,
+              "explanation": "Axial tilt gives the Northern Hemisphere a longer illuminated arc in June. Seasonal daylight changes do not require a change in rotation period."
+            },
+            {
+              "id": "sample-g2-full-32",
+              "subject_id": "geography",
+              "topic": "Earth's interior",
+              "prompt": "How does the absence of direct S waves passing through Earth's outer core help identify its state?",
+              "options": [
+                "Shear waves cannot travel through a liquid",
+                "Only transverse waves can cross a liquid",
+                "They reverse gravity inside the mantle",
+                "Their speed equals the speed of light in solid iron"
+              ],
+              "answer_index": 0,
+              "explanation": "S waves require resistance to shear. The outer core's liquid state explains the missing transmitted S waves."
+            },
+            {
+              "id": "sample-g2-full-33",
+              "subject_id": "geography",
+              "topic": "Plate tectonics",
+              "prompt": "Ocean-floor rocks on both sides of a mid-ocean ridge become progressively older with distance. Which process explains this pattern?",
+              "options": [
+                "Ocean tides sort rocks by age",
+                "The oldest crust rises at the ridge axis",
+                "Continental glaciers deposit progressively older layers offshore",
+                "New crust forms at the ridge and moves outward"
+              ],
+              "answer_index": 3,
+              "explanation": "At a spreading boundary, magma solidifies at the ridge and plate motion carries the new crust away."
+            },
+            {
+              "id": "sample-g2-full-34",
+              "subject_id": "geography",
+              "topic": "Landforms",
+              "prompt": "A river cuts off a meander neck during a flood. Which feature can it leave on the floodplain?",
+              "options": [
+                "Oxbow lake",
+                "Hanging valley",
+                "Barchan dune",
+                "Cirque"
+              ],
+              "answer_index": 0,
+              "explanation": "Cutting a shorter channel isolates the former loop. Deposition at its ends can leave a crescent-shaped lake."
+            },
+            {
+              "id": "sample-g2-full-35",
+              "subject_id": "geography",
+              "topic": "Karst",
+              "prompt": "Sinkholes and caves are particularly common where groundwater flows through which rock?",
+              "options": [
+                "Granite",
+                "Basalt",
+                "Limestone",
+                "Quartzite"
+              ],
+              "answer_index": 2,
+              "explanation": "Weakly acidic water dissolves calcium carbonate along natural openings and enlarges underground passages."
+            },
+            {
+              "id": "sample-g2-full-36",
+              "subject_id": "geography",
+              "topic": "Glacial processes",
+              "prompt": "Which landform is strongest evidence of past valley glaciation?",
+              "options": [
+                "A natural levee beside a meander",
+                "A narrow V-shaped valley with interlocking spurs",
+                "An alluvial fan at a mountain front",
+                "A broad U-shaped valley with steep sides"
+              ],
+              "answer_index": 3,
+              "explanation": "Glacial abrasion and plucking widen and deepen an entire valley. River downcutting typically produces a V-shaped cross-section."
+            },
+            {
+              "id": "sample-g2-full-37",
+              "subject_id": "geography",
+              "topic": "Atmosphere",
+              "prompt": "A climber's sealed flexible pouch expands while ascending. Which atmospheric change chiefly explains this?",
+              "options": [
+                "External pressure decreases with elevation",
+                "The amount of air above the climber increases",
+                "Outside pressure rises above the pouch's original pressure",
+                "Gravity near the climber becomes strong enough to stretch the pouch"
+              ],
+              "answer_index": 0,
+              "explanation": "There is less overlying air at greater height, so lower external pressure lets gas in the pouch expand."
+            },
+            {
+              "id": "sample-g2-full-38",
+              "subject_id": "geography",
+              "topic": "Atmospheric layers",
+              "prompt": "In which layer does most weather occur, and why?",
+              "options": [
+                "Thermosphere, because solar radiation is strongest there",
+                "Mesosphere, because clouds require low pressure alone",
+                "Stratosphere, because ozone supplies all water vapour",
+                "Troposphere, because it holds most atmospheric water vapour"
+              ],
+              "answer_index": 3,
+              "explanation": "Evaporation supplies water from the surface. Water vapour and vertical mixing concentrate ordinary weather in the troposphere."
+            },
+            {
+              "id": "sample-g2-full-39",
+              "subject_id": "geography",
+              "topic": "Tides",
+              "prompt": "Which alignment tends to produce the greatest tidal ranges along a coast where other conditions are comparable?",
+              "options": [
+                "Earth at a solstice with any lunar position",
+                "Moon directly overhead at every quarter phase",
+                "Sun, Earth and Moon nearly in a line",
+                "Sun and Moon at right angles as viewed from Earth"
+              ],
+              "answer_index": 2,
+              "explanation": "At new and full moon the solar and lunar tidal effects reinforce each other, producing spring tides."
+            },
+            {
+              "id": "sample-g2-full-40",
+              "subject_id": "geography",
+              "topic": "Coastal upwelling",
+              "prompt": "Why do persistent winds that drive surface water offshore often support productive fisheries?",
+              "options": [
+                "A layer of nutrient-poor surface water becomes thicker",
+                "Currents keep all nutrients trapped below the mixed layer",
+                "Deeper nutrient-rich water rises into the sunlit zone",
+                "Plankton production occurs only below the photic zone"
+              ],
+              "answer_index": 2,
+              "explanation": "Upwelling brings nutrients into the lighted layer. Phytoplankton production can then support larger food webs."
+            },
+            {
+              "id": "sample-g2-full-41",
+              "subject_id": "geography",
+              "topic": "Ocean currents",
+              "prompt": "How does the Coriolis effect deflect freely moving water in the Northern Hemisphere, relative to its direction of travel?",
+              "options": [
+                "Toward the right",
+                "Toward the left",
+                "Always vertically downward",
+                "Always due north"
+              ],
+              "answer_index": 0,
+              "explanation": "Earth's rotation creates an apparent rightward deflection in the Northern Hemisphere and leftward in the Southern Hemisphere."
+            },
+            {
+              "id": "sample-g2-full-42",
+              "subject_id": "geography",
+              "topic": "Indian physiography",
+              "prompt": "Which pairing correctly matches a region with its dominant origin?",
+              "options": [
+                "Thar Desert — a river delta",
+                "Northern Plains — alluvium deposited by major rivers",
+                "Western Ghats — a modern coral reef",
+                "Deccan Plateau — recent glacial moraine"
+              ],
+              "answer_index": 1,
+              "explanation": "The Indus, Ganga and Brahmaputra systems and their tributaries deposited extensive layers of alluvium in the northern lowlands."
+            },
+            {
+              "id": "sample-g2-full-43",
+              "subject_id": "geography",
+              "topic": "Andhra landforms",
+              "prompt": "Which range includes the Nallamala Hills of Andhra Pradesh?",
+              "options": [
+                "Eastern Ghats",
+                "Aravalli Range",
+                "Pir Panjal Range",
+                "Western Ghats"
+              ],
+              "answer_index": 0,
+              "explanation": "The Nallamala hills form a section of the Eastern Ghats in the eastern part of peninsular India."
+            },
+            {
+              "id": "sample-g2-full-44",
+              "subject_id": "geography",
+              "topic": "Rainfall seasons",
+              "prompt": "A coastal station in southern Andhra Pradesh receives substantial rain in October–December. Which circulation is especially relevant?",
+              "options": [
+                "Persistent midwinter polar easterlies",
+                "Retreating or northeast monsoon with Bay of Bengal systems",
+                "A year-round Mediterranean westerly belt",
+                "Only western disturbances from the Mediterranean"
+              ],
+              "answer_index": 1,
+              "explanation": "During monsoon retreat, Bay depressions and cyclones can bring substantial rain to southeastern peninsular India."
+            },
+            {
+              "id": "sample-g2-full-45",
+              "subject_id": "geography",
+              "topic": "Drainage basins",
+              "prompt": "A parcel of water leaves the Tungabhadra and travels downstream. Which river will eventually carry it to the Bay of Bengal?",
+              "options": [
+                "Pennar",
+                "Krishna",
+                "Godavari",
+                "Mahanadi"
+              ],
+              "answer_index": 1,
+              "explanation": "The Tungabhadra is a major tributary of the Krishna. Following the downstream connection identifies the drainage basin."
+            },
+            {
+              "id": "sample-g2-full-46",
+              "subject_id": "geography",
+              "topic": "River deltas",
+              "prompt": "Near their mouths, the Krishna and Godavari divide into branching channels. What drives the development of these distributaries?",
+              "options": [
+                "Each branch is cut by a retreating glacier",
+                "All tributaries reverse direction at the coast",
+                "Sediment deposition raises the channel bed and promotes diversion",
+                "Tides permanently remove sediment faster than it arrives"
+              ],
+              "answer_index": 2,
+              "explanation": "In a depositional delta, sediment accumulation and channel switching route water along multiple paths to the coast."
+            },
+            {
+              "id": "sample-g2-full-47",
+              "subject_id": "geography",
+              "topic": "Soils",
+              "prompt": "A cotton field has deep clayey soil that swells when wet and develops wide cracks in summer. Which soil is indicated?",
+              "options": [
+                "Desert sand",
+                "Peaty soil",
+                "Coarse mountain scree",
+                "Black soil"
+              ],
+              "answer_index": 3,
+              "explanation": "Shrink–swell clays and moisture retention characterise black soils. The cracks reflect drying and contraction."
+            },
+            {
+              "id": "sample-g2-full-48",
+              "subject_id": "geography",
+              "topic": "Vegetation",
+              "prompt": "Along a muddy, sheltered tidal shore in the Godavari delta, which vegetation is best adapted to periodic salt-water flooding?",
+              "options": [
+                "Alpine meadows",
+                "Montane conifers",
+                "Mangroves",
+                "Thorn scrub of the dry interior"
+              ],
+              "answer_index": 2,
+              "explanation": "Mangroves tolerate salinity and fluctuating tides. Many species have root adaptations for oxygen-poor sediments."
+            },
+            {
+              "id": "sample-g2-full-49",
+              "subject_id": "geography",
+              "topic": "Cyclones",
+              "prompt": "Why can a cyclone cause rapid coastal flooding before the heaviest local rainfall arrives?",
+              "options": [
+                "The ocean becomes fresh water at landfall",
+                "Plate movement raises the entire seabed during every cyclone",
+                "All rainwater drains uphill",
+                "Strong onshore wind and low pressure raise the sea surface"
+              ],
+              "answer_index": 3,
+              "explanation": "A storm surge is a wind- and pressure-driven rise in sea level. Its arrival and severity depend on the storm track and coastal geometry."
+            },
+            {
+              "id": "sample-g2-full-50",
+              "subject_id": "geography",
+              "topic": "Disaster risk",
+              "prompt": "Two coastal villages face the same storm-surge hazard. Which measure most directly reduces the risk of deaths during the next warning?",
+              "options": [
+                "Using only the previous year's average rainfall to identify safe sites",
+                "Keeping one shelter open without mapping approach routes or capacity",
+                "Practised evacuation routes to accessible raised shelters",
+                "Increasing the length of the warning bulletin without testing its reach"
+              ],
+              "answer_index": 2,
+              "explanation": "A warning can save lives when people can act on it in time. Accessible shelters and rehearsals make evacuation feasible."
+            },
+            {
+              "id": "sample-g2-full-51",
+              "subject_id": "geography",
+              "topic": "Minerals",
+              "prompt": "A student maps barytes mining in Andhra Pradesh. Which locality is the strongest match?",
+              "options": [
+                "Singhbhum",
+                "Kolar",
+                "Jharia",
+                "Mangampeta"
+              ],
+              "answer_index": 3,
+              "explanation": "Mangampeta in Andhra Pradesh is known for its barytes deposit. Kolar is associated with gold and Jharia with coal.",
+              "source_url": "https://kadapa.ap.gov.in/economy/"
+            },
+            {
+              "id": "sample-g2-full-52",
+              "subject_id": "geography",
+              "topic": "Agricultural regions",
+              "prompt": "Why can irrigated deltaic lowlands sustain intensive paddy more readily than a dry upland with uncertain rainfall?",
+              "options": [
+                "Level alluvial land and reliable water favour flooded-field cultivation",
+                "Proximity to the sea removes the need to manage irrigation salinity",
+                "The steepest slopes retain standing water with the least levelling",
+                "Highly permeable, unbunded sandy fields retain irrigation longest"
+              ],
+              "answer_index": 0,
+              "explanation": "Delta plains combine relatively level fields and irrigation networks. Water control is particularly valuable for paddy cultivation."
+            },
+            {
+              "id": "sample-g2-full-53",
+              "subject_id": "geography",
+              "topic": "Agro-based industry",
+              "prompt": "Why are many sugar mills located near cane-growing areas rather than near the final retail market?",
+              "options": [
+                "Cane is bulky and loses recoverable sugar after cutting",
+                "Cane can be grown only beside saltwater ports",
+                "Refined sugar spoils faster than harvested cane",
+                "Milling eliminates all transport costs"
+              ],
+              "answer_index": 0,
+              "explanation": "Rapid crushing and shorter transport protect sugar recovery and reduce the cost of moving bulky cane."
+            },
+            {
+              "id": "sample-g2-full-54",
+              "subject_id": "geography",
+              "topic": "Port location",
+              "prompt": "A steel plant imports coking coal and ships heavy finished products. Which locational advantage is especially valuable?",
+              "options": [
+                "A central business district far from bulk handling facilities",
+                "A remote ore-free upland area with no trunk freight connection",
+                "A site served only by road and distant from rail and coast",
+                "A deep-water port with rail links to the hinterland"
+              ],
+              "answer_index": 3,
+              "explanation": "Bulk cargo can move economically by sea. Rail connects the coastal plant to ore sources and inland markets."
+            },
+            {
+              "id": "sample-g2-full-55",
+              "subject_id": "geography",
+              "topic": "Transport",
+              "prompt": "For large quantities of non-urgent coal moving repeatedly between two inland industrial nodes, which mode typically offers economies of bulk movement?",
+              "options": [
+                "Passenger aircraft",
+                "Urban metro passenger trains",
+                "Motorcycle couriers",
+                "Freight rail"
+              ],
+              "answer_index": 3,
+              "explanation": "Freight trains spread haulage costs over many wagons and suit regular high-volume movements on connected corridors."
+            },
+            {
+              "id": "sample-g2-full-56",
+              "subject_id": "geography",
+              "topic": "Human development",
+              "prompt": "Two states have equal per-capita income. Why might their Human Development Index values differ?",
+              "options": [
+                "HDI ranks places solely by total economic output",
+                "Their life expectancy and education outcomes may differ",
+                "HDI adjusts income only for the geographical area of a state",
+                "Differences in education affect HDI only through income"
+              ],
+              "answer_index": 1,
+              "explanation": "HDI combines health, education and income dimensions. Equal income leaves room for differences in the other two."
+            },
+            {
+              "id": "sample-g2-full-57",
+              "subject_id": "geography",
+              "topic": "Migration",
+              "prompt": "A worker moves from a village to a city for factory work each dry season and returns for sowing. Which description fits?",
+              "options": [
+                "Seasonal circular migration",
+                "Counter-urbanisation after retirement",
+                "Permanent international emigration",
+                "Forced displacement across a national border"
+              ],
+              "answer_index": 0,
+              "explanation": "The recurrent return distinguishes circular migration. Agricultural and non-farm work cycles explain its seasonal timing."
+            },
+            {
+              "id": "sample-g2-full-58",
+              "subject_id": "geography",
+              "topic": "Demographics",
+              "prompt": "A city gains 30,000 residents through births minus deaths and another 12,000 through net migration in one year. With unchanged boundaries, what is total population growth?",
+              "options": [
+                "30,000",
+                "12,000",
+                "42,000",
+                "18,000"
+              ],
+              "answer_index": 2,
+              "explanation": "Population change equals natural increase plus net migration when the geographical boundary remains constant."
+            },
+            {
+              "id": "sample-g2-full-59",
+              "subject_id": "geography",
+              "topic": "Settlement geography",
+              "prompt": "Houses line a highway through an otherwise sparsely occupied plain. Which settlement pattern is visible?",
+              "options": [
+                "Linear",
+                "Concentric",
+                "Radial",
+                "Dispersed without an axis"
+              ],
+              "answer_index": 0,
+              "explanation": "An elongated transport corridor channels development along a line, unlike radial settlement around a central point."
+            },
+            {
+              "id": "sample-g2-full-60",
+              "subject_id": "geography",
+              "topic": "Tourism geography",
+              "prompt": "A coastal pilgrimage site has adequate annual water supply but severe shortages during a two-week festival. Which planning measure addresses the geographical problem most directly?",
+              "options": [
+                "Divide annual supply equally across all days regardless of demand",
+                "Estimate peak visitor demand and seasonal local supply together",
+                "Use the state's average population density as the only indicator",
+                "Assume overnight visitors use no local water"
+              ],
+              "answer_index": 1,
+              "explanation": "Carrying capacity varies in time as well as space. Comparing peak use with local supply identifies the period requiring extra capacity."
+            }
+          ]
+        },
+        {
+          "title": "Indian Society",
+          "subject_id": "indian_society",
+          "questions": [
+            {
+              "id": "sample-g2-full-61",
+              "subject_id": "indian_society",
+              "topic": "Household and family",
+              "prompt": "Three postgraduate students, unrelated by birth or marriage, rent one flat and share a food budget. In a household survey, which classification follows from these facts?",
+              "options": [
+                "One shared household, with no evidence of a kinship tie",
+                "Three households because their surnames differ",
+                "One lineage because they share a residence",
+                "One joint family because expenses are pooled"
+              ],
+              "answer_index": 0,
+              "explanation": "A household can be organised around residence and shared housekeeping. Family and lineage involve relationships that the arrangement does not establish.",
+              "source_url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+            },
+            {
+              "id": "sample-g2-full-62",
+              "subject_id": "indian_society",
+              "topic": "Descent and residence",
+              "prompt": "In a community, children belong to their mother's lineage. A couple can live near either spouse's parents. What can an observer establish?",
+              "options": [
+                "Political authority must belong to women",
+                "Residence must be matrilocal",
+                "Marriage must occur within the lineage",
+                "Descent is matrilineal"
+              ],
+              "answer_index": 3,
+              "explanation": "The rule assigns lineage through the mother. Rules about residence, authority and marriage require separate evidence.",
+              "source_url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+            },
+            {
+              "id": "sample-g2-full-63",
+              "subject_id": "indian_society",
+              "topic": "Rules of marriage",
+              "prompt": "Members of a community are expected to marry within their caste but outside their clan. Which pair correctly describes the two rules, in that order?",
+              "options": [
+                "Caste monogamy and clan polygyny",
+                "Caste homogamy and clan polyandry",
+                "Caste exogamy and clan endogamy",
+                "Caste endogamy and clan exogamy"
+              ],
+              "answer_index": 3,
+              "explanation": "Endogamy and exogamy concern the boundary within or beyond which one marries. A couple can meet both rules because caste and clan refer to different group boundaries.",
+              "source_url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+            },
+            {
+              "id": "sample-g2-full-64",
+              "subject_id": "indian_society",
+              "topic": "Relationships by marriage",
+              "prompt": "Which relationship is affinal to Ravi, when the only relevant tie is the one described?",
+              "options": [
+                "His sister's daughter",
+                "His father's brother",
+                "His mother's sister",
+                "His wife's brother"
+              ],
+              "answer_index": 3,
+              "explanation": "An affinal kin relationship is formed through marriage. The other relationships listed can be traced through descent from shared ancestors.",
+              "source_url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+            },
+            {
+              "id": "sample-g2-full-65",
+              "subject_id": "indian_society",
+              "topic": "Family change and migration",
+              "prompt": "After migration, four siblings occupy separate flats but jointly pay for an elderly parent's care and manage inherited land. Which conclusion best fits the evidence?",
+              "options": [
+                "Sharing care expenses establishes that all five people form one household",
+                "Separate residence can coexist with continuing kin obligations",
+                "Migration necessarily shifts land ownership to the oldest sibling",
+                "Separate residence proves that extended kinship has ended"
+              ],
+              "answer_index": 1,
+              "explanation": "Household structure, economic cooperation and care can change at different rates. The example identifies continuing cooperation across residences.",
+              "source_url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+            },
+            {
+              "id": "sample-g2-full-66",
+              "subject_id": "indian_society",
+              "topic": "Caste and class",
+              "prompt": "Two people have similar incomes, yet one is denied entry to a community event because of the caste into which she was born. What does the case illustrate?",
+              "options": [
+                "Economic mobility always eliminates inherited status",
+                "Income rank alone determines social acceptance",
+                "Similar class positions can coexist with unequal caste treatment",
+                "Caste can only be observed by comparing occupations"
+              ],
+              "answer_index": 2,
+              "explanation": "Income locates one aspect of class position. The reported action applies a birth-based boundary even when the economic positions are similar."
+            },
+            {
+              "id": "sample-g2-full-67",
+              "subject_id": "indian_society",
+              "topic": "Social mobility",
+              "prompt": "A sanitation worker's daughter becomes an engineer. Which additional comparison would directly measure the intergenerational occupational mobility illustrated here?",
+              "options": [
+                "Compare the daughter's first and current engineering salaries",
+                "Compare engineering pay in two districts in the same year",
+                "Compare the worker's earnings before and after retirement",
+                "Compare parents' occupations with those of their adult children"
+              ],
+              "answer_index": 3,
+              "explanation": "Intergenerational mobility compares positions across generations. A change during one person's career would measure mobility within that generation."
+            },
+            {
+              "id": "sample-g2-full-68",
+              "subject_id": "indian_society",
+              "topic": "Tribal communities and public services",
+              "prompt": "A district finds that two Scheduled Tribe settlements have different languages, market access and school attendance. What is the soundest first step in designing outreach?",
+              "options": [
+                "Use the better-connected settlement as a proxy for both",
+                "Choose one uniform delivery point from the district attendance average",
+                "Assume the lower-attendance settlement has less interest in schooling",
+                "Consult each settlement about its specific barriers and preferred language"
+              ],
+              "answer_index": 3,
+              "explanation": "The legal category does not determine a uniform social context. Separate consultation helps identify differences in access and communication that an average can hide."
+            },
+            {
+              "id": "sample-g2-full-69",
+              "subject_id": "indian_society",
+              "topic": "Ethnicity and language",
+              "prompt": "Members of an association maintain a shared account of ancestry and cultural traditions. Some now speak different first languages. Which inference is justified?",
+              "options": [
+                "Sharing ancestry establishes membership in one religion",
+                "An ethnic identity can persist across differences in first language",
+                "The language difference rules out a shared ethnic identity",
+                "A common first language is sufficient to establish one caste"
+              ],
+              "answer_index": 1,
+              "explanation": "Ethnic identification may draw on ancestry, history and traditions. It need not have a one-to-one relationship with language, religion or caste."
+            },
+            {
+              "id": "sample-g2-full-70",
+              "subject_id": "indian_society",
+              "topic": "Religion and communalism",
+              "prompt": "People of different faiths organise separate festivals. Later a campaign claims that people of one faith have interests inherently opposed to everyone else's. Which feature most directly exemplifies communalism?",
+              "options": [
+                "Holding separate festivals on different days",
+                "Preparing distinct foods for religious observances",
+                "Presenting religious communities as opposing political blocs",
+                "Preserving a liturgical language"
+              ],
+              "answer_index": 2,
+              "explanation": "Communalism turns religious identity into a claim of common and antagonistic political interests. Religious diversity alone does not establish such a claim."
+            },
+            {
+              "id": "sample-g2-full-71",
+              "subject_id": "indian_society",
+              "topic": "Regionalism",
+              "prompt": "A citizens' association asks for an equal share of district investment and publishes region-wise service gaps. Which additional statement would most clearly turn the campaign toward exclusionary regionalism?",
+              "options": [
+                "Residents of every mandal should be represented in consultations",
+                "Residents born elsewhere should be barred from using the district's public facilities",
+                "A published needs assessment should guide infrastructure spending",
+                "The district should report the travel time to its public clinics"
+              ],
+              "answer_index": 1,
+              "explanation": "The first proposition denies access on the basis of regional origin. Making evidence-based claims about geographic inequalities need not entail exclusion."
+            },
+            {
+              "id": "sample-g2-full-72",
+              "subject_id": "indian_society",
+              "topic": "Casteism in recruitment",
+              "prompt": "A manager discards applications from a particular caste before examining the candidates' skills. Which part of the process most directly demonstrates caste discrimination?",
+              "options": [
+                "The decision makes perceived caste the reason for excluding otherwise unassessed applicants",
+                "The employer requests evidence of technical skills",
+                "The job has a limited number of vacancies",
+                "Several applicants come from the same neighbourhood"
+              ],
+              "answer_index": 0,
+              "explanation": "The exclusion explicitly uses caste as a criterion. The other features can also occur in a recruitment process that assesses candidates without caste-based exclusion."
+            },
+            {
+              "id": "sample-g2-full-73",
+              "subject_id": "indian_society",
+              "topic": "Gendered division of labour",
+              "prompt": "A work diary study records both paid employment and unpaid care. Why can it show a different gender gap from a survey that counts paid hours alone?",
+              "options": [
+                "It assigns the same wage to everyone in a household",
+                "It converts all care activities into formal employment",
+                "It establishes who controls all household property",
+                "It includes time spent producing care that earns no wage"
+              ],
+              "answer_index": 3,
+              "explanation": "Daily workload includes unpaid child care, cooking and other tasks. Omitting that time can change comparisons of how work is distributed."
+            },
+            {
+              "id": "sample-g2-full-74",
+              "subject_id": "indian_society",
+              "topic": "Gender and economic abuse",
+              "prompt": "A partner deliberately withholds a woman's access to household necessities to control her in a domestic relationship. Which category in the Protection of Women from Domestic Violence Act, 2005 most directly covers the described conduct?",
+              "options": [
+                "Medical negligence",
+                "Electoral coercion",
+                "Defamation",
+                "Economic abuse"
+              ],
+              "answer_index": 3,
+              "explanation": "Section 3 recognises economic abuse, including deprivation of necessary economic resources. The relevant feature is control through deprivation of resources.",
+              "source_url": "https://www.indiacode.nic.in/bitstream/123456789/15101/1/wdv_act.pdf"
+            },
+            {
+              "id": "sample-g2-full-75",
+              "subject_id": "indian_society",
+              "topic": "Interpreting reports of violence",
+              "prompt": "After confidential reporting channels open, reported cases of violence rise. Which evidence would best help distinguish increased reporting from a change in underlying prevalence?",
+              "options": [
+                "The number of reporting forms the office printed afterward",
+                "Comparable confidential population surveys conducted before and after the change",
+                "The name of the first person who used the channel",
+                "The number of districts that printed the same poster"
+              ],
+              "answer_index": 1,
+              "explanation": "Administrative counts depend on both incidents and willingness to report. Comparable independent estimates can help separate these influences."
+            },
+            {
+              "id": "sample-g2-full-76",
+              "subject_id": "indian_society",
+              "topic": "Child labour and schooling",
+              "prompt": "A team learns that children often leave school during a seasonal migration period, when families lose income and school records are hard to transfer. Which response addresses both stated barriers?",
+              "options": [
+                "Coordinate enrolment across destinations and connect households with income support",
+                "Distribute a second attendance register to the original school only",
+                "Replace lessons with information about careers for parents",
+                "Compare annual exam results without following mobile households"
+              ],
+              "answer_index": 0,
+              "explanation": "The problem combines a school-access barrier and a household income constraint. Each part of the proposed response addresses one documented cause."
+            },
+            {
+              "id": "sample-g2-full-77",
+              "subject_id": "indian_society",
+              "topic": "Children and hazardous work",
+              "prompt": "A 13-year-old is employed in a mine. Which constitutional provision directly addresses employment below fourteen in mines?",
+              "options": [
+                "Article 29",
+                "Article 24",
+                "Article 19",
+                "Article 44"
+              ],
+              "answer_index": 1,
+              "explanation": "Article 24 covers the employment of a child below fourteen in a factory or mine and in other hazardous employment. The age and workplace in the scenario both matter.",
+              "source_url": "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
+            },
+            {
+              "id": "sample-g2-full-78",
+              "subject_id": "indian_society",
+              "topic": "Elementary education",
+              "prompt": "A district plan describes the general age band covered by the Right of Children to Free and Compulsory Education Act, 2009. Which band should it use?",
+              "options": [
+                "Six to fourteen years",
+                "Fourteen to twenty-one years",
+                "Three to six years",
+                "Ten to eighteen years"
+              ],
+              "answer_index": 0,
+              "explanation": "The 2009 Act identifies ages six to fourteen for free and compulsory elementary education. Other education initiatives can serve children outside that band.",
+              "source_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2086?view_type=browse"
+            },
+            {
+              "id": "sample-g2-full-79",
+              "subject_id": "indian_society",
+              "topic": "Untouchability",
+              "prompt": "Residents justify a social disability arising from untouchability as local custom. Which article explicitly abolishes untouchability and forbids its practice?",
+              "options": [
+                "Article 18",
+                "Article 17",
+                "Article 26",
+                "Article 31A"
+              ],
+              "answer_index": 1,
+              "explanation": "Article 17 deals expressly with untouchability. Calling a practice customary does not exempt it from that provision.",
+              "source_url": "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
+            },
+            {
+              "id": "sample-g2-full-80",
+              "subject_id": "indian_society",
+              "topic": "Scheduled Castes and Scheduled Tribes",
+              "prompt": "A student seeks the Directive Principle that specifically names Scheduled Castes and Scheduled Tribes when calling for promotion of educational and economic interests. Which article is it?",
+              "options": [
+                "Article 51A",
+                "Article 21A",
+                "Article 46",
+                "Article 32"
+              ],
+              "answer_index": 2,
+              "explanation": "Article 46 directs the State to promote the educational and economic interests of weaker sections, especially Scheduled Castes and Scheduled Tribes, and to protect them from exploitation and social injustice.",
+              "source_url": "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
+            },
+            {
+              "id": "sample-g2-full-81",
+              "subject_id": "indian_society",
+              "topic": "Backward classes safeguards",
+              "prompt": "A policy note requires the constitutional article establishing the National Commission for Backward Classes. Which entry should be cited?",
+              "options": [
+                "Article 338B",
+                "Article 280",
+                "Article 338A",
+                "Article 338"
+              ],
+              "answer_index": 0,
+              "explanation": "Article 338B establishes the National Commission for Backward Classes. The neighbouring Articles 338 and 338A concern the commissions for Scheduled Castes and Scheduled Tribes, respectively.",
+              "source_url": "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
+            },
+            {
+              "id": "sample-g2-full-82",
+              "subject_id": "indian_society",
+              "topic": "Minority educational rights",
+              "prompt": "A linguistic minority wishes to establish and administer an educational institution of its choice. Which constitutional provision speaks directly to this right?",
+              "options": [
+                "Article 51",
+                "Article 23(1)",
+                "Article 40",
+                "Article 30(1)"
+              ],
+              "answer_index": 3,
+              "explanation": "Article 30(1) protects the educational institution rights of minorities identified by religion or language. The scenario concerns founding and administering an institution.",
+              "source_url": "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
+            },
+            {
+              "id": "sample-g2-full-83",
+              "subject_id": "indian_society",
+              "topic": "Disability and reasonable accommodation",
+              "prompt": "A recruitment test measures subject knowledge. A candidate who uses a screen reader asks for an accessible electronic question format with the same content. Which principle best describes reviewing this request?",
+              "options": [
+                "Automatic exemption from subject assessment",
+                "Reasonable accommodation",
+                "A lowered qualifying standard by definition",
+                "A mandatory change in the subject being examined"
+              ],
+              "answer_index": 1,
+              "explanation": "An accessible format can remove a barrier while preserving the skill being assessed. The 2016 disability law frames reasonable accommodation around necessary adjustments in an individual case without a disproportionate or undue burden.",
+              "source_url": "https://www.indiacode.nic.in/handle/123456789/2155?locale=en"
+            },
+            {
+              "id": "sample-g2-full-84",
+              "subject_id": "indian_society",
+              "topic": "Accessible public services",
+              "prompt": "A wheelchair user can enter the district office by ramp but cannot reach a high service counter or submit a form independently. What does this case best show?",
+              "options": [
+                "The ramp proves universal access to every stage of the service",
+                "Physical access can be measured entirely by the number of entrances",
+                "An accessible entry alone does not establish access to the entire service",
+                "Usability can only be assessed through staff attendance data"
+              ],
+              "answer_index": 2,
+              "explanation": "Service accessibility includes the complete user journey, from arrival to completing the transaction. The counter remains a barrier after the entrance has been made accessible."
+            },
+            {
+              "id": "sample-g2-full-85",
+              "subject_id": "indian_society",
+              "topic": "Women's participation",
+              "prompt": "A village committee reports equal numbers of women and men at meetings. Which additional measure better tests whether women influence decisions?",
+              "options": [
+                "Count the number of topics printed on each agenda",
+                "Count the chairs arranged before each meeting",
+                "Track proposals, speaking opportunities and which recommendations enter decisions",
+                "Record only the duration of the opening remarks"
+              ],
+              "answer_index": 2,
+              "explanation": "Attendance measures presence. Examining whose views are voiced, deliberated on and adopted gives evidence about influence."
+            },
+            {
+              "id": "sample-g2-full-86",
+              "subject_id": "indian_society",
+              "topic": "Welfare coverage and exclusion",
+              "prompt": "A scholarship audit finds eligible students absent from the approved list because the portal repeatedly rejected their documents. Which quantity directly measures exclusion error in the eligible population?",
+              "options": [
+                "All eligible non-recipients divided by the entire eligible population",
+                "Ineligible recipients divided by all recipients",
+                "All recipients divided by the number of applications submitted",
+                "All grievances resolved divided by all grievances received"
+              ],
+              "answer_index": 0,
+              "explanation": "Exclusion concerns eligible people who miss the benefit. Its population rate uses all eligible people as the denominator and all eligible non-recipients as the numerator, including people unable to complete an application."
+            },
+            {
+              "id": "sample-g2-full-87",
+              "subject_id": "indian_society",
+              "topic": "Intersectional disadvantage",
+              "prompt": "A programme works well overall for women and overall for rural residents, yet rural women with disabilities have very low enrolment. Which analysis best tests the combined disadvantage?",
+              "options": [
+                "Compare enrolment across intersecting categories with appropriate population denominators",
+                "Count only already-enrolled people and compare their names",
+                "Drop disability status once residence has been recorded",
+                "Average the two overall rates and assign that value to every subgroup"
+              ],
+              "answer_index": 0,
+              "explanation": "Overall averages can conceal a subgroup's barriers. Cross-classifying gender, residence and disability and comparing coverage with each eligible population makes the gap visible."
+            },
+            {
+              "id": "sample-g2-full-88",
+              "subject_id": "indian_society",
+              "topic": "Social exclusion and neighbourhoods",
+              "prompt": "People from one settlement seldom attend a public consultation held far away after bus services end. What would best distinguish a transport barrier from a lack of interest?",
+              "options": [
+                "Publish the same attendance figure in a second report",
+                "Offer a comparable meeting at an accessible time and place, then examine participation and feedback",
+                "Survey only officials who attended the original meeting",
+                "Interpret non-attendance at the original meeting as proof of apathy"
+              ],
+              "answer_index": 1,
+              "explanation": "Changing the access conditions and asking residents about their experience tests the proposed mechanism. The original turnout alone cannot explain why residents were absent."
+            },
+            {
+              "id": "sample-g2-full-89",
+              "subject_id": "indian_society",
+              "topic": "Minority-language service delivery",
+              "prompt": "A clinic translates its leaflets into a minority language, but some intended readers have limited literacy. Which measure best tests whether the information reaches them?",
+              "options": [
+                "Record only the qualifications of the translator",
+                "Compare the lengths of the translated and original documents",
+                "Check comprehension with intended users and pilot spoken explanations in their language",
+                "Count only the number of translated leaflets printed"
+              ],
+              "answer_index": 2,
+              "explanation": "Translation addresses one barrier. User testing and an oral format address whether people can understand and act on the health information."
+            },
+            {
+              "id": "sample-g2-full-90",
+              "subject_id": "indian_society",
+              "topic": "Welfare evaluation",
+              "prompt": "After a hostel programme starts, girls' attendance rises in the participating area. A similar rise occurs in a comparable area without the hostel. Which conclusion is warranted?",
+              "options": [
+                "An increase in attendance proves dropout has been eliminated",
+                "The rise in the participating area alone does not identify the hostel's effect",
+                "All of the rise in the participating area must be attributed to the hostel",
+                "The comparison proves hostels can never improve attendance"
+              ],
+              "answer_index": 1,
+              "explanation": "A common trend may have contributed to both increases. Assessing a programme effect requires a credible comparison and consideration of other changes affecting attendance."
+            }
+          ]
+        },
+        {
+          "title": "Current Affairs",
+          "subject_id": "current_affairs",
+          "questions": [
+            {
+              "id": "sample-g2-full-91",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · state budget 2026–27",
+              "prompt": "An analyst wants to compare the state's planned allocations across departments specifically through a gender lens. Which publication in the AP Finance Department's 2026–27 budget collection should she consult first?",
+              "options": [
+                "Report of the State Election Commission",
+                "State industrial production index",
+                "Gender Budget: Department-wise Budget Allocation",
+                "Detailed estimates of debt receipts alone"
+              ],
+              "answer_index": 2,
+              "explanation": "The budget portal provides a separate department-wise gender budget. Its allocations are estimates, so assessing expenditure actually incurred requires subsequent accounts.",
+              "source_url": "https://apfinance.gov.in/...Bud%40et26-27/"
+            },
+            {
+              "id": "sample-g2-full-92",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · natural farming",
+              "prompt": "FAO's account of Andhra Pradesh Community Managed Natural Farming identifies which network as central to spreading practices among farmers?",
+              "options": [
+                "Port customs offices",
+                "Women's self-help groups",
+                "Urban housing cooperatives alone",
+                "Stock exchanges"
+              ],
+              "answer_index": 1,
+              "explanation": "The programme uses farmer networks and women's self-help groups to share and adapt practices. The emphasis on community institutions helps explain the name.",
+              "source_url": "https://www.fao.org/agroecology/in-action/detail/1681532/en"
+            },
+            {
+              "id": "sample-g2-full-93",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · maritime events 2026",
+              "prompt": "Which statement correctly distinguishes the International Fleet Review held off Visakhapatnam on 18 February 2026?",
+              "options": [
+                "The President of India reviewed the assembled naval fleet",
+                "It opened the headquarters of the railway zone",
+                "It was a meeting to set fishery export duties",
+                "It was a merchant fleet auction"
+              ],
+              "answer_index": 0,
+              "explanation": "The Indian Navy describes the event as an international fleet review by the President. A review and a multilateral operational exercise have different purposes.",
+              "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229820"
+            },
+            {
+              "id": "sample-g2-full-94",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · aviation 2026",
+              "prompt": "The passenger terminal inaugurated at Bhogapuram in August 2026 bears whose name?",
+              "options": [
+                "Tanguturi Prakasam",
+                "Pingali Venkayya",
+                "Gurajada Apparao",
+                "Alluri Sitarama Raju"
+              ],
+              "answer_index": 3,
+              "explanation": "The inauguration record identifies the facility as Alluri Sitarama Raju International Airport at Bhogapuram in Andhra Pradesh.",
+              "source_url": "https://www.pib.gov.in/ShowAlbum.aspx?albumid=227001&lang=1&reg=48"
+            },
+            {
+              "id": "sample-g2-full-95",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · trade and industry 2026",
+              "prompt": "Which body organised the Partnership Summit whose 31st edition opened in Visakhapatnam in November 2026?",
+              "options": [
+                "Confederation of Indian Industry",
+                "Indian Science Congress Association",
+                "Inland Waterways Authority of India",
+                "International Monetary Fund"
+              ],
+              "answer_index": 0,
+              "explanation": "The Commerce Ministry's account identifies it as the CII Partnership Summit. Its agenda concerned industrial partnerships, trade and investment.",
+              "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335391"
+            },
+            {
+              "id": "sample-g2-full-96",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · digital infrastructure 2026",
+              "prompt": "The April 2026 Visakhapatnam ground-breaking involving Google Cloud concerned which proposed infrastructure?",
+              "options": [
+                "A gravitational-wave observatory",
+                "An AI hub",
+                "A national deep-sea fisheries harbour",
+                "A coal-gasification terminal"
+              ],
+              "answer_index": 1,
+              "explanation": "The official report identifies an AI hub. A ground-breaking records a project milestone and does not establish that the completed facility was already in operation.",
+              "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256199"
+            },
+            {
+              "id": "sample-g2-full-97",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · clean energy 2025",
+              "prompt": "The foundation stone laid at Pudimadaka near Visakhapatnam in January 2025 was associated with which national mission?",
+              "options": [
+                "National Mission for Manuscripts",
+                "National Green Hydrogen Mission",
+                "National Mission on Edible Oils",
+                "National Solar Mission's solar cooker distribution alone"
+              ],
+              "answer_index": 1,
+              "explanation": "The NTPC Green Energy project is a green hydrogen hub. The official announcement links it to the national mission for green hydrogen production and use.",
+              "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2091262"
+            },
+            {
+              "id": "sample-g2-full-98",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · river links 2025",
+              "prompt": "In a December 2025 parliamentary reply, the Union government described the Polavaram–Vijayawada link under the National Perspective Plan. Which two rivers are linked?",
+              "options": [
+                "Tungabhadra and Narmada",
+                "Godavari and Krishna",
+                "Krishna and Cauvery",
+                "Pennar and Mahanadi"
+              ],
+              "answer_index": 1,
+              "explanation": "Polavaram is on the Godavari side of the link and Vijayawada is on the Krishna. The reply places the link under the plan's Peninsular Component.",
+              "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198920"
+            },
+            {
+              "id": "sample-g2-full-99",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · urban development",
+              "prompt": "Which objective best matches the World Bank's approved Amaravati Integrated Urban Development Program?",
+              "options": [
+                "Expanding glacial monitoring stations in the Himalayas",
+                "Replacing national monetary policy",
+                "Financing only a new offshore oilfield",
+                "Developing an inclusive, sustainable and resilient city"
+              ],
+              "answer_index": 3,
+              "explanation": "The World Bank approved the urban programme in December 2024. Its scope includes the city's development as a growth hub with inclusive, climate-resilient infrastructure.",
+              "source_url": "https://www.worldbank.org/en/news/press-release/2024/12/20/world-bank-supports-inclusive-and-sustainable-development-of-amaravati-city"
+            },
+            {
+              "id": "sample-g2-full-100",
+              "subject_id": "current_affairs",
+              "topic": "Andhra Pradesh · railway investment 2026",
+              "prompt": "An August 2026 railway update for Andhra Pradesh listed 42 sanctioned projects as of 1 April, including 12 new lines. How did it classify the other 30?",
+              "options": [
+                "Doubling works",
+                "Metro systems",
+                "New port complexes",
+                "Airport runways"
+              ],
+              "answer_index": 0,
+              "explanation": "The railway inventory separates 12 new lines from 30 doubling works. Doubling adds track capacity along an existing route.",
+              "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288987"
+            },
+            {
+              "id": "sample-g2-full-101",
+              "subject_id": "current_affairs",
+              "topic": "National · Union Budget 2026–27",
+              "prompt": "Which production challenge was Biopharma SHAKTI proposed to address in the Union Budget 2026–27?",
+              "options": [
+                "Financing crude oil exploration",
+                "Building domestic capability in biologics and biosimilars",
+                "Replacing all vaccines with antibiotics",
+                "Creating an overseas exchange for foodgrains"
+              ],
+              "answer_index": 1,
+              "explanation": "The proposal targets biopharma manufacturing, including biologic medicines and biosimilars, with a five-year outlay.",
+              "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221443"
+            },
+            {
+              "id": "sample-g2-full-102",
+              "subject_id": "current_affairs",
+              "topic": "National · financial inclusion",
+              "prompt": "RBI's 2025–26 Annual Report compares financial inclusion across periods. Which three dimensions does its FI-Index track?",
+              "options": [
+                "Exports, imports and reserves",
+                "Tax rates, subsidies and deficits",
+                "Access, usage and quality",
+                "Inflation, employment and output"
+              ],
+              "answer_index": 2,
+              "explanation": "RBI reports improvement across access, usage and quality. The index captures more than the number of bank accounts opened.",
+              "source_url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=1461"
+            },
+            {
+              "id": "sample-g2-full-103",
+              "subject_id": "current_affairs",
+              "topic": "National · space technology 2025",
+              "prompt": "What capability did the SpaDeX satellites demonstrate in 2025?",
+              "options": [
+                "Measuring a lunar sample on Earth",
+                "Soft landing on Mars",
+                "Rendezvous and docking in orbit",
+                "Maintaining crew on a space station for a year"
+              ],
+              "answer_index": 2,
+              "explanation": "ISRO used two spacecraft to demonstrate in-orbit docking. A subsequent exercise also demonstrated transfer of electrical power between docked spacecraft.",
+              "source_url": "https://www.isro.gov.in/media_isro/pdf/Annexure_Achievements_during_FY_2025_2026.pdf"
+            },
+            {
+              "id": "sample-g2-full-104",
+              "subject_id": "current_affairs",
+              "topic": "National · Earth observation 2025",
+              "prompt": "NISAR entered its science phase following its July 2025 launch. Which pairing correctly describes its payload collaboration?",
+              "options": [
+                "NASA X-ray and ISRO ultraviolet telescopes",
+                "Two optical cameras operating only in visible light",
+                "NASA L-band and ISRO S-band synthetic aperture radars",
+                "NASA gravimeter and ISRO lunar rover"
+              ],
+              "answer_index": 2,
+              "explanation": "The mission uses L-band and S-band radar on one spacecraft to observe changes on Earth. Different wavelengths give complementary information.",
+              "source_url": "https://www.isro.gov.in/NISAR_Mission_Science_Phase.html"
+            },
+            {
+              "id": "sample-g2-full-105",
+              "subject_id": "current_affairs",
+              "topic": "National · human spaceflight 2025",
+              "prompt": "Which milestone did Shubhanshu Shukla achieve on Axiom-4 in 2025?",
+              "options": [
+                "First Indian citizen to travel to space",
+                "First Indian to command the Moon's Chandrayaan-3 lander",
+                "First Indian astronaut to board the International Space Station",
+                "First human to orbit the Moon"
+              ],
+              "answer_index": 2,
+              "explanation": "ISRO records that Shukla became the first Indian aboard the ISS. Rakesh Sharma had flown in space in 1984 aboard a different station programme.",
+              "source_url": "https://www.isro.gov.in/media_isro/pdf/Annexure_Achievements_during_FY_2025_2026.pdf"
+            },
+            {
+              "id": "sample-g2-full-106",
+              "subject_id": "current_affairs",
+              "topic": "National · heritage 2025",
+              "prompt": "Which description identifies the Indian property UNESCO inscribed in 2025 as the Maratha Military Landscapes?",
+              "options": [
+                "A serial property of forts illustrating military adaptation to diverse terrain",
+                "A single palace in Delhi constructed for the Mughals",
+                "A natural property made up of tiger reserves",
+                "A collection of Buddhist manuscripts held by one library"
+              ],
+              "answer_index": 0,
+              "explanation": "The inscription concerns a network of fortified sites spanning contrasting settings. UNESCO listed them together for their military and landscape significance.",
+              "source_url": "https://www.unesco.org/en/articles/maratha-military-landscapes-india-inscribed-unesco-world-heritage-list-indias-44th-world-heritage-0"
+            },
+            {
+              "id": "sample-g2-full-107",
+              "subject_id": "current_affairs",
+              "topic": "National · sports 2026",
+              "prompt": "The first Khelo India Tribal Games in 2026 used venues in Raipur, Jagdalpur and Sarguja. Which state hosted them?",
+              "options": [
+                "Odisha",
+                "Chhattisgarh",
+                "Madhya Pradesh",
+                "Jharkhand"
+              ],
+              "answer_index": 1,
+              "explanation": "The three host locations are in Chhattisgarh. This edition of the Khelo India programme was dedicated to tribal athletes.",
+              "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245880"
+            },
+            {
+              "id": "sample-g2-full-108",
+              "subject_id": "current_affairs",
+              "topic": "National · agricultural trade 2025",
+              "prompt": "The headquarters of the National Turmeric Board inaugurated in 2025 was located at which place?",
+              "options": [
+                "Guntur, Andhra Pradesh",
+                "Nizamabad, Telangana",
+                "Erode, Tamil Nadu",
+                "Kozhikode, Kerala"
+              ],
+              "answer_index": 1,
+              "explanation": "The official inauguration took place at Nizamabad. The board's remit concerns turmeric growers and trade beyond its host state.",
+              "source_url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2140623"
+            },
+            {
+              "id": "sample-g2-full-109",
+              "subject_id": "current_affairs",
+              "topic": "National · tribal heritage 2026",
+              "prompt": "The November 2026 Janjatiya Gaurav Diwas observance marked the birth anniversary of which leader?",
+              "options": [
+                "Komaram Bheem",
+                "Tantia Bhil",
+                "Birsa Munda",
+                "Sidhu Murmu"
+              ],
+              "answer_index": 2,
+              "explanation": "The Ministry of Tribal Affairs marked Birsa Munda's 151st birth anniversary on 15 November 2026. The observance also recognised wider tribal contributions.",
+              "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2337639&lang=1&reg=3"
+            },
+            {
+              "id": "sample-g2-full-110",
+              "subject_id": "current_affairs",
+              "topic": "National · constitutional commemoration 2026",
+              "prompt": "Participants in Constitution Day on 26 November 2026 commemorated which milestone?",
+              "options": [
+                "First general election under the Constitution",
+                "Adoption of the Constitution by the Constituent Assembly",
+                "Commencement of the entire Constitution on Republic Day",
+                "First sitting of the Lok Sabha"
+              ],
+              "answer_index": 1,
+              "explanation": "The date marks adoption on 26 November 1949. General commencement followed on 26 January 1950.",
+              "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342098&lang=1&reg=1"
+            },
+            {
+              "id": "sample-g2-full-111",
+              "subject_id": "current_affairs",
+              "topic": "International · climate diplomacy 2026",
+              "prompt": "Which arrangement for COP31 in November 2026 correctly distinguishes the host from the lead negotiation role?",
+              "options": [
+                "France and Costa Rica co-hosted in Nice",
+                "Brazil hosted in Belém, with Australia running the UN secretariat",
+                "Türkiye hosted in Antalya, with Australia's Chris Bowen as President of Negotiations",
+                "Australia hosted in Sydney, with Türkiye heading the science panel"
+              ],
+              "answer_index": 2,
+              "explanation": "UNFCCC identifies Antalya in Türkiye as the venue and Chris Bowen of Australia as President of Negotiations. Hosting and leading negotiations were distinct roles.",
+              "source_url": "https://unfccc.int/cop31/about"
+            },
+            {
+              "id": "sample-g2-full-112",
+              "subject_id": "current_affairs",
+              "topic": "International · oceans 2026",
+              "prompt": "The BBNJ Agreement entered into force in January 2026. Which situation lies at the heart of its purpose?",
+              "options": [
+                "Setting currency exchange rates for shipping firms",
+                "Drawing municipal harbour boundaries",
+                "Redistributing ownership of agricultural land",
+                "Protecting marine biodiversity in areas beyond national jurisdiction"
+              ],
+              "answer_index": 3,
+              "explanation": "The agreement under the UN Convention on the Law of the Sea addresses the conservation and sustainable use of biodiversity beyond national jurisdiction.",
+              "source_url": "https://www.un.org/bbnjagreement/en"
+            },
+            {
+              "id": "sample-g2-full-113",
+              "subject_id": "current_affairs",
+              "topic": "International · Sustainable Development Goals 2025",
+              "prompt": "Which pairing correctly identifies the principal SDG and the co-hosts of the June 2025 UN Ocean Conference?",
+              "options": [
+                "SDG 15, Germany and Chile",
+                "SDG 6, Kenya and Japan",
+                "SDG 14, France and Costa Rica",
+                "SDG 13, Brazil and India"
+              ],
+              "answer_index": 2,
+              "explanation": "The Nice conference supported sustainable use of oceans and marine resources under SDG 14. France and Costa Rica co-hosted it.",
+              "source_url": "https://sdgs.un.org/topics/oceans-and-seas"
+            },
+            {
+              "id": "sample-g2-full-114",
+              "subject_id": "current_affairs",
+              "topic": "International · health governance 2025",
+              "prompt": "Which body formally adopted the WHO Pandemic Agreement in May 2025?",
+              "options": [
+                "International Court of Justice",
+                "UN Security Council",
+                "World Trade Organization Ministerial Conference",
+                "World Health Assembly"
+              ],
+              "answer_index": 3,
+              "explanation": "WHO records adoption by the 78th World Health Assembly on 20 May. Adoption is a distinct legal milestone from entry into force.",
+              "source_url": "https://www.who.int/news-room/questions-and-answers/item/pandemic-prevention--preparedness-and-response-accord"
+            },
+            {
+              "id": "sample-g2-full-115",
+              "subject_id": "current_affairs",
+              "topic": "International · disease elimination 2025",
+              "prompt": "WHO certified Georgia malaria-free in January 2025. What does such certification establish about malaria in the country?",
+              "options": [
+                "All mosquitoes worldwide were eliminated",
+                "No traveller can ever import a case",
+                "Vaccination of every resident is required for the certificate",
+                "Indigenous transmission was interrupted and capacity to prevent re-establishment was demonstrated"
+              ],
+              "answer_index": 3,
+              "explanation": "Certification concerns interruption of local transmission and the ability to prevent its return. Imported cases and global eradication are separate concepts.",
+              "source_url": "https://www.who.int/news/item/23-01-2025-georgia-certified-malaria-free-by-who"
+            },
+            {
+              "id": "sample-g2-full-116",
+              "subject_id": "current_affairs",
+              "topic": "International · agriculture 2026",
+              "prompt": "Which focus best fits the UN International Year of Rangelands and Pastoralists in 2026?",
+              "options": [
+                "Sustainable management of grazing landscapes and pastoral livelihoods",
+                "Expansion of industrial marine trawling",
+                "Opening new commercial aviation corridors",
+                "Replacement of all grazing land with built-up areas"
+              ],
+              "answer_index": 0,
+              "explanation": "FAO connects the observance with rangeland ecosystems, livestock-dependent communities and sustainable land management.",
+              "source_url": "https://www.fao.org/rangelands-pastoralists-2026/about/en"
+            },
+            {
+              "id": "sample-g2-full-117",
+              "subject_id": "current_affairs",
+              "topic": "International · rural livelihoods 2026",
+              "prompt": "A 2026 FAO campaign draws attention to unequal access to land, finance and productive resources for women in agrifood systems. Which UN observance does it support?",
+              "options": [
+                "International Year of the Woman Farmer",
+                "International Year of Family Farming 2014",
+                "International Year of Millets",
+                "International Year of Plant Health"
+              ],
+              "answer_index": 0,
+              "explanation": "The 2026 observance highlights women's contributions across agrifood systems and barriers affecting their capacity to earn, produce and participate.",
+              "source_url": "https://www.fao.org/woman-farmer-2026"
+            },
+            {
+              "id": "sample-g2-full-118",
+              "subject_id": "current_affairs",
+              "topic": "International · winter sport 2026",
+              "prompt": "Which sport made its Olympic debut at the Milano Cortina 2026 Winter Games?",
+              "options": [
+                "Curling",
+                "Ski mountaineering",
+                "Biathlon",
+                "Figure skating"
+              ],
+              "answer_index": 1,
+              "explanation": "The IOC identifies ski mountaineering as the new sport at this edition. Its competition combines uphill and downhill travel on skis.",
+              "source_url": "https://support.olympics.com/hc/en-gb/articles/43002641636755-What-new-sports-will-be-at-the-Olympic-Winter-Games-Milano-Cortina-2026"
+            },
+            {
+              "id": "sample-g2-full-119",
+              "subject_id": "current_affairs",
+              "topic": "International · science awards 2025",
+              "prompt": "The 2025 Chemistry Nobel recognised metal-organic frameworks. Which structural feature explains interest in gas storage and separation?",
+              "options": [
+                "An impermeable solid with no internal space",
+                "A liquid metal that cannot bond to organic molecules",
+                "Tailorable pores within a metal–organic network",
+                "A nucleus that decays only under pressure"
+              ],
+              "answer_index": 2,
+              "explanation": "Metal centres joined by organic linkers can form frameworks with cavities. Molecules can enter those spaces, enabling applications such as selective capture.",
+              "source_url": "https://www.nobelprize.org/uploads/2025/10/press-chemistryprize2025.pdf"
+            },
+            {
+              "id": "sample-g2-full-120",
+              "subject_id": "current_affairs",
+              "topic": "International · science cooperation 2025",
+              "prompt": "Which field did UNESCO lead the UN in celebrating through an International Year in 2025, marking a century of developments in modern quantum mechanics?",
+              "options": [
+                "Basic sciences for sustainable development",
+                "Quantum science and technology",
+                "Astronomy",
+                "Crystallography"
+              ],
+              "answer_index": 1,
+              "explanation": "UNESCO led the 2025 International Year of Quantum Science and Technology. The designation recognised a century of advances and promoted scientific cooperation.",
+              "source_url": "https://www.unesco.org/en/years/quantum-science-technology"
+            }
+          ]
+        },
+        {
+          "title": "Mental Ability",
+          "subject_id": "aptitude",
+          "questions": [
+            {
+              "id": "sample-g2-full-121",
+              "subject_id": "aptitude",
+              "topic": "Deductive reasoning",
+              "prompt": "Every verified register bears a seal. No sealed document is discarded. A storeroom has at least one verified register. Which conclusion must follow?",
+              "options": [
+                "Some discarded documents bear a seal.",
+                "Every retained document is a register.",
+                "Every register in the storeroom is verified.",
+                "At least one document in the storeroom is retained."
+              ],
+              "answer_index": 3,
+              "explanation": "The verified register exists and bears a seal. The second premise rules out discarding it, so at least this document is retained."
+            },
+            {
+              "id": "sample-g2-full-122",
+              "subject_id": "aptitude",
+              "topic": "Statement and assumption",
+              "prompt": "A library proposes sending an SMS to reduce missed reserved-book collections. Which assumption is necessary for this method to prevent at least one missed collection?",
+              "options": [
+                "Every borrower owns a smartphone.",
+                "No books have ever been collected on time.",
+                "At least one borrower who would miss collection can receive and act on the SMS.",
+                "All borrowers prefer SMS to calls."
+              ],
+              "answer_index": 2,
+              "explanation": "If nobody at risk of missing collection can receive and use the reminder, the proposal cannot prevent even one such miss. The other claims are unnecessary."
+            },
+            {
+              "id": "sample-g2-full-123",
+              "subject_id": "aptitude",
+              "topic": "Statement and argument",
+              "prompt": "A district is deciding whether to keep a new bus route. Which argument provides the strongest evidence about the route's usefulness for reaching health care?",
+              "options": [
+                "The route number is easy to remember.",
+                "The buses have a distinctive colour.",
+                "Clinic records and passenger surveys show previously underserved villages now make more scheduled visits.",
+                "The proposal was the first item on the agenda."
+              ],
+              "answer_index": 2,
+              "explanation": "The matched change in access and visits addresses the stated purpose directly. Appearance and agenda order provide no comparable evidence."
+            },
+            {
+              "id": "sample-g2-full-124",
+              "subject_id": "aptitude",
+              "topic": "Inductive reasoning",
+              "prompt": "At each of eight randomly selected counters, queues were shorter during the trial than at the same hour the preceding week. Which conclusion best reflects inductive reasoning?",
+              "options": [
+                "The trial must shorten every queue on every day.",
+                "All unobserved counters had shorter queues.",
+                "The earlier week can never be used for comparison.",
+                "The observations suggest the trial may reduce queues, and further observations could test this."
+              ],
+              "answer_index": 3,
+              "explanation": "Induction draws a provisional generalisation from observations. A sample and a before-and-after comparison cannot establish a universal result or exclude all other causes."
+            },
+            {
+              "id": "sample-g2-full-125",
+              "subject_id": "aptitude",
+              "topic": "Abductive reasoning",
+              "prompt": "Three offices lose network access together. Their lights remain on. All three use the same exchange, which reports a fault at that time. What is the best initial explanation?",
+              "options": [
+                "Each office changed its password independently at the same moment.",
+                "The exchange fault interrupted the shared connection.",
+                "Every staff computer developed a different fault simultaneously.",
+                "All three buildings lost all electrical power."
+              ],
+              "answer_index": 1,
+              "explanation": "A shared exchange fault explains the timing across all offices with one observed cause. It is a working explanation to test."
+            },
+            {
+              "id": "sample-g2-full-126",
+              "subject_id": "aptitude",
+              "topic": "Courses of action",
+              "prompt": "Two calibrated gauges show a sharp rise in a drinking-water tank's turbidity after a storm. Which first response best addresses both public safety and uncertainty?",
+              "options": [
+                "Treat the rain as proof that both gauges failed.",
+                "Arrange immediate confirmatory sampling and apply the prescribed interim safety procedure.",
+                "Announce an exact contaminant concentration from turbidity alone.",
+                "Erase the readings until the next inspection."
+              ],
+              "answer_index": 1,
+              "explanation": "The response both checks a plausible hazard and limits exposure under the applicable procedure. Turbidity alone does not identify or quantify a specific contaminant."
+            },
+            {
+              "id": "sample-g2-full-127",
+              "subject_id": "aptitude",
+              "topic": "Conditional reasoning",
+              "prompt": "A file is approved only if its audit is complete. File K's audit is complete. What can be inferred about K's approval from these statements alone?",
+              "options": [
+                "K is necessarily approved.",
+                "Approval remains undetermined.",
+                "K is necessarily rejected.",
+                "An incomplete audit is sufficient for approval."
+              ],
+              "answer_index": 1,
+              "explanation": "A complete audit is necessary for approval. It may still be insufficient if other requirements remain."
+            },
+            {
+              "id": "sample-g2-full-128",
+              "subject_id": "aptitude",
+              "topic": "Number series",
+              "prompt": "Continue the pattern in which successive differences increase by 3: 4, 9, 17, 28, 42, ...",
+              "options": [
+                "62",
+                "59",
+                "58",
+                "56"
+              ],
+              "answer_index": 1,
+              "explanation": "The differences are 5, 8, 11 and 14. The next difference is 17, giving 42 + 17 = 59."
+            },
+            {
+              "id": "sample-g2-full-129",
+              "subject_id": "aptitude",
+              "topic": "Letter series",
+              "prompt": "Using positions A = 1 through Z = 26, continue B, E, I, N, T with steps that grow by one each time. Wrap from Z to A.",
+              "options": [
+                "B",
+                "Y",
+                "A",
+                "Z"
+              ],
+              "answer_index": 2,
+              "explanation": "The steps are +3, +4, +5 and +6. T is position 20; the next step of 7 gives position 27, which wraps to A."
+            },
+            {
+              "id": "sample-g2-full-130",
+              "subject_id": "aptitude",
+              "topic": "Odd one out",
+              "prompt": "Which number is not the square of a prime?",
+              "options": [
+                "169",
+                "121",
+                "49",
+                "225"
+              ],
+              "answer_index": 3,
+              "explanation": "49, 121 and 169 are the squares of the primes 7, 11 and 13. The square root of 225 is 15, which is composite."
+            },
+            {
+              "id": "sample-g2-full-131",
+              "subject_id": "aptitude",
+              "topic": "Coding and decoding",
+              "prompt": "A code reverses a word and then advances every letter one place in the alphabet, with Z becoming A. What is the code for RAIN?",
+              "options": [
+                "NIAR",
+                "SBJO",
+                "OJAS",
+                "OJBS"
+              ],
+              "answer_index": 3,
+              "explanation": "Reversing RAIN gives NIAR. Advancing N, I, A and R gives O, J, B and S."
+            },
+            {
+              "id": "sample-g2-full-132",
+              "subject_id": "aptitude",
+              "topic": "Family relationships",
+              "prompt": "Mira and Dev are siblings. Dev is the father of Tara. Mira's daughter is Kavya. How is Kavya related to Tara?",
+              "options": [
+                "First cousin",
+                "Niece",
+                "Maternal aunt",
+                "Paternal grandmother"
+              ],
+              "answer_index": 0,
+              "explanation": "Kavya and Tara are children of siblings, so they are first cousins."
+            },
+            {
+              "id": "sample-g2-full-133",
+              "subject_id": "aptitude",
+              "topic": "Shapes and subdivisions",
+              "prompt": "A 3-by-2 rectangular grid consists of six equal unit squares. How many rectangles with sides on the grid lines can be formed, counting squares?",
+              "options": [
+                "24",
+                "12",
+                "15",
+                "18"
+              ],
+              "answer_index": 3,
+              "explanation": "Choose two of the four vertical lines in 6 ways and two of the three horizontal lines in 3 ways. Their product is 18."
+            },
+            {
+              "id": "sample-g2-full-134",
+              "subject_id": "aptitude",
+              "topic": "Spatial subdivision",
+              "prompt": "A cube is painted on all six outside faces and cut into 4 by 4 by 4 equal cubes. How many small cubes have exactly two painted faces?",
+              "options": [
+                "32",
+                "8",
+                "16",
+                "24"
+              ],
+              "answer_index": 3,
+              "explanation": "Only non-corner edge cubes have exactly two painted faces. Each of the 12 edges has 4 − 2 = 2 such cubes."
+            },
+            {
+              "id": "sample-g2-full-135",
+              "subject_id": "aptitude",
+              "topic": "Number system",
+              "prompt": "What is the least positive integer that leaves remainder 2 when divided by both 5 and 7 and is divisible by 3?",
+              "options": [
+                "102",
+                "37",
+                "72",
+                "107"
+              ],
+              "answer_index": 2,
+              "explanation": "Numbers meeting both remainder conditions have the form 35k + 2. The first candidates 2 and 37 fail divisibility by 3; 72 satisfies it."
+            },
+            {
+              "id": "sample-g2-full-136",
+              "subject_id": "aptitude",
+              "topic": "Order of magnitude",
+              "prompt": "A district stores 48,000 records of 2,100 bytes each. Which power of ten is closest to the total number of bytes?",
+              "options": [
+                "10 to the power 7",
+                "10 to the power 9",
+                "10 to the power 6",
+                "10 to the power 8"
+              ],
+              "answer_index": 3,
+              "explanation": "4.8 × 10⁴ times 2.1 × 10³ equals 10.08 × 10⁷, or about 1.01 × 10⁸ bytes."
+            },
+            {
+              "id": "sample-g2-full-137",
+              "subject_id": "aptitude",
+              "topic": "Averages",
+              "prompt": "Five daily counts averaged 38. One count entered as 51 should have been 36. What is the corrected average?",
+              "options": [
+                "35",
+                "34",
+                "41",
+                "36"
+              ],
+              "answer_index": 0,
+              "explanation": "The original total was 190. Reducing it by 15 gives 175; dividing by five gives 35."
+            },
+            {
+              "id": "sample-g2-full-138",
+              "subject_id": "aptitude",
+              "topic": "Ratio and proportion",
+              "prompt": "A ₹144,000 grant is divided among three libraries in the ratio 2:3:4. The third transfers one quarter of its share to the first. What is the first library's final share?",
+              "options": [
+                "₹40,000",
+                "₹48,000",
+                "₹64,000",
+                "₹52,000"
+              ],
+              "answer_index": 1,
+              "explanation": "Each ratio unit is ₹16,000. The first starts with ₹32,000 and receives one quarter of ₹64,000, or ₹16,000."
+            },
+            {
+              "id": "sample-g2-full-139",
+              "subject_id": "aptitude",
+              "topic": "Percentages",
+              "prompt": "A village has 800 registered voters. Of the 65% who cast a ballot, 5% cast an invalid ballot. How many valid ballots were cast?",
+              "options": [
+                "494",
+                "468",
+                "480",
+                "520"
+              ],
+              "answer_index": 0,
+              "explanation": "There are 0.65 × 800 = 520 ballots cast. Valid ballots account for 95% of these, giving 520 × 0.95 = 494."
+            },
+            {
+              "id": "sample-g2-full-140",
+              "subject_id": "aptitude",
+              "topic": "Simple interest",
+              "prompt": "At simple interest a principal earns ₹1,440 in 18 months at 8% per annum. What is the principal?",
+              "options": [
+                "₹10,800",
+                "₹18,000",
+                "₹14,400",
+                "₹12,000"
+              ],
+              "answer_index": 3,
+              "explanation": "The interest fraction is 0.08 × 1.5 = 0.12. Divide ₹1,440 by 0.12 to obtain ₹12,000."
+            },
+            {
+              "id": "sample-g2-full-141",
+              "subject_id": "aptitude",
+              "topic": "Compound interest",
+              "prompt": "What is the excess of compound interest over simple interest on ₹20,000 for two years at 5% per annum, compounded annually?",
+              "options": [
+                "₹50",
+                "₹100",
+                "₹25",
+                "₹500"
+              ],
+              "answer_index": 0,
+              "explanation": "Only the first year's ₹1,000 of interest earns extra interest in year two. Five per cent of ₹1,000 is ₹50."
+            },
+            {
+              "id": "sample-g2-full-142",
+              "subject_id": "aptitude",
+              "topic": "Time and work",
+              "prompt": "Printer A can finish an order in 10 hours and B in 15 hours. They work together for three hours and then B stops. How long does A need to finish the remainder at its original rate?",
+              "options": [
+                "5 hours",
+                "4 hours",
+                "6 hours",
+                "3 hours"
+              ],
+              "answer_index": 0,
+              "explanation": "Together they complete 1/10 + 1/15 = 1/6 of the order each hour. After three hours half remains, requiring five hours from A."
+            },
+            {
+              "id": "sample-g2-full-143",
+              "subject_id": "aptitude",
+              "topic": "Proportional work",
+              "prompt": "Six equally productive clerks catalogue 720 files in four days. How many days would five such clerks need for 900 files at the same rate?",
+              "options": [
+                "7",
+                "8",
+                "6",
+                "5"
+              ],
+              "answer_index": 2,
+              "explanation": "Each clerk handles 720 ÷ 24 = 30 files per day. Five handle 150 files daily, so 900 take six days."
+            },
+            {
+              "id": "sample-g2-full-144",
+              "subject_id": "aptitude",
+              "topic": "Average speed",
+              "prompt": "A van drives 60 km at 30 km/h and returns along the same route at 60 km/h. What is the average speed for the round trip, excluding stops?",
+              "options": [
+                "48 km/h",
+                "42 km/h",
+                "45 km/h",
+                "40 km/h"
+              ],
+              "answer_index": 3,
+              "explanation": "Total distance is 120 km. The outward and return journeys take two hours and one hour respectively, giving 120 ÷ 3 = 40 km/h."
+            },
+            {
+              "id": "sample-g2-full-145",
+              "subject_id": "aptitude",
+              "topic": "Time and distance",
+              "prompt": "Two cyclists start simultaneously from opposite ends of a 42 km road and ride toward each other at constant speeds of 12 and 16 km/h. When do they meet?",
+              "options": [
+                "1 hour 15 minutes",
+                "1 hour 30 minutes",
+                "2 hours",
+                "1 hour 45 minutes"
+              ],
+              "answer_index": 1,
+              "explanation": "The gap closes at 28 km/h. Dividing 42 by 28 gives 1.5 hours."
+            },
+            {
+              "id": "sample-g2-full-146",
+              "subject_id": "aptitude",
+              "topic": "Table interpretation",
+              "prompt": "A table lists applications received and approved: North 80 and 64, Central 120 and 90, South 50 and 41. Which district has the highest approval rate?",
+              "options": [
+                "South",
+                "North and South are tied",
+                "Central",
+                "North"
+              ],
+              "answer_index": 0,
+              "explanation": "The approval rates are 80% for North, 75% for Central and 82% for South. Compare proportions because the denominators differ."
+            },
+            {
+              "id": "sample-g2-full-147",
+              "subject_id": "aptitude",
+              "topic": "Bar chart interpretation",
+              "prompt": "A common-zero bar chart uses one centimetre for 12 tonnes. Bars for millet and pulses measure 7.5 cm and 5 cm. By how many tonnes does millet exceed pulses?",
+              "options": [
+                "36 tonnes",
+                "30 tonnes",
+                "24 tonnes",
+                "18 tonnes"
+              ],
+              "answer_index": 1,
+              "explanation": "The height difference is 2.5 cm; multiplying by 12 tonnes per cm gives 30 tonnes."
+            },
+            {
+              "id": "sample-g2-full-148",
+              "subject_id": "aptitude",
+              "topic": "Line graph interpretation",
+              "prompt": "A line graph shows reservoir levels of 64, 58, 62 and 71 metres at four successive Monday readings. What is the largest rise between consecutive readings?",
+              "options": [
+                "7 metres",
+                "9 metres",
+                "6 metres",
+                "13 metres"
+              ],
+              "answer_index": 1,
+              "explanation": "The successive changes are −6, +4 and +9 metres. The difference between the lowest and highest readings spans two intervals."
+            },
+            {
+              "id": "sample-g2-full-149",
+              "subject_id": "aptitude",
+              "topic": "Pie chart interpretation",
+              "prompt": "A pie chart represents 840 households. A sector of 75 degrees represents one village. How many households are in that village?",
+              "options": [
+                "168",
+                "150",
+                "175",
+                "210"
+              ],
+              "answer_index": 2,
+              "explanation": "A full circle is 360 degrees. Multiplying 840 by 75/360 gives 175."
+            },
+            {
+              "id": "sample-g2-full-150",
+              "subject_id": "aptitude",
+              "topic": "Combined rates from a table",
+              "prompt": "Centre A recorded 36 passes among 45 candidates and Centre B 33 passes among 55. What was the pass rate when the centres are combined?",
+              "options": [
+                "72%",
+                "75%",
+                "69%",
+                "70%"
+              ],
+              "answer_index": 2,
+              "explanation": "Add passes and candidates separately: 69 out of 100 passed. The two centre percentages should be weighted by their candidate counts."
+            }
+          ]
+        }
+      ],
+      "syllabus_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_Detailed_Notification_37_2026.pdf#page=42"
     }
   ]
 }

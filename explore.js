@@ -13,7 +13,7 @@
   const asText = value => Array.isArray(value) ? value.join(' ') : value || '';
   const tags = names => names.filter(Boolean).map(name => `<span>${esc(name)}</span>`).join(' · ');
   let feed, papers, paperError = false, allQuestions, allLessons, posts, subjects;
-  let selected, timer = null, timerTick, currentPaper;
+  let selected, timer = null, timerTick, currentPaper, focusedEntryKey = '';
   const attempts = new Map();
   const topicAnswers = new Map();
 
@@ -21,13 +21,14 @@
     const [page, query = ''] = location.hash.slice(1).split('?');
     const params = new URLSearchParams(query);
     return {view: Object.hasOwn(views, page) ? page : 'topics', exam: params.get('exam') || '', subject: params.get('subject') || '',
-      q: params.get('q') || '', topic: params.get('topic') || '', paper: params.get('paper') || '',
+      q: params.get('q') || '', topic: params.get('topic') || '', paper: params.get('paper') || '', item: params.get('item') || '',
       page: Math.max(1, parseInt(params.get('page'), 10) || 1)};
   }
   function url(view, changes = {}) {
     const data = {...selected, view, ...changes};
     const params = new URLSearchParams();
-    for (const field of ['exam','subject','q','topic','paper','page']) {
+    if (!data.paper || data.paper !== selected.paper) data.item = '';
+    for (const field of ['exam','subject','q','topic','paper','item','page']) {
       if (data[field] && !(field === 'page' && data[field] === 1)) params.set(field, data[field]);
     }
     return `#${view}${params.size ? '?' + params : ''}`;
@@ -43,6 +44,14 @@
   const postLabels = ids => (ids || []).map(id => posts.get(id)?.short_name).filter(Boolean);
   const subjectLabel = id => subjects.get(id)?.name || '';
   const lessonLink = lesson => `./#lesson/${encodeURIComponent(lesson.id)}`;
+  const sampleItemLink = (p,id) => '#samples?' + new URLSearchParams({paper:p.id,item:id});
+  function sourceLinks(entry) {
+    const links = [];
+    if (entry.lesson) links.push({key:entry.lesson.id,url:lessonLink(entry.lesson),text:'Day '+entry.lesson.day_number+' notes',title:entry.lesson.title});
+    for (const {paper,id} of entry.papers) links.push({key:paper.id,url:sampleItemLink(paper,id),text:'Sample paper · '+paper.title,title:'Open this question in its sample paper'});
+    return links;
+  }
+  const sourceAnchor = ref => `<a href="${esc(ref.url)}" title="${esc(ref.title)}">${esc(ref.text)}</a>`;
 
   function buildQuestionIndex() {
     const resourcePosts = new Map();
@@ -56,16 +65,34 @@
       const examIds = new Set([...lesson.post_ids, ...(resourcePosts.get(lesson.id) || [])]);
       return {lesson,exams:[...examIds]};
     });
-    allQuestions = allLessons.flatMap(({lesson,exams}) => lesson.questions.map(question => ({
-      question,lesson,exams:exams.filter(id => posts.get(id)?.subject_ids.includes(question.subject_id))
-    })));
+    const byPrompt = new Map();
+    const byId = new Map();
+    function add(question,examIds,lesson,paper) {
+      const prompt = searchText(question.prompt).replace(/\s+/g,' ');
+      const entry = byPrompt.get(prompt) || byId.get(question.id) || {question,exams:new Set(),lesson:null,papers:[]};
+      for (const id of examIds) entry.exams.add(id);
+      if (lesson) entry.lesson ||= lesson;
+      if (paper && !entry.papers.some(ref=>ref.paper.id===paper.id)) entry.papers.push({paper,id:question.id});
+      byPrompt.set(prompt,entry);
+      byId.set(question.id,entry);
+    }
+    for (const {lesson,exams} of allLessons) for (const q of lesson.questions) {
+      add(q,exams.filter(id => posts.get(id)?.subject_ids.includes(q.subject_id)),lesson,null);
+    }
+    for (const paper of papers.sample_papers || []) for (const section of paper.sections) {
+      for (const q of section.questions) {
+        if (!Array.isArray(q.options) || !subjects.has(q.subject_id)) continue;
+        add(q,paper.post_ids,null,paper);
+      }
+    }
+    allQuestions = [...new Set(byId.values())];
   }
   function questionList() {
     const needle = searchText(selected.q);
-    return allQuestions.filter(({question:q,lesson,exams}) =>
-      (!selected.exam || exams.includes(selected.exam)) && (!selected.subject || selected.subject === q.subject_id) &&
+    return allQuestions.filter(({question:q,lesson,exams,papers:refs}) =>
+      (!selected.exam || exams.has(selected.exam)) && (!selected.subject || selected.subject === q.subject_id) &&
       (!selected.topic || selected.topic === q.topic) &&
-      (!needle || searchText([q.topic,q.prompt,subjectLabel(q.subject_id),lesson.title].join(' ')).includes(needle)));
+      (!needle || searchText([q.topic,q.prompt,subjectLabel(q.subject_id),lesson?.title,...refs.map(ref=>ref.paper.title)].join(' ')).includes(needle)));
   }
   function paperList(items) {
     const needle = searchText(selected.q);
@@ -107,19 +134,20 @@
   }
   function topicsPage() {
     const groups = new Map();
-    for (const {question,lesson} of questionList()) {
+    for (const entry of questionList()) {
+      const {question} = entry;
       const key = question.subject_id + '|' + question.topic;
       let group = groups.get(key);
-      if (!group) groups.set(key,group = {subject:question.subject_id, topic:question.topic, lessons:new Map(), count:0});
+      if (!group) groups.set(key,group = {subject:question.subject_id, topic:question.topic, sources:new Map(), count:0});
       group.count++;
-      group.lessons.set(lesson.id, lesson);
+      for (const ref of sourceLinks(entry)) if (!group.sources.has(ref.key)) group.sources.set(ref.key,ref);
     }
     const sorted = [...groups.values()].sort((a,b) => subjectLabel(a.subject).localeCompare(subjectLabel(b.subject)) || a.topic.localeCompare(b.topic));
     return listing('Topic index',sorted, group => {
       const link = url('quizzes',{subject:group.subject,topic:group.topic,q:'',page:1,paper:''});
-      const notes = [...group.lessons.values()].map(l => `<a href="${esc(lessonLink(l))}" title="${esc(l.title)}">Day ${l.day_number} notes</a>`).join(' ');
+      const sources = [...group.sources.values()].map(sourceAnchor).join(' ');
       return `<article class="card"><p class="meta">${esc(subjectLabel(group.subject))}</p><h3><a href="${esc(link)}">${esc(group.topic)}</a></h3>
-        <div class="actions"><a href="${esc(link)}">Practise ${plural(group.count,'question')}</a>${notes}</div></article>`;
+        <div class="actions"><a href="${esc(link)}">Practise ${plural(group.count,'question')}</a>${sources}</div></article>`;
     },'topic');
   }
   function notesPage() {
@@ -142,7 +170,7 @@
   function quizField(q, index, checked, revealed) {
     const prefix = 'q-' + q.id;
     const chosen = Number.isInteger(checked);
-    return `<article class="question" data-question="${esc(q.id)}"><fieldset><legend>${index}. ${esc(q.prompt)}</legend>
+    return `<article class="question" id="question-${esc(q.id)}" data-question="${esc(q.id)}" tabindex="-1"><fieldset><legend>${index}. ${esc(q.prompt)}</legend>
       ${q.options.map((option,i) => `<label class="choice"><input type="radio" name="${esc(prefix)}" value="${i}" ${chosen && checked === i ? 'checked' : ''}>${esc(option)}</label>`).join('')}
       </fieldset>${revealed ? answerFeedback(q,checked) : ''}</article>`;
   }
@@ -152,11 +180,12 @@
   }
   function quizPage() {
     const list = questionList();
-    return listing(selected.topic || 'Question bank',list, ({question:q,lesson},index) => {
+    return listing(selected.topic || 'Question bank',list, (entry,index) => {
+      const q = entry.question;
       const answer = topicAnswers.get(q.id) || {};
       return `<div><div class="meta">${esc(subjectLabel(q.subject_id))} · ${esc(q.topic)}</div>
         ${quizField(q,index+1,answer.value,answer.shown)}
-        <div class="actions"><button class="light" data-check="${esc(q.id)}">Check answer</button><a href="${esc(lessonLink(lesson))}">Day ${lesson.day_number} notes</a></div></div>`;
+        <div class="actions"><button class="light" data-check="${esc(q.id)}">Check answer</button>${sourceLinks(entry).map(sourceAnchor).join(' ')}</div></div>`;
     },'question');
   }
   function pastCard(p) {
@@ -264,6 +293,13 @@
       updateClock();
       if (timer.end) timerTick = setInterval(updateClock,500);
     }
+    if (currentPaper && selected.item && focusedEntryKey !== location.hash) {
+      requestAnimationFrame(()=>{
+        const target = document.getElementById('question-'+selected.item);
+        if (target) {target.focus();target.scrollIntoView({block:'start'});}
+      });
+    }
+    focusedEntryKey = location.hash;
   }
   function submitFilters() {
     const hash = url(selected.view,{exam:form.elements.exam.value, subject:form.elements.subject.value, q:form.elements.q.value.trim(), topic:'',paper:'',page:1});
